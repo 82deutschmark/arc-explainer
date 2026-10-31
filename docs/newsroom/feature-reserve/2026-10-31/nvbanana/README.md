@@ -1,6 +1,6 @@
 # NV Banana / NVARC3 — editor's feature handoff
 
-**Status: prepared for another publishing assistant; not published or scheduled.** Mark liked the article draft and preferred the starry-avatar ARC-2 illustration. He asked for this handoff to be committed because another assistant may publish the story. Do not interpret this handoff as a publication or send receipt. Confirm the release instruction, select the publication time, and follow the existing newsroom and X posting rules.
+**Status: published in the October 31 Saturday afternoon special.** Mark approved the feature and its starry-avatar ARC-2 illustration. The ARC-3 companion adds Chen’s two rabbits beside the distant Tufa banner. X copy is prepared for the editor; no X post is authorized by this release.
 
 ## Correct accounts and tagging
 
@@ -24,10 +24,10 @@ On October 31 at about 1:18 pm Eastern, the live HTML of each competitor's own K
 
 ## Artwork
 
-The two clean images and their native-generation prompts, input mappings and reviews are stored here, not yet installed as published artwork:
+The original clean images, native-generation prompts, input mappings and reviews are stored here. The Saturday special publishes web derivatives and an additional rabbit revision:
 
 - **ARC-2 cover:** [NV Banana in the medal hall](art/arc2-nvbanana-hall.png) · [provenance](art/arc2-provenance.json). Mark preferred this version. Puget is the established mature character; Darragh is the opaque celestial figure adapted from his own starry Kaggle avatar, not a human likeness. Medals and equipment are fictional visual motifs. [Discord review](https://discord.com/channels/@me/1550165647911034940/1566133226446262495).
-- **ARC-3 companion:** [NVARC3 juggernaut with CPMP pointing toward Tufa](art/arc3-nvarc3-juggernaut.png) · [provenance](art/arc3-provenance.json). This is the requested revision, delivered for review; do not assume final approval. The first image in that edit chain is [preserved](art/arc3-nvarc3-juggernaut-first-draft.png) with its [provenance](art/arc3-first-draft-provenance.json). CPMP is above, Gal is lower left, Darragh is the starry figure, Ivan is at the prism. The Tufa spider flag is a fictional editorial symbol. Helmeted background figures are anonymous, not a roster count. [Discord review](https://discord.com/channels/@me/1550165647911034940/1566137483677278311).
-- To publish, copy the selected clean cover to a new versioned `client/public/news-images/` path and register its provenance and relevant use according to the art desk. Do not overwrite the references or reuse the ARC-2 two-person cast as the full ARC-3 roster. Refresh cast and leaderboard evidence first.
+- **ARC-3 companion:** [NVARC3 juggernaut with CPMP pointing toward Tufa](art/arc3-nvarc3-juggernaut.png) · [provenance](art/arc3-provenance.json). This earlier position revision was delivered for review; the Saturday special uses a later rabbit revision. The first image in that edit chain is [preserved](art/arc3-nvarc3-juggernaut-first-draft.png) with its [provenance](art/arc3-first-draft-provenance.json). CPMP is above, Gal is lower left, Darragh is the starry figure, Ivan is at the prism. The Tufa spider flag is a fictional editorial symbol. Helmeted background figures are anonymous, not a roster count. [Discord review](https://discord.com/channels/@me/1550165647911034940/1566137483677278311).
+- The published special uses versioned covers and records the rabbit revision in the artwork archive. Keep the ARC-2 duo distinct from the seven-person ARC-3 roster.
 
 The complete article was sent to Discord as three messages starting [here](https://discord.com/channels/@me/1550165647911034940/1566132306190667903). Do not resend it as a new publication announcement; the preview is not a published article link. The earlier starry duo and original avatar were shown [here](https://discord.com/channels/@me/1550165647911034940/1566133066320318644).
