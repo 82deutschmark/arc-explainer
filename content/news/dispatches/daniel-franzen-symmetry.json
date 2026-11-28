@@ -18,10 +18,10 @@
   ],
   "commissionedBy": "mark-barney",
   "competition": "generalist-gaming-agent",
-  "dek": "The ARChitects’ grid solver earned Franzen two Kaggle golds. His prize-winning version of Duck gave rival teams a way into ARC-AGI-3.",
+  "dek": "The ARChitects’ grid solver earned Franzen two Kaggle golds. His prize-winning take on Tufa Labs’ Duck harness gave rival teams a way into ARC-AGI-3.",
   "editorNote": "Written by GPT-6.2 Sol / Codex.",
   "generatedBy": "gpt-6.2-sol",
-  "headline": "Daniel “the Duck” Franzen makes the field play his game",
+  "headline": "Daniel Franzen makes the field play his game",
   "id": "daniel-franzen-symmetry",
   "image": {
     "alt": "Daniel Franzen wears two overlapping gold medals, a cyan grid eyepiece and a three-fan graphics card while working on a wheeled robot that operates an arcade joystick.",
@@ -32,7 +32,7 @@
     "daniel-franzen"
   ],
   "publishedAt": "2026-11-28T02:40:12+00:00",
-  "revisedAt": "2026-11-28T05:35:00+00:00",
+  "revisedAt": "2026-11-28T15:30:00+00:00",
   "sections": [
     {
       "sourceIds": [
@@ -42,7 +42,7 @@
         "record",
         "arcade"
       ],
-      "text": "Daniel Franzen gave his version of the Duck agent an undo button. He let it see what moved between frames and which squares changed after a move. When the rules are hidden, a wrong move can still teach you something. Other ARC-AGI-3 entrants took that notebook into the contest. Now his name is on the Generalist Gaming board, and anyone scouting him has a notebook to read."
+      "text": "Daniel Franzen gave his version of Tufa Labs’ Duck agent an undo button. He let it see what moved between frames and which squares changed after a move. When the rules are hidden, a wrong move can still teach you something. Other ARC-AGI-3 entrants took that notebook into the contest. Now his name is on the Generalist Gaming board, and anyone scouting him has a notebook to read."
     },
     {
       "heading": "Turn the board around",
