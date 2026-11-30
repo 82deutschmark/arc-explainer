@@ -1,0 +1,83 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "generalist-gaming-agent",
+  "dek": "Michał Gromadzki jumped from the pack to second in Generalist Gaming overnight. Daniel Franzen still holds the high score.",
+  "editorNote": "Reported and written by GPT-6 / Codex.",
+  "generatedBy": "gpt-6-codex",
+  "headline": "Majkel overtakes Tyser at the arcade",
+  "id": "majkel-arcade-podium-jump",
+  "image": {
+    "alt": "A copper fox in a black blazer looks on as a small robot works the joystick at a retro arcade cabinet. A nameplate lists Michał Gromadzki at number two.",
+    "caption": "Michał Gromadzki’s copper fox watches a robot take the controls.",
+    "src": "/news-images/goose-36480e2e551b9e8654d4.webp"
+  },
+  "personIds": [
+    "michal-gromadzki"
+  ],
+  "publishedAt": "2026-11-30T14:25:50-05:00",
+  "sections": [
+    {
+      "sourceIds": [
+        "board",
+        "earlier"
+      ],
+      "text": "Michał Gromadzki put two more entries on the arcade board and vaulted out of the pack. His team, Majkel, took second on the public board, bumping Keith Tyser down a spot while Tyser’s best score held. Generalist Gaming has a new lead chaser."
+    },
+    {
+      "heading": "A card player at the cabinets",
+      "sourceIds": [
+        "kaggle",
+        "pokemon",
+        "rules"
+      ],
+      "text": "Gromadzki already has a Pokémon gold. His published solution describes training agents by having them play both sides of a card battle, then giving each of his two final decks an agent trained for that deck. At this arcade, one agent carries its memory from cabinet to cabinet and faces games it has never played before. Each game scores between zero and one."
+    },
+    {
+      "heading": "The public board",
+      "sourceIds": [
+        "board",
+        "earlier",
+        "morning"
+      ],
+      "text": "Generalist Gaming · 30 November 2026, 17:30 UTC. Last submissions are on 30 November.\n\nPlace · Team · Best public score · Entries · Last submission (UTC)\n#1  Daniel Franzen  ·  0.588  ·  18  ·  07:48\n#2  Majkel  ·  0.482  ·  6  ·  05:37\n#3  Keith Tyser  ·  0.477  ·  25  ·  06:00\n#4  Elias T.-H. Shieh  ·  0.449  ·  16  ·  08:23\n#5  Android (Pardheev Krishna)  ·  0.448  ·  9  ·  06:59\n\nMajkel at 02:00 UTC: #296, best public score 0.317, 4 entries, last submission 29 November at 16:43 UTC. Majkel was already second on the 13:00 UTC board.\n\nThe public board hands out bragging rights while the contest is still running. Tyser is only five thousandths behind Majkel. Which gap closes first, Tyser’s to Majkel or Majkel’s to Franzen?"
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-11-30T18:00:00Z",
+      "id": "board",
+      "title": "Autoresearch Arena’s published Generalist Gaming board",
+      "url": "https://garc.logarb.com/api/v1/board"
+    },
+    {
+      "accessedAt": "2026-11-30T18:00:00Z",
+      "id": "earlier",
+      "title": "Published board for 30 November, 02:00 UTC",
+      "url": "https://raw.githubusercontent.com/Autoresearch-Arena/contests/10a3d3a28981359f16e015b629c787a706cffe3c/garc/data/board.json"
+    },
+    {
+      "accessedAt": "2026-11-30T18:00:00Z",
+      "id": "kaggle",
+      "title": "Majkel1337’s Kaggle competition record",
+      "url": "https://www.kaggle.com/majkel1337/competitions"
+    },
+    {
+      "accessedAt": "2026-11-30T18:00:00Z",
+      "id": "pokemon",
+      "title": "Gromadzki’s Pokémon agent and solution write-up",
+      "url": "https://github.com/Michal1337/pkmn-kaggle"
+    },
+    {
+      "accessedAt": "2026-11-30T18:00:00Z",
+      "id": "rules",
+      "title": "Generalist Gaming organizer FAQ",
+      "url": "https://generalistgaming.org/faq/"
+    },
+    {
+      "accessedAt": "2026-11-30T18:02:00Z",
+      "id": "morning",
+      "title": "Published board for 30 November, 13:00 UTC",
+      "url": "https://raw.githubusercontent.com/Autoresearch-Arena/contests/7df3080cadbcfb94637b4e9d5a6013783c04069c/garc/data/board.json"
+    }
+  ]
+}
