@@ -1,5 +1,28 @@
 # ARC Daily Digest posts on X
 
+## Publishing cadence and fresh-art release gate
+
+Boss directive, 1 November 2026; maintained by GPT-6.1 Sol.
+Keep the 6 am and 6 pm Eastern editions and 2:20 pm recap as the normal rhythm.
+Across editions, recap, cards and specials together, schedule no more than three routine
+X posts per Eastern calendar day and leave at least three hours between them. A special
+replaces a routine slot rather than adding to it. Only a material breaking development or
+time-critical deadline update warrants an exception; record its reason and fresh evidence.
+Check the native X scheduled queue as well as local outboxes before reserving a slot.
+Use America/New_York wall time, including daylight-saving changes.
+
+Every new story or separate social feature needs an unused, reviewed illustration.
+Check publication inventory, prior outboxes and the native scheduled queue by original asset
+and hash. Renaming, recropping or changing score overlays does not make old art new.
+The original illustration may accompany that same story's first website/X announcement;
+this is distribution of one package, not permission to recycle it into another story.
+Approved character references and likeness inputs remain reusable for a new composition.
+If no eligible art exists, hold the unsent item with a specific fresh-art blocker. Preserve
+its text and approval; do not silently substitute a stock picture or release text-only.
+A local hold does not cancel a native X schedule: clear the affected native schedule and
+save the post as a draft, recording the outcome. Never alter already-published items.
+
+
 > Cards: read [CARD_PLAYBOOK.md](CARD_PLAYBOOK.md) before featuring anyone. Every named competitor, sponsor and team gets a card lookup and a card link; the story page shows their real cards.
 
 Follow the [head editor's completion order](FINISHING.md) for every manual or scheduled post.
@@ -140,6 +163,14 @@ Save the confirmed Discord delivery in `discord.receiptPath`. The receipt record
 the edition link. Save `approval` with `approved: true`, `source: discord-reaction`, `messageId`,
 `imageSha256`, `checkedAt`, `userId`, `userIsBot: false` and `emoji`. An explicit release-specific
 editor waiver instead uses `source: editor-waiver` and the exact `instruction`; never invent one.
+For a cited reserved front-page feature, reuse its genuine original cover preview rather
+than posting it again. The helper accepts its original feature URL and source-image hash
+only when the receipt's feature ID and image path match the published feature provenance.
+Legacy CLI receipts must prove successful delivery, channel, message and media identity
+through their saved send result. Approval remains bound to that original delivered hash
+and message; PNG conversion does not require a new reaction. Preserve the original receipt.
+The current edition URL, exact converted PNG and X composer review are still required.
+
 Then run, with the saved attachment hash:
 
 ```sh

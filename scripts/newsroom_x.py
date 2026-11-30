@@ -1,6 +1,6 @@
 #!/usr/bin/env python3.13
 # Author: GPT-6 / Codex; GPT-6.1 Sol / Codex; GPT-6 Sol / Codex
-# Date: 2026-10-29 (required #Kaggle in new X drafts and guarded posting)
+# Date: 30-October-2026 (honor original reserved-feature artwork previews)
 # PURPOSE: Prepare afternoon X evidence and edition announcements with the current article's
 # reviewed custom artwork as the lead attachment and #Kaggle within the post budget.
 # Save exact image bytes for browser posting;
@@ -136,6 +136,56 @@ def edition_post(edition, day, root=ROOT):
     return post
 
 
+def validate_discord_preview(post, expected):
+    """Validate genuine delivery and approval without attesting to an X composer."""
+    media = post['media']
+    receipt_path = (post.get('discord') or {}).get('receiptPath')
+    if not receipt_path:
+        raise ValueError('finished edition image needs a confirmed Discord receipt')
+    delivery = load(receipt_path)
+    approval = post.get('approval') or {}
+    # Older commissioned covers were delivered as their original WebP, before the
+    # edition existed. Resolve that provenance, not a guessed replacement receipt.
+    delivered_sha = media['sha256']
+    preview_link = post['link']
+    destination = delivery.get('destination')
+    if not destination and delivery.get('channelId'):
+        raw = json.loads(delivery.get('stdout') or '{}')
+        payload = raw.get('payload') or {}
+        result = payload.get('result') or {}
+        if (delivery.get('returncode') == 0 and raw.get('dryRun') is False
+                and raw.get('channel') == 'discord'
+                and raw.get('messageId') == delivery.get('messageId')
+                and payload.get('deliveryStatus') == 'sent'
+                and payload.get('to') == 'channel:' + delivery['channelId']
+                and result.get('messageId') == delivery.get('messageId')
+                and payload.get('mediaUrl') == delivery.get('imagePath')):
+            destination = payload['to']
+    if expected.get('featureId') and delivery.get('imageSha256') == expected['sourceSha256']:
+        delivered_sha = expected['sourceSha256']
+        preview_link = SITE + '/news/' + expected['featureId']
+        if (delivery.get('articleId') != expected['featureId']
+                or delivery.get('imagePath') != expected['sourcePath']
+                or file_sha(delivery['imagePath']) != delivered_sha):
+            raise ValueError('original preview does not match the cited reserved feature')
+    if (delivery.get('state') != 'sent' or not delivery.get('messageId')
+            or destination != 'channel:1550165647911034940'
+            or delivery.get('imageSha256') != delivered_sha
+            or preview_link not in delivery.get('message', '')):
+        raise ValueError('finished image and edition link need a confirmed Discord receipt')
+    if (approval.get('approved') is not True
+            or approval.get('messageId') != delivery['messageId']
+            or approval.get('imageSha256') != delivered_sha):
+        raise ValueError('awaiting Discord approval for this exact attachment')
+    if approval.get('source') == 'discord-reaction':
+        if not approval.get('userId') or approval.get('userIsBot') is not False or not approval.get('emoji'):
+            raise ValueError('approval needs an identified person reaction, not the bot')
+    elif approval.get('source') != 'editor-waiver' or not approval.get('instruction'):
+        raise ValueError('approval requires a person reaction or explicit editor waiver')
+    stamp(approval['checkedAt'])
+    return {'messageId': delivery['messageId'], 'imageSha256': delivered_sha}
+
+
 def begin_posting(target, attached_image_sha256, attachment_reviewed=False, root=ROOT):
     """Guard the only agent-controlled edition draft -> posting transition; never sends."""
     post = load(target)
@@ -163,26 +213,7 @@ def begin_posting(target, attached_image_sha256, attachment_reviewed=False, root
     import hashlib
     if hashlib.sha256(buffer.getvalue()).hexdigest() != media['sha256']:
         raise ValueError('PNG attachment differs from the published illustration')
-    receipt_path = (post.get('discord') or {}).get('receiptPath')
-    if not receipt_path:
-        raise ValueError('finished edition image needs a confirmed Discord receipt')
-    delivery = load(receipt_path)
-    approval = post.get('approval') or {}
-    if (delivery.get('state') != 'sent' or not delivery.get('messageId')
-            or delivery.get('destination') != 'channel:1550165647911034940'
-            or delivery.get('imageSha256') != media['sha256']
-            or post['link'] not in delivery.get('message', '')):
-        raise ValueError('finished image and edition link need a confirmed Discord receipt')
-    if (approval.get('approved') is not True
-            or approval.get('messageId') != delivery['messageId']
-            or approval.get('imageSha256') != media['sha256']):
-        raise ValueError('awaiting Discord approval for this exact attachment')
-    if approval.get('source') == 'discord-reaction':
-        if not approval.get('userId') or approval.get('userIsBot') is not False or not approval.get('emoji'):
-            raise ValueError('approval needs an identified person reaction, not the bot')
-    elif approval.get('source') != 'editor-waiver' or not approval.get('instruction'):
-        raise ValueError('approval requires a person reaction or explicit editor waiver')
-    stamp(approval['checkedAt'])
+    validate_discord_preview(post, expected)
     post.update(state='posting', postingReview={'imageSha256': media['sha256'],
                 'link': post['link'], 'message': post['message'], 'attachmentReviewed': True,
                 'reviewedAt': datetime.now(UTC).isoformat()})

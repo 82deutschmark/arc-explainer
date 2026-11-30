@@ -33,6 +33,12 @@
 - **Fronts look finished.** A square portrait in the wide window now sits on a soft blurred copy of itself instead of blank paper bars; share previews keep their exact-art contract.
 - Validation: card collection, image, share-image, route and view checks pass against a fresh production build.
 
+### Version 9.159.21  Oct 30, 2026
+
+- **Honor existing reserved-feature previews** (Author: GPT-6.1 Sol / Codex). Accept the genuine original feature URL and WebP receipt for a cited front-page cover, validating legacy delivery identity and binding approval to its original bytes. Preserve exact PNG conversion, current edition link, compose review and send-once protection; no duplicate preview or reaction required.
+- Separate read-only Discord readiness validation from the posting transition. Add acceptance and rejection coverage for original previews, wrong features/channels/images and failed sends. Plan: `docs/plans/2026-10-30-artwork-receipt-compatibility.md`.
+
+
 ### Version 9.159.20  Oct 29, 2026
 
 - **Correct NT to his own yellow-bird avatar** (Author: GPT-6 / Codex). Replace the mistaken banana-kitten identity on P066, the people portrait and active character references using the Boss-supplied Kaggle screenshot. Correct NT's figure in the full Turducken crew and T014 too. Keep Keith's separate black-capped mascot and the rest of the crew intact.

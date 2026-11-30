@@ -1,5 +1,28 @@
 # Native illustrations for the ARC Daily Digest
 
+## Publishing cadence and fresh-art release gate
+
+Boss directive, 1 November 2026; maintained by GPT-6.1 Sol.
+Keep the 6 am and 6 pm Eastern editions and 2:20 pm recap as the normal rhythm.
+Across editions, recap, cards and specials together, schedule no more than three routine
+X posts per Eastern calendar day and leave at least three hours between them. A special
+replaces a routine slot rather than adding to it. Only a material breaking development or
+time-critical deadline update warrants an exception; record its reason and fresh evidence.
+Check the native X scheduled queue as well as local outboxes before reserving a slot.
+Use America/New_York wall time, including daylight-saving changes.
+
+Every new story or separate social feature needs an unused, reviewed illustration.
+Check publication inventory, prior outboxes and the native scheduled queue by original asset
+and hash. Renaming, recropping or changing score overlays does not make old art new.
+The original illustration may accompany that same story's first website/X announcement;
+this is distribution of one package, not permission to recycle it into another story.
+Approved character references and likeness inputs remain reusable for a new composition.
+If no eligible art exists, hold the unsent item with a specific fresh-art blocker. Preserve
+its text and approval; do not silently substitute a stock picture or release text-only.
+A local hold does not cancel a native X schedule: clear the affected native schedule and
+save the post as a draft, recording the outcome. Never alter already-published items.
+
+
 > **Boss's hard image limit, 30 October 2026:** at most **two native image generations, including revisions**, between editor feedback. Show the results, say when finished, then stop; no silent next batch. Read the overriding corrections in [CARD_ART_BRIEF.md](CARD_ART_BRIEF.md): glamorous idealized illustrated faces, story-specific roles and settings, existing art reused first, no literal photo heads. Jeroen's world is the Tufa Citadel with black spiders, enormous GPU racks and restrained crimson; the whole Tufa crew is assigned to another assistant.
 
 > **Card Cabinet art follows [CARD_ART_BRIEF.md](CARD_ART_BRIEF.md) (30 October 2026, the Boss's direction).** Cards are renderings of the real competitor with no text in the picture and room for code-drawn tier borders and statistics. Where this file disagrees about card art, the brief wins. What each card needs: [CARD_ART_NEEDS.md](CARD_ART_NEEDS.md).

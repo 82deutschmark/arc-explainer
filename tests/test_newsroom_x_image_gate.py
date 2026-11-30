@@ -1,5 +1,5 @@
 # Author: GPT-6 / Codex; GPT-6.1 Sol / Codex
-# Date: 2026-10-29
+# Date: 30-October-2026
 # PURPOSE: Reject missing #Kaggle, over-budget copy, text-only edition sends, replaced attachments, wrong article links,
 # unapproved or bot-approved Discord previews and repeated posting attempts. Exercise
 # real image bytes and protected outboxes without sending or accessing the network.
@@ -156,6 +156,42 @@ class EditionImageGateTests(unittest.TestCase):
         # No mocked validator: resolve the real native cover through the published feature.
         result = x.begin_posting(self.outbox, self.post['media']['sha256'], True, self.root)
         self.assertEqual(result['state'], 'posting')
+
+    def original_feature_preview(self):
+        self.feature()
+        self.post['media'] = x.edition_media(self.article, self.root)
+        x.prepare_media(self.post, self.outbox)
+        self.delivery = {'state': 'sent', 'messageId': '123', 'channelId': '1550165647911034940',
+                         'articleId': 'reserved-feature', 'imagePath': self.post['media']['sourcePath'],
+                         'imageSha256': self.post['media']['sourceSha256'],
+                         'message': x.SITE + '/news/reserved-feature', 'returncode': 0}
+        self.delivery['stdout'] = json.dumps({'dryRun': False, 'channel': 'discord', 'messageId': '123',
+            'payload': {'to': 'channel:1550165647911034940', 'deliveryStatus': 'sent',
+                        'mediaUrl': self.delivery['imagePath'], 'result': {'messageId': '123'}}})
+        self.post['approval']['imageSha256'] = self.delivery['imageSha256']
+        self.receipt.write_text(json.dumps(self.delivery))
+        self.save()
+
+    def test_original_webp_preview_approval_survives_edition_png_conversion(self):
+        self.original_feature_preview()
+        before = self.receipt.read_bytes()
+        result = x.begin_posting(self.outbox, self.post['media']['sha256'], True, self.root)
+        self.assertEqual(result['state'], 'posting')
+        self.assertEqual(self.receipt.read_bytes(), before)
+
+    def test_original_preview_rejects_wrong_feature_channel_hash_and_failed_send(self):
+        self.original_feature_preview()
+        for field, value in [('articleId', 'unrelated-feature'), ('channelId', 'other-channel'),
+                             ('imageSha256', 'wrong-image'), ('returncode', 1),
+                             ('message', x.SITE + '/news/unrelated-feature')]:
+            with self.subTest(field=field):
+                original = copy.deepcopy(self.delivery)
+                self.delivery[field] = value
+                self.receipt.write_text(json.dumps(self.delivery))
+                self.assert_rejected_without_mutation(lambda: x.begin_posting(
+                    self.outbox, self.post['media']['sha256'], True, self.root))
+                self.delivery = original
+                self.receipt.write_text(json.dumps(original))
 
     def test_reserved_cover_rejects_changed_bytes_or_missing_feature_citation(self):
         image = self.feature()
