@@ -1,4 +1,14 @@
 /**
+ * Author: Claude Opus 5.5 Medium
+ * Date: 29-Nov-2026
+ * PURPOSE: The Boss's showcase pages are open to search again: /elo ("Can You Spot Slop?", his favourite part of the
+ *          site) and its leaderboard, and the ARC-AGI-2 hard set with its findings, which had been marked noindex as an
+ *          "early experiment" and as "team research". Each now has a real title, description and crawlable summary.
+ *          The other early-2025 experiments (discussion, model browser, explanation feedback) stay archived.
+ *          /arc2/hard-set/lookalikes gets a (noindex) entry, so crawlers stop getting a 404 for a page that exists.
+ * SRP/DRY check: Pass - same route table; the four pages moved from the hidden list to full entries.
+ */
+/**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; existing contributors credited below; Claude Sonnet 5.5; GPT-6 Astra Extra high; Claude Opus 5.5
  * Date: 14-Nov-2026; 09-November-2026
  * 14-Nov-2026 (Claude Opus 5.5, profiles-articles): removed the /news/competitors and /news/people route meta; both
@@ -401,7 +411,6 @@ const ADDITIONAL_PAGES: [string, string, string, boolean?][] = [
   ['/discussion', 'ARC puzzle discussions (archived)', 'An early experiment in iterative model self-discussion about ARC puzzles, kept by direct link.', true],
   ['/leaderboards', 'Model rankings retired', 'The old model and trustworthiness rankings have been retired because their measures and data are outdated.', true],
   ['/models', 'ARC model results browser (archived)', 'An early browser of language models evaluated on ARC puzzles, kept by direct link.', true],
-  ['/elo/leaderboard', 'ARC explanation Elo leaderboard (archived)', 'An early experiment ranking models by pairwise votes on explanations, kept by direct link.', true],
   ['/feedback', 'ARC Prize feedback', 'Missing ARC-3 community resources, public-game guides ARC Prize is welcome to host, and a request to make model attempts inspectable.'],
   ['/explanation-feedback', 'ARC explanation feedback (archived)', 'An early experiment collecting reader feedback on model explanations, kept by direct link.', true],
   ['/model-comparison', 'Compare ARC model results', 'Compare recorded model performance across ARC puzzles and datasets.'],
@@ -434,7 +443,6 @@ const ADDITIONAL_PAGES: [string, string, string, boolean?][] = [
   ['/admin/models', 'Model administration', 'Manage ARC Explainer model configuration.', true],
   ['/admin/ingest-hf', 'Hugging Face ingestion', 'Import model evaluation records.', true],
   ['/admin/openrouter', 'OpenRouter administration', 'Manage model catalog integration.', true],
-  ['/elo', 'Compare ARC explanations', 'Compare two model explanations of an ARC puzzle.', true],
   ['/test-solution', 'Test an ARC solution', 'Check a proposed solution to an ARC puzzle.', true],
   ['/debate', 'ARC model debate', 'Start a model debate about an ARC puzzle.', true],
   ['/council', 'ARC model council', 'Run a multi-model discussion of an ARC puzzle.', true],
@@ -442,8 +450,8 @@ const ADDITIONAL_PAGES: [string, string, string, boolean?][] = [
   ['/poetiq', 'Poetiq ARC solver', 'Explore the Poetiq ARC solver workflow.', true],
   ['/puzzle/beetree', 'Beetree ARC solver', 'Start a Beetree ARC solver session.', true],
   ['/worm-arena/live', 'Live Worm Arena match', 'Watch a live language-model Snake match.', true],
-  ['/arc2/hard-set', 'ARC-2 hard set research', 'Team research on ARC-2 hard-set puzzles.', true],
-  ['/arc2/hard-set/findings', 'ARC-2 hard set findings', 'Team findings from ARC-2 hard-set research.', true],
+  // Registered so it answers 200 instead of a 404 to crawlers; kept out of search like the training sets it shows.
+  ['/arc2/hard-set/lookalikes', 'ARC-AGI-2 hard set lookalikes', 'One generated copy of each kind of hard-set puzzle the team trained on.', true],
   ['/arc2/capped', 'ARC-2: the always-capped test outputs', 'Inspect Lattice’s reported 22 always-capped test outputs across 20 ARC-2 tasks, with inputs, known solutions and task links.', true],
   ['/team/login', 'Team sign-in', 'Sign in to the ARC Mutants team pages.', true],
   ['/team/arc2-runs', 'ARC-AGI-2 runs (team)', 'Team-only record of ARC Mutants submissions.', true],
@@ -452,3 +460,35 @@ const ADDITIONAL_PAGES: [string, string, string, boolean?][] = [
 for (const [route, name, description, noindex] of ADDITIONAL_PAGES) {
   ROUTE_META_TAGS[route] = { title: `${name} | ARC Explainer`, description, url: `${SITE}${route}`, noindex };
 }
+
+// The Boss's showcase pages, open to search (29-Nov-2026): "Can You Spot Slop?" is his favourite part of the site and
+// the ARC-AGI-2 hard set is the team's public research, so both are indexed, in the sitemap and in the discovery
+// links. Each carries a crawlable summary; no figures that would go stale.
+ROUTE_META_TAGS['/elo'] = {
+  title: 'Can You Spot Slop? Two AI explanations of one ARC puzzle | ARC Explainer',
+  description: 'Two anonymous AI models explain the same ARC puzzle and both sound sure of themselves. Vote for the one that actually understands it, or call both slop. Built by Mark Barney.',
+  url: `${SITE}/elo`,
+  type: 'website',
+  keywords: 'Can You Spot Slop, AI slop, ARC-AGI, ARC puzzles, LLM explanations, AI reasoning, blind test, model comparison, Elo',
+  bodyHtml: `<main><h1>Can You Spot Slop?</h1><p>A blind taste test for AI explanations. Two anonymous models explain the same ARC puzzle, and both sound completely sure of themselves. You vote for the one that actually gets it, or call both slop, and only then does the page show which models they were and what the right answer was.</p><p>Sometimes a model was handed the correct answer and only asked to explain why it is right, and it still could not. Every vote goes into an Elo rating of which models really understand what they say.</p><p>Built by Mark Barney in September 2025. <a href="/elo/leaderboard">The leaderboard</a> · <a href="/browser">Every ARC puzzle with its model explanations</a> · <a href="/analytics">Model results archive</a></p></main>`,
+};
+ROUTE_META_TAGS['/elo/leaderboard'] = {
+  title: 'Can You Spot Slop? leaderboard | ARC Explainer',
+  description: 'AI models ranked by blind human votes on their explanations of ARC puzzles in Can You Spot Slop?, ARC Explainer’s explanation taste test.',
+  url: `${SITE}/elo/leaderboard`,
+  type: 'website',
+};
+ROUTE_META_TAGS['/arc2/hard-set'] = {
+  title: 'The ARC-AGI-2 hard set: puzzles AI has not solved | ARC Explainer',
+  description: 'The public ARC-AGI-2 evaluation puzzles that no logged AI attempt has solved, or only one or two have, with every attempt on file, each rule in plain words and where the models slip.',
+  url: `${SITE}/arc2/hard-set`,
+  type: 'website',
+  keywords: 'ARC-AGI-2, hardest ARC puzzles, unsolved ARC puzzles, ARC Prize 2026, AI reasoning benchmark, frontier models',
+  bodyHtml: `<main><h1>The ARC-AGI-2 hard set</h1><p>The public ARC-AGI-2 evaluation puzzles that no logged AI attempt has solved, or only one or two have. The list is drawn from every scored attempt in ARC Explainer, including the ARC Prize team's own published runs of frontier models, and it updates as new results arrive.</p><p>Each puzzle comes with its rule in a few plain words, the spot where the models go wrong, and every recorded attempt.</p><p><a href="/arc2/hard-set/findings">Why these puzzles are hard</a> · <a href="/analytics">Model results archive</a> · <a href="/arc2">ARC-1 and ARC-2 resources</a></p></main>`,
+};
+ROUTE_META_TAGS['/arc2/hard-set/findings'] = {
+  title: 'Why the ARC-AGI-2 hard set is hard | ARC Explainer',
+  description: 'Why the hardest public ARC-AGI-2 puzzles beat AI models: the rule found but carried out wrong, secrets spread across the examples, chains decided by eye, and recount loops.',
+  url: `${SITE}/arc2/hard-set/findings`,
+  type: 'website',
+};

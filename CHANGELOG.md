@@ -1,3 +1,7 @@
+### Version 9.164.61 · November 29, 2026
+
+- Search engines can find the Boss's showcase pages again: "Can You Spot Slop?" (/elo) and its leaderboard, and the ARC-AGI-2 hard set with its findings page. An October cleanup had marked them "noindex" as an early experiment and as team research, so search engines were told to skip his favourite page. Each now has a real title, description and crawlable summary, sits in the sitemap, and is in the site's discovery links. The other early-2025 experiments he asked to archive (discussion, model browser, explanation feedback) stay archived. The hard set's lookalikes page now answers crawlers normally instead of with a 404 (it stays out of search). Files: shared/routes.ts, shared/seo.ts. Claude Opus 5.5 Medium.
+
 ### Version 9.164.60 · November 28, 2026
 
 - The second Franzen story no longer calls him Daniel “the Duck” Franzen. Duck is Tufa Labs’ harness, built by Jeroen Cottaar and Tufa Labs, and Franzen built on it, so the nickname gave him credit for their work. The headline drops it, and the summary and opening name Tufa Labs’ harness. Dated correction record added; readers see only “Updated”. Author: Claude Opus 5.5 Low.

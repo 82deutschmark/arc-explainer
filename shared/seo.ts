@@ -1,4 +1,10 @@
 /**
+ * Author: Claude Opus 5.5 Medium
+ * Date: 29-Nov-2026
+ * PURPOSE: The discovery links now include "Can You Spot Slop?" (/elo) and the ARC-AGI-2 hard set, both open to search.
+ * SRP/DRY check: Pass - one discovery list.
+ */
+/**
  * Author: GPT-6 / Codex (reasoning effort not exposed); existing contributors credited below; GPT-6 Astra Extra high
  * Date: 03-November-2026
  * PURPOSE: Connect existing public play and reference delivery to approved games and crawlable URLs.
@@ -92,6 +98,7 @@ export const DISCOVERY_LINKS = [
   ['/kaggle-leaderboard/arc-2', 'ARC-AGI-2 leaderboard'], ['/arc3/games', 'Game guides'],
   ['/arc3/slippery-seven', 'Slippery Seven'], ['/arc3/gallery', 'Play ARC-AGI-3 games'], ['/arc3', 'ARC-AGI-3 engine explained'],
   ['/arc3/hypotheses', 'Research'], ['/browser', 'ARC puzzles'], ['/analytics', 'Model results archive'],
+  ['/elo', 'Can You Spot Slop?'], ['/arc2/hard-set', 'ARC-AGI-2 hard set'],
   ['/about', 'About'],
 ] as const;
 export function discoveryHtml(): string {
