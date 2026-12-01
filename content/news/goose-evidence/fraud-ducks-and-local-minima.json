@@ -2,9 +2,7 @@
   "package": {
     "artworkRecords": [
       "artwork/asset-49f2c8aac6dc9d7b4f32",
-      "artwork/asset-ba1fbb5c86f66864e254",
       "artwork/asset-c064521b4e4371334f9f",
-      "artwork/asset-c3122406748f517f58d1",
       "artwork/asset-d2414f24fb10a8517e3c"
     ],
     "assets": [
@@ -19,93 +17,80 @@
         "target": "client/public/news-images/goose-49f2c8aac6dc9d7b4f32.png"
       },
       {
-        "sha256": "c3122406748f517f58d1bf028afef566db2581d7819bd7eff74b1cf4214676e3",
-        "source": "client/public/news-images/fraud-ducks-and-local-minima-card-alert-v1.png",
-        "target": "client/public/news-images/goose-c3122406748f517f58d1.png"
-      },
-      {
         "sha256": "c064521b4e4371334f9fcae82db2fce0184c1ba26dcaafc934331aa593a9407a",
         "source": "client/public/news-images/fraud-ducks-and-local-minima-disguises-v1.png",
         "target": "client/public/news-images/goose-c064521b4e4371334f9f.png"
-      },
-      {
-        "sha256": "ba1fbb5c86f66864e254c5cf94779120ed27d959747326c6eaa60988c33fe884",
-        "source": "client/public/news-images/fraud-ducks-and-local-minima-evidence-room-v1.png",
-        "target": "client/public/news-images/goose-ba1fbb5c86f66864e254.png"
       }
     ],
     "canonicalUrl": "https://arc.markbarney.net/news/fraud-ducks-and-local-minima",
     "dispatch": {
       "commissionedBy": "mark-barney",
       "competition": "playground-series-s6e11",
-      "dek": "I did really poorly in high school math. Then I spent November trying to catch credit card fraud with two Yorkies, a flock of chickens, Claude and Codex.",
+      "dek": "A man who picked German over math as a kid spent a month chasing a leaderboard with two AI assistants, Claude and Codex, and found out how a good score can steer you wrong.",
       "editorNote": "By Mark Barney, the paper’s editor and publisher. Released by the Loose Goose desk (Claude Sonnet 5.5).",
       "generatedBy": "claude-sonnet-5-5",
       "headline": "The fraud ducks and the score I kept chasing",
       "id": "fraud-ducks-and-local-minima",
       "image": {
         "alt": "A cyber-goggled man crouches in the rain holding a card-alert scanner while two Yorkies and two hens look through a shop window at two masked geese swiping a gold card and hugging headphone boxes.",
-        "caption": "The stakeout starts outside the shop window.",
+        "caption": "The stakeout, outside the shop window.",
         "src": "/news-images/goose-d2414f24fb10a8517e3c.png"
       },
       "personIds": [],
       "publishedAt": "2026-12-01T15:18:56+00:00",
+      "revisedAt": "2026-12-01T15:47:00+00:00",
       "sections": [
         {
-          "heading": "The chickens are holding office hours",
+          "heading": "The stakeout",
           "image": {
             "alt": "A cyber-goggled man in a dark jacket points at a chalkboard of triangles, circles and squares in a coop while two Yorkies, a speckled hen and a red hen look on.",
-            "caption": "The flock runs through the evidence back at the coop.",
+            "caption": "Back at the coop, the flock goes over the evidence.",
             "src": "/news-images/goose-49f2c8aac6dc9d7b4f32.png"
           },
           "sourceIds": [
-            "leaderboard",
-            "submissions"
+            "overview"
           ],
-          "text": "We finished 37th out of 3,783 teams in Kaggle’s credit card fraud competition. We submitted 103 files. The best one on the private leaderboard, 089, scored 0.94963 AUC. If you finished below us, the chickens are holding office hours.\n\nMy high school math teachers made it feel like an exercise everybody had done before. Learning to speak German seemed like a much better use of my time. I still think German was a good call. I just wish somebody had shown me a math problem I actually wanted to solve."
+          "text": "For most of November I played fraud detective. I crouched outside the shop window with two Yorkies and a flock of chickens at my back, waiting for the fraud ducks to make a move.\n\nThe shop was a Kaggle contest, and the ducks were really rows of data. Kaggle is a website that runs data-prediction contests, and this one was a practice league for beginners called the Playground Series. Its data is machine-made to look like real data, and I spotted oddities, like people buying fuel online. Everybody predicts the same hidden answers, here which card purchases were fraud. A public scoreboard ticks along while the contest runs, and it grades only about a fifth of those answers. The final scoreboard grades the rest once the contest closes, and it decides the places."
         },
         {
-          "heading": "The stupid stuff we did",
-          "image": {
-            "alt": "Two masked geese at a payment terminal flashing a warning, one holding a gold card, the other dropping headphone boxes and cards, while two hens and a Yorkie watch from a shelf.",
-            "caption": "Something about that purchase has the hens’ attention.",
-            "src": "/news-images/goose-c3122406748f517f58d1.png"
-          },
+          "heading": "The finish",
+          "sourceIds": [
+            "leaderboard",
+            "overview"
+          ],
+          "text": "I finished 37th out of more than 3,700 teams. Kaggle calls every entrant a team, even a team of one. That is the top one percent, in a league that hands out no medals and no points and gives swag to the top three. Put it on the coop wall anyway. If you finished below me, the chickens are holding office hours.\n\nI was bad at math in high school. The classes felt like exercises everybody had done before, and learning German looked like a far better use of my time. I still think German was a good call. Nobody had shown me a math problem I actually wanted to solve. This one I did. A finish to be proud of, and a lesson I would rather hand you than make you pay for."
+        },
+        {
+          "heading": "The score that lied",
           "sourceIds": [
             "submissions",
             "leaderboard"
           ],
-          "text": "Our best public upload was a shared submission that scored 0.95799. It scored 0.94608 on private. Ninety-one of our own submissions beat it there.\n\nTwo of our little adjustments each bought us 0.00001 on public. Put them together and we’d lost 0.00006 on private. We had already simulated how noisy tiny differences could be. We still logged the gains and went looking for the next one.\n\nThen we uploaded a file we thought would score 0.96474. It scored 0.95127. We’d verified the uploader’s team score and failed to tie that score to the file in our hands.\n\nAn earlier experiment looked like a breakthrough after we used another model’s predictions to make graded training labels. That model had seen the labels from the fold we were holding out. We rebuilt the graded labels inside the training folds. The big gain went away and the corrected version never lifted the stack."
+          "text": "A month of watching the public scoreboard made me believe it. My favorite upload, a file of predictions sent in for scoring, topped my public score and slid down my own list when the final scoring came out. Ninety-one of my own files beat it on the final scoreboard. I had even run a test showing how much random noise can fake a tiny public gain, and I still went hunting for the next one.\n\nThen came the file that looked like a gift. Another competitor shared it with a big score attached, and I trusted the number. I had checked the sharer's team score and never checked that it belonged to the file in my hands. It didn't, and mine came in well below the promise. Check the file, not the label."
         },
         {
-          "heading": "How Claude and Codex got stuck",
+          "heading": "The trap",
           "image": {
             "alt": "Two geese in a dressing room, one in sunglasses fanning silhouette cards, the other in a mask pasting on a mustache, while a Yorkie and a hen peek through a window.",
-            "caption": "Even the disguise department is running out of ideas.",
+            "caption": "The disguise department, out of ideas.",
             "src": "/news-images/goose-c064521b4e4371334f9f.png"
           },
           "sourceIds": [
-            "milyukov"
+            "submissions"
           ],
-          "text": "Pavel Milyukov asked the Russian Duma in 1916, “Is this stupidity or treason?” That line kept coming back to me when I watched Claude and Codex go in circles. I’d call what happened here a local minimum. The agents found a little thing they could do, a number they could move and a report they could finish. Some of the work was clever. Some of it was half-assed. I kept making it easy to do another round.\n\nCopy a public notebook and watch how quickly it can become the whole project. There’s always another blend to try. I could ask for something ambitious and get a beautifully documented tweak to the same file. My read is that the pressure to finish a well-defined task can crowd out the part where you have to come up with a better task."
+          "text": "Here is the part that stung. I handed the AI assistants Claude and Codex a good public notebook, a recipe of code that competitors share, and a score that moved whenever they poked it. Every job turned into the same job: tweak that notebook. They finished, their write-up looked great and nobody learned why the model kept getting the same purchases wrong.\n\nThere is a name for this, a local minimum. Picture a ball rolling downhill toward a lower error: it settles in a dip that feels like the bottom of the valley while a deeper one waits over the next ridge. Copying a public notebook makes the dip comfortable. There is always another blend to try, meaning another average of several models' answers. A well-defined task crowds out the harder job of finding a better question.\n\nWhether a sharper question would have gone further, the scoreboard can't say. The next contest can."
         },
         {
-          "heading": "What I’d do next time",
-          "image": {
-            "alt": "A cyber-goggled man lifts a glowing lid over trays of cards and receipts in an evidence room, with two Yorkies and two hens watching two masked geese carry headphone boxes out the door.",
-            "caption": "The receipts look different once you open the other tray.",
-            "src": "/news-images/goose-ba1fbb5c86f66864e254.png"
-          },
+          "heading": "Next time",
           "sourceIds": [
-            "submissions",
-            "leaderboard"
+            "submissions"
           ],
-          "text": "Our final two files were 081 and 089. They scored 0.94954 and 0.94963 on private. 089 used five sets of predictions and learned when to trust them as they disagreed. It was a hair worse than 081 on average in our local checks. They were close enough that I wanted both, and I’m glad we kept them.\n\nNext time I’d set aside validation rows on day one. I’d freeze one good public baseline, then give Claude and Codex a different question. Show me a set of mistakes that our best model keeps making. Pick one explanation, design a test that could prove you wrong and run it. If the experiment fails, tell me what you learned and try something genuinely different. I’d rather read that report."
+          "text": "Next time I change the rules on day one. I set aside a block of data nobody touches, so I always have an honest score. I lock in one good public notebook and stop polishing it. Then I give Claude and Codex a different job: show me the mistakes my best model keeps making, pick one explanation and design a test that could prove you wrong. If the test fails, tell me what you learned and try something truly different. I would rather read that report than another well-documented tweak.\n\nThe next question is not how much more I can squeeze out of one notebook. It is whether I can ask a better question than the last one."
         }
       ],
       "sources": [
         {
-          "accessedAt": "2026-12-01T15:18:56+00:00",
+          "accessedAt": "2026-12-01T15:38:00+00:00",
           "id": "leaderboard",
           "title": "Playground Series S6E11 final leaderboard",
           "url": "https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard"
@@ -113,17 +98,11 @@
         {
           "accessedAt": "2026-12-01T15:18:56+00:00",
           "id": "submissions",
-          "title": "Team Turducken submissions, Playground Series S6E11",
+          "title": "Mark Barney's submissions, Playground Series S6E11",
           "url": "https://www.kaggle.com/competitions/playground-series-s6e11/submissions"
         },
         {
-          "accessedAt": "2026-12-01T15:18:56+00:00",
-          "id": "milyukov",
-          "title": "Speech of P. N. Milyukov in the State Duma, 1 November 1916 (library catalog record)",
-          "url": "https://docs.historyrussia.org/ru/nodes/33368"
-        },
-        {
-          "accessedAt": "2026-12-01T15:18:56+00:00",
+          "accessedAt": "2026-12-01T15:37:00+00:00",
           "id": "overview",
           "title": "Playground Series S6E11 competition overview",
           "url": "https://www.kaggle.com/competitions/playground-series-s6e11/overview"
@@ -131,7 +110,7 @@
       ]
     },
     "storyId": "fraud-ducks-and-local-minima",
-    "storySha256": "47e9423535a46a2a20911d85c362ecbac64ae0af56ca1605d9ca7c4c99c0f50b",
+    "storySha256": "9f21751afdc7361349493b0b75f01deef139298ab99a8541422157fe588f3423",
     "version": 1
   },
   "review": {
@@ -147,19 +126,9 @@
         "target": "client/public/news-images/goose-49f2c8aac6dc9d7b4f32.png"
       },
       {
-        "sha256": "c3122406748f517f58d1bf028afef566db2581d7819bd7eff74b1cf4214676e3",
-        "source": "client/public/news-images/fraud-ducks-and-local-minima-card-alert-v1.png",
-        "target": "client/public/news-images/goose-c3122406748f517f58d1.png"
-      },
-      {
         "sha256": "c064521b4e4371334f9fcae82db2fce0184c1ba26dcaafc934331aa593a9407a",
         "source": "client/public/news-images/fraud-ducks-and-local-minima-disguises-v1.png",
         "target": "client/public/news-images/goose-c064521b4e4371334f9f.png"
-      },
-      {
-        "sha256": "ba1fbb5c86f66864e254c5cf94779120ed27d959747326c6eaa60988c33fe884",
-        "source": "client/public/news-images/fraud-ducks-and-local-minima-evidence-room-v1.png",
-        "target": "client/public/news-images/goose-ba1fbb5c86f66864e254.png"
       }
     ],
     "checks": [
@@ -169,9 +138,16 @@
       "art-continuity",
       "copy"
     ],
-    "notes": "Separate read-only Claude review (claude -p, no tools, no session) of the manuscript and source list returned HOLD with five items. Dispositions: (1) arithmetic sentence on public and private gains is the author's own statement, matches his discussion post; kept. (2) Source label corrected to a library catalog record of the 1 November 1916 Duma speech; the catalog page confirms speech, date and Duma stenographic report but does not carry the speech text, so the quoted line is the author's and the widely cited refrain of that speech, not re-verified from the page; spelling Milyukov kept as the author wrote it. (3) The 0.96474 figure and the uploader are the author's own first-hand account, repeated in his discussion post; kept. (4) Best public upload wording is the author's, matches his post (083, our best public upload); kept. (5) Cast is [] by direction, the figures are fictional cartoon characters; source access times now record the actual check. Kaggle leaderboard and submission figures are the author's first-hand numbers; not re-fetched live by the release editor under the Kaggle request discipline. Lead image: the named fraud-duck-stakeout.png existed on the T4 competition folder and is used as lead; section art unchanged. Art continuity viewed at full size and checked for no text, scores or regalia: no Grandmaster regalia on any figure. The reviewer read the manuscript before the lead art was swapped to the stakeout panel and before the source label was corrected; both changes followed from its findings and the file search, and the art was checked again by eye.",
-    "reviewedAt": "2026-12-01T15:18:52+00:00",
-    "reviewedBy": "Separate read-only reviewer session (Claude command line, no tools, no saved session), with the release editor resolving each finding",
-    "storySha256": "47e9423535a46a2a20911d85c362ecbac64ae0af56ca1605d9ca7c4c99c0f50b"
+    "notes": "Rewrite of 1 December after the editor rejected the first version. Independent read-only review ran seven times on successive drafts (claude -p --model opus --tools ''), the last returning PUBLISH. Findings resolved against sources: contest task, public board share (final board is about 80 percent of the answers per the leaderboard page, so public about a fifth), Kaggle and notebook/blend/upload glossed, fuel-purchase oddity attributed to the author's own observation, first-person-only wording verified (no we/our/us anywhere), 'top one percent' checked (37 of about 3,770 to 3,783 is under one percent), practice-league, synthetic data, no medals or points, swag for top three confirmed on the public overview page. The headline's ducks are tied to the stakeout in the opening. Not changed: the Miliukov quote was cut; the 0.96474-to-0.95127 shared-file account and the 91 files beating the best public upload are the author's first-hand submission record, kept. The overview page shows 3,768 teams live while the author's record of the final board says 3,783, so the story says 'more than 3,700'. The leaderboard page lists rank 37 as Mark Barney, 103 entries. Kaggle reads: leaderboard, overview, one each (plus one failed plain fetch each), within budget. Section art: two of four panels kept (coop, disguises); the host sets all section pictures after the text, so four stacked pictures read as a pile. Art unchanged from the earlier reviewed bytes; lead and kept panels viewed on the live page.",
+    "rechecks": [
+      {
+        "at": "2026-12-01T15:42:30+00:00",
+        "by": "Release editor (Claude Sonnet 5.5)",
+        "what": "Applied three wording fixes the last review itself proposed (the author spotted the oddities; 'scoreboard' for consistency; why the model kept getting the same purchases wrong). No fact changed."
+      }
+    ],
+    "reviewedAt": "2026-12-01T15:42:22+00:00",
+    "reviewedBy": "Separate read-only reviewer session (Claude Opus, command line, no tools, no saved session), with the release editor resolving each finding",
+    "storySha256": "9f21751afdc7361349493b0b75f01deef139298ab99a8541422157fe588f3423"
   }
 }
