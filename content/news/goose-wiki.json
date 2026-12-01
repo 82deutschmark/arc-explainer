@@ -48,6 +48,7 @@
     "/news-images/cards/2026/dipam-om-team-v1.webp": "5ed55e8640a37b1d25a4c958478ed0d8dab665b45b680c63021a36fe469df590",
     "/news-images/cards/2026/dongming-sheng-arc-comic-v1.webp": "5138c79b11fb1307188953168de8295de6897d87b3c8215aa3c0063b0ffbb842",
     "/news-images/cards/2026/elad-sarafian-flame-v1.webp": "d5d7055789e12b8fabdf3844edd75c66509218e453a4f50e1e6bfb5eb06e3c9c",
+    "/news-images/cards/2026/elias-shieh-arcade-character-v2.webp": "2306589261c049957025446ffc0b0678999fe45ab3ca5669f214d61342cba265",
     "/news-images/cards/2026/eneskulak-comic-v1.webp": "95baebde50614f820ef1801957ffd8fbcd3cb75e511c846c4d920ea2e9c91d54",
     "/news-images/cards/2026/florencia-goose-v1.webp": "f6e8cba1ea091a293c25a6fe4fa3a9d3710dbb2dc20f5599c7f6df04a99cdcb1",
     "/news-images/cards/2026/florian-sestak-grid-dancer.png": "00564f849263bc1c421418e46aa7995b56a55da1696c0cc97ea3848c6c3b95d8",
@@ -12542,9 +12543,23 @@
       ],
       "name": "Ahmed Berat Özer",
       "teamId": "17434745"
+    },
+    {
+      "aliases": [],
+      "briefing": "Elias T.-H. Shieh’s listed Generalist Gaming Agent entry. The team-published board links the entry to Shieh’s Kaggle account.",
+      "competition": "generalist-gaming-agent",
+      "facts": [],
+      "firstObservedAt": "2026-11-30T17:30:04Z",
+      "id": "generalist-gaming-agent-17459481",
+      "lastObservedAt": "2026-12-01T18:00:04Z",
+      "members": [
+        "b05204047elias"
+      ],
+      "name": "Elias T.-H. Shieh",
+      "teamId": "17459481"
     }
   ],
-  "fingerprint": "9cc213370f4889769e62024683451cd254d8359059cd69e43831d7b676759685",
+  "fingerprint": "f45ff87b67ed6d06383a4568a8285f7f76cf016e03601e90952fd3e15bd93053",
   "people": [
     {
       "accounts": [
@@ -14614,6 +14629,44 @@
         "sourceUrl": "https://www.kaggle.com/eladsarafian",
         "src": "/news-images/people/elad-sarafian.webp"
       }
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-01T18:00:04Z",
+          "handle": "b05204047elias",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/b05204047elias",
+          "url": "https://www.kaggle.com/b05204047elias"
+        }
+      ],
+      "briefing": "Elias T.-H. Shieh competes on Kaggle as b05204047elias. Shieh entered Generalist Gaming Agent and published a community-sourced program collection for the Elf Calculator.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-01T18:00:04Z",
+          "sourceTitle": "Elf Calculator Verified Best Programs",
+          "sourceUrl": "https://www.kaggle.com/datasets/b05204047elias/elf-calculator-verified-best-programs",
+          "text": "Shieh published a collection of short, valid Elf Calculator programs assembled from open community datasets."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "elias-shieh",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-11-30T17:30:04Z",
+          "lastObservedAt": "2026-12-01T18:00:04Z",
+          "memberHandle": "b05204047elias",
+          "season": "2026",
+          "sourceTitle": "Autoresearch Arena’s published Generalist Gaming board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17459481",
+          "teamName": "Elias T.-H. Shieh"
+        }
+      ],
+      "name": "Elias T.-H. Shieh"
     },
     {
       "accounts": [
@@ -26420,6 +26473,28 @@
         "personId": "daniel-franzen",
         "season": "2026",
         "setId": "kaggleverse-2026"
+      },
+      {
+        "art": {
+          "alt": "Elias T.-H. Shieh — Generalist Gaming superhero",
+          "artworkId": "asset-2306589261c049957025",
+          "commissionedAt": "2026-12-01T18:13:44+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/elias-shieh-arcade-character-v2.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-2306589261c049957025.md"
+        ],
+        "description": "Elias T.-H. Shieh competes on Kaggle as b05204047elias. Shieh entered Generalist Gaming Agent and published a community-sourced program collection for the Elf Calculator.",
+        "entries": [],
+        "id": "person-elias-shieh-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-01T18:02:42+00:00",
+        "kind": "person",
+        "name": "Elias T.-H. Shieh",
+        "personId": "elias-shieh",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -26430,7 +26505,7 @@
     ],
     "season": "2026",
     "snapshots": [],
-    "updatedAt": "2026-11-28T01:50:24+00:00",
+    "updatedAt": "2026-12-01T18:13:45+00:00",
     "version": 1
   },
   "results": [],

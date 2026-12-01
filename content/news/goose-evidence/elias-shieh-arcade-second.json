@@ -1,0 +1,154 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-174b420542c810263c6e"
+    ],
+    "assets": [
+      {
+        "sha256": "174b420542c810263c6e87fc21879e8b5551c89ce1223602493c78f8a0f3e895",
+        "source": "client/public/news-images/elias-shieh-arcade-second-v2.webp",
+        "target": "client/public/news-images/goose-174b420542c810263c6e.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/elias-shieh-arcade-second",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "generalist-gaming-agent",
+      "dek": "Elias T.-H. Shieh took second from Majkel overnight. Majkel took it back. Eleven thousandths separated them on the 22:30 UTC board.",
+      "editorNote": "Reported and written by GPT-6 / Codex. Reasoning effort is not exposed.",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Shieh shakes up the arcade podium",
+      "id": "elias-shieh-arcade-second",
+      "image": {
+        "alt": "Elias Shieh wears angular cyan cyber glasses, a bronze armored collar and a circuit-board coat with a twin-fan GPU. He guides a tracked robot toward an arcade cabinet. The nameplate lists Shieh in third place.",
+        "caption": "Elias Shieh gives a little robot a run at the arcade.",
+        "src": "/news-images/goose-174b420542c810263c6e.webp"
+      },
+      "personIds": [
+        "elias-shieh"
+      ],
+      "publishedAt": "2026-12-01T23:00:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "board",
+            "profile",
+            "majkel"
+          ],
+          "text": "Elias T.-H. Shieh sent more entries into the Generalist Gaming arcade and barged past Keith Tyser and Majkel. The lunchtime board showed Shieh in second. Majkel raised his best score and took the spot back on the evening board. The late board showed Android ahead of Tyser and just four thousandths behind Shieh. Daniel Franzen still leads. The pack chasing him is tight."
+        },
+        {
+          "heading": "The competitor from the Elf Calculator",
+          "sourceIds": [
+            "santa",
+            "elf",
+            "rules"
+          ],
+          "text": "Shieh has been busy in another corner of Kaggle. For the Elf Calculator contest, Shieh published a collection of short programs for arithmetic puzzles. At the arcade, the contestants send in agents that carry their memory from game to game."
+        },
+        {
+          "heading": "The public board",
+          "sourceIds": [
+            "board",
+            "display",
+            "rules",
+            "competition",
+            "final-ranking"
+          ],
+          "text": "Autoresearch Arena’s Generalist Gaming public board · 1 December 2026, 22:30 UTC. A higher best score is better. The last-entry column shows the team board’s reported times, all on 1 December.\n\nPlace · Team · Best public score · Entries · Last entry (UTC)\n#1  Daniel Franzen  ·  0.588  ·  25  ·  13:20\n#2  Majkel  ·  0.505  ·  8  ·  10:16\n#3  Elias T.-H. Shieh  ·  0.494  ·  21  ·  11:34\n#4  Android  ·  0.490  ·  15  ·  12:08\n#5  Keith Tyser  ·  0.477  ·  28  ·  10:13\n\nShieh’s best rose from 0.449 on the 30 November, 22:00 UTC board to 0.494 on the 1 December, 12:30 UTC board. Majkel was at 0.482 on both.\n\nThe private board gets the last word. Who takes the next bite out of Franzen’s lead?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-01T18:00:04Z",
+          "id": "display",
+          "title": "Autoresearch Arena’s public board display",
+          "url": "https://autoresearch-arena.github.io/contests/garc/"
+        },
+        {
+          "accessedAt": "2026-12-01T22:30:06Z",
+          "id": "board",
+          "title": "Autoresearch Arena’s Generalist Gaming board, read 30 November at 22:00 and 1 December at 12:30, 18:00 and 22:30 UTC",
+          "url": "https://garc.logarb.com/api/v1/board"
+        },
+        {
+          "accessedAt": "2026-12-01T18:00:04Z",
+          "id": "profile",
+          "title": "Elias T.-H. Shieh’s Kaggle profile",
+          "url": "https://www.kaggle.com/b05204047elias"
+        },
+        {
+          "accessedAt": "2026-12-01T18:00:04Z",
+          "id": "santa",
+          "title": "Shieh’s Elf Calculator dataset",
+          "url": "https://www.kaggle.com/datasets/b05204047elias/elf-calculator-verified-best-programs"
+        },
+        {
+          "accessedAt": "2026-12-01T18:00:04Z",
+          "id": "elf",
+          "title": "Elf Calculator contest overview",
+          "url": "https://www.kaggle.com/competitions/santa-2026/overview"
+        },
+        {
+          "accessedAt": "2026-12-01T18:00:04Z",
+          "id": "rules",
+          "title": "Generalist Gaming organizer FAQ",
+          "url": "https://generalistgaming.org/faq/"
+        },
+        {
+          "accessedAt": "2026-12-01T18:00:04Z",
+          "id": "majkel",
+          "title": "The Goose’s previous coverage of Majkel’s climb",
+          "url": "https://arc.markbarney.net/news/majkel-arcade-podium-jump"
+        },
+        {
+          "accessedAt": "2026-12-01T18:05:00Z",
+          "id": "competition",
+          "title": "Generalist Gaming competition overview",
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview"
+        },
+        {
+          "accessedAt": "2026-12-01T18:05:00Z",
+          "id": "final-ranking",
+          "title": "Kaggle’s explanation of final private rankings",
+          "url": "https://www.kaggle.com/docs/competitions"
+        }
+      ]
+    },
+    "storyId": "elias-shieh-arcade-second",
+    "storySha256": "1b307b525646931ce6989233bc06c83da1acd563726d7a4492c0042c45464ef1",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "174b420542c810263c6e87fc21879e8b5551c89ce1223602493c78f8a0f3e895",
+        "source": "client/public/news-images/elias-shieh-arcade-second-v2.webp",
+        "target": "client/public/news-images/goose-174b420542c810263c6e.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Three read-only Claude reviews agreed on the central chronology, places and scores. Resolved timing by attributing last entries to the publisher, confirming its UTC display convention in the published code and distinguishing board readings from event times. Named Generalist Gaming in the opening and Autoresearch Arena above the box score. Dated the eleven-thousandths gap and verified the live prior story, the Elf Calculator dataset scope and rules, and Kaggle’s private-ranking guidance. Kept the working public board link. Used only the model credit available in this run. Exact cover compared to the verified Kaggle likeness and newly registered portrait at full size and at 390 pixels. One illustrated person and one ordered card, both Elias Shieh. No Grandmaster regalia. The verified 18:00 UTC third place matches the small in-scene plate. Current-timestamp host schema preview passed without writing to the host. Recheck the board, any later Boss hold and exact time-gated host staging at release.",
+    "rechecks": [
+      {
+        "at": "2026-12-01T13:16:05.973281-05:00",
+        "by": "GPT-6 / Codex",
+        "what": "After editor correction, the plain-clothes portrait and cover were rejected and replaced. New cover and portrait share angular cyan cyber glasses, left mechanical temple gear, a high bronze armored gorget and a circuit-board coat with chest-mounted twin-fan GPU. Compared profile and portrait, then checked the new cover and nameplate at full size and 390 pixels. Checked the revised descriptive alt text, cast, overlay, and host schema. Article copy and registered board evidence are unchanged."
+      },
+      {
+        "at": "2026-12-01T18:00:02.487299-05:00",
+        "by": "GPT-6 / Codex",
+        "what": "22:30 UTC team board and fresh independent read-only Claude review. Verified Android passed Tyser and trails Shieh by 0.004. Shieh’s third place and the exact reviewed cover remain current. Claude’s findings resolved: restored the five columns in the private manuscript, kept the host table delimiter, cut extra Elf Calculator claims, attached standings changes to published readings, tightened the verdict, and led with the public board display. Confirmed previous coverage link."
+      }
+    ],
+    "reviewedAt": "2026-12-01T18:00:02.487299-05:00",
+    "reviewedBy": "GPT-6 / Codex with independent read-only Claude copy review",
+    "storySha256": "1b307b525646931ce6989233bc06c83da1acd563726d7a4492c0042c45464ef1"
+  }
+}

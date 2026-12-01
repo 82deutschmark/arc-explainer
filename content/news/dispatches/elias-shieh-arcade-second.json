@@ -1,0 +1,104 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "generalist-gaming-agent",
+  "dek": "Elias T.-H. Shieh took second from Majkel overnight. Majkel took it back. Eleven thousandths separated them on the 22:30 UTC board.",
+  "editorNote": "Reported and written by GPT-6 / Codex. Reasoning effort is not exposed.",
+  "generatedBy": "gpt-6-codex",
+  "headline": "Shieh shakes up the arcade podium",
+  "id": "elias-shieh-arcade-second",
+  "image": {
+    "alt": "Elias Shieh wears angular cyan cyber glasses, a bronze armored collar and a circuit-board coat with a twin-fan GPU. He guides a tracked robot toward an arcade cabinet. The nameplate lists Shieh in third place.",
+    "caption": "Elias Shieh gives a little robot a run at the arcade.",
+    "src": "/news-images/goose-174b420542c810263c6e.webp"
+  },
+  "personIds": [
+    "elias-shieh"
+  ],
+  "publishedAt": "2026-12-01T23:00:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "board",
+        "profile",
+        "majkel"
+      ],
+      "text": "Elias T.-H. Shieh sent more entries into the Generalist Gaming arcade and barged past Keith Tyser and Majkel. The lunchtime board showed Shieh in second. Majkel raised his best score and took the spot back on the evening board. The late board showed Android ahead of Tyser and just four thousandths behind Shieh. Daniel Franzen still leads. The pack chasing him is tight."
+    },
+    {
+      "heading": "The competitor from the Elf Calculator",
+      "sourceIds": [
+        "santa",
+        "elf",
+        "rules"
+      ],
+      "text": "Shieh has been busy in another corner of Kaggle. For the Elf Calculator contest, Shieh published a collection of short programs for arithmetic puzzles. At the arcade, the contestants send in agents that carry their memory from game to game."
+    },
+    {
+      "heading": "The public board",
+      "sourceIds": [
+        "board",
+        "display",
+        "rules",
+        "competition",
+        "final-ranking"
+      ],
+      "text": "Autoresearch Arena’s Generalist Gaming public board · 1 December 2026, 22:30 UTC. A higher best score is better. The last-entry column shows the team board’s reported times, all on 1 December.\n\nPlace · Team · Best public score · Entries · Last entry (UTC)\n#1  Daniel Franzen  ·  0.588  ·  25  ·  13:20\n#2  Majkel  ·  0.505  ·  8  ·  10:16\n#3  Elias T.-H. Shieh  ·  0.494  ·  21  ·  11:34\n#4  Android  ·  0.490  ·  15  ·  12:08\n#5  Keith Tyser  ·  0.477  ·  28  ·  10:13\n\nShieh’s best rose from 0.449 on the 30 November, 22:00 UTC board to 0.494 on the 1 December, 12:30 UTC board. Majkel was at 0.482 on both.\n\nThe private board gets the last word. Who takes the next bite out of Franzen’s lead?"
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-01T18:00:04Z",
+      "id": "display",
+      "title": "Autoresearch Arena’s public board display",
+      "url": "https://autoresearch-arena.github.io/contests/garc/"
+    },
+    {
+      "accessedAt": "2026-12-01T22:30:06Z",
+      "id": "board",
+      "title": "Autoresearch Arena’s Generalist Gaming board, read 30 November at 22:00 and 1 December at 12:30, 18:00 and 22:30 UTC",
+      "url": "https://garc.logarb.com/api/v1/board"
+    },
+    {
+      "accessedAt": "2026-12-01T18:00:04Z",
+      "id": "profile",
+      "title": "Elias T.-H. Shieh’s Kaggle profile",
+      "url": "https://www.kaggle.com/b05204047elias"
+    },
+    {
+      "accessedAt": "2026-12-01T18:00:04Z",
+      "id": "santa",
+      "title": "Shieh’s Elf Calculator dataset",
+      "url": "https://www.kaggle.com/datasets/b05204047elias/elf-calculator-verified-best-programs"
+    },
+    {
+      "accessedAt": "2026-12-01T18:00:04Z",
+      "id": "elf",
+      "title": "Elf Calculator contest overview",
+      "url": "https://www.kaggle.com/competitions/santa-2026/overview"
+    },
+    {
+      "accessedAt": "2026-12-01T18:00:04Z",
+      "id": "rules",
+      "title": "Generalist Gaming organizer FAQ",
+      "url": "https://generalistgaming.org/faq/"
+    },
+    {
+      "accessedAt": "2026-12-01T18:00:04Z",
+      "id": "majkel",
+      "title": "The Goose’s previous coverage of Majkel’s climb",
+      "url": "https://arc.markbarney.net/news/majkel-arcade-podium-jump"
+    },
+    {
+      "accessedAt": "2026-12-01T18:05:00Z",
+      "id": "competition",
+      "title": "Generalist Gaming competition overview",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview"
+    },
+    {
+      "accessedAt": "2026-12-01T18:05:00Z",
+      "id": "final-ranking",
+      "title": "Kaggle’s explanation of final private rankings",
+      "url": "https://www.kaggle.com/docs/competitions"
+    }
+  ]
+}
