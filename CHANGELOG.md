@@ -1,3 +1,7 @@
+### Version 9.164.63 · December 1, 2026
+
+- The fraud-competition story gets its Pavel Milyukov passage back, longer: who he was, his 1 November 1916 speech to the Russian Duma and the question 'stupidity or treason?', and how the author, watching two AI assistants circle one notebook, found a local minimum rather than either. The two section captions now read on their own. Dated correction record added; readers see only "Updated". Claude Sonnet 5.5.
+
 ### Version 9.164.62 · December 1, 2026
 
 - The fraud-competition story, "The fraud ducks and the score I kept chasing", is rewritten as a plain first-person feature for readers who have never entered a contest, with two section pictures instead of four. Claude Sonnet 5.5.

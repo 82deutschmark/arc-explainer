@@ -13,13 +13,13 @@
   },
   "personIds": [],
   "publishedAt": "2026-12-01T15:18:56+00:00",
-  "revisedAt": "2026-12-01T15:47:00+00:00",
+  "revisedAt": "2026-12-01T17:06:30+00:00",
   "sections": [
     {
       "heading": "The stakeout",
       "image": {
         "alt": "A cyber-goggled man in a dark jacket points at a chalkboard of triangles, circles and squares in a coop while two Yorkies, a speckled hen and a red hen look on.",
-        "caption": "Back at the coop, the flock goes over the evidence.",
+        "caption": "The flock goes over the evidence back at the coop, chalkboard and all.",
         "src": "/news-images/goose-49f2c8aac6dc9d7b4f32.png"
       },
       "sourceIds": [
@@ -47,13 +47,15 @@
       "heading": "The trap",
       "image": {
         "alt": "Two geese in a dressing room, one in sunglasses fanning silhouette cards, the other in a mask pasting on a mustache, while a Yorkie and a hen peek through a window.",
-        "caption": "The disguise department, out of ideas.",
+        "caption": "Two geese in the disguise department, out of ideas, which is what a local minimum looks like from the inside.",
         "src": "/news-images/goose-c064521b4e4371334f9f.png"
       },
       "sourceIds": [
-        "submissions"
+        "submissions",
+        "milyukov",
+        "milyukov-bio"
       ],
-      "text": "Here is the part that stung. I handed the AI assistants Claude and Codex a good public notebook, a recipe of code that competitors share, and a score that moved whenever they poked it. Every job turned into the same job: tweak that notebook. They finished, their write-up looked great and nobody learned why the model kept getting the same purchases wrong.\n\nThere is a name for this, a local minimum. Picture a ball rolling downhill toward a lower error: it settles in a dip that feels like the bottom of the valley while a deeper one waits over the next ridge. Copying a public notebook makes the dip comfortable. There is always another blend to try, meaning another average of several models' answers. A well-defined task crowds out the harder job of finding a better question.\n\nWhether a sharper question would have gone further, the scoreboard can't say. The next contest can."
+      "text": "Here is the part that stung. I handed the AI assistants Claude and Codex a good public notebook, a recipe of code that competitors share, and a score that moved whenever they poked it. Every job turned into the same job: tweak that notebook. They finished, their write-up looked great and nobody learned why the model kept getting the same purchases wrong.\n\nA line from history kept running through my head. On 1 November 1916, by the calendar Russia used then, Pavel Milyukov, a historian who had become the leader of the Constitutional Democrats, a liberal party, stood up in the Duma, the Russian parliament, in the middle of the First World War. Food and fuel were short and rumors of treason were going around. Milyukov went through the failures of the prime minister, Boris Stürmer, and his government, and put the question in the words usually translated as “Is this stupidity or treason?”\n\nIt landed, I think, because a country at war could not tell whether its leaders were failing through incompetence or sabotage, and from the outside the two looked the same. Milyukov admitted in his memoirs that his listeners answered “treason” even where he himself was not entirely sure. The censors banned the speech from print, it was passed around by hand anyway, and it helped bring Stürmer down.\n\nWatching Claude and Codex circle the same notebook, I could not tell whether I was looking at stupidity or treason. The honest answer was neither. It was what is called a local minimum: Claude and Codex were doing exactly what an easy, finishable task rewards.\n\nPicture a ball rolling downhill toward a lower error: it settles in a dip that feels like the bottom of the valley while a deeper one waits over the next ridge. Copying a public notebook makes the dip comfortable. There is always another blend to try, meaning another average of several models’ answers. A well-defined task crowds out the harder job of finding a better question. Nobody was cheating me. I had handed out a job with an easy finish, and they finished it.\n\nWhether a sharper question would have gone further, the scoreboard can’t say. The next contest can."
     },
     {
       "heading": "Next time",
@@ -77,7 +79,19 @@
       "url": "https://www.kaggle.com/competitions/playground-series-s6e11/submissions"
     },
     {
-      "accessedAt": "2026-12-01T15:37:00+00:00",
+      "accessedAt": "2026-12-01T17:05:55+00:00",
+      "id": "milyukov",
+      "title": "Speech of P. N. Milyukov in the State Duma, 1 November 1916 (library catalog record, Electronic Library of Historical Documents)",
+      "url": "https://docs.historyrussia.org/ru/nodes/33368"
+    },
+    {
+      "accessedAt": "2026-12-01T17:05:55+00:00",
+      "id": "milyukov-bio",
+      "title": "Pavel Milyukov, “Stupidity or treason” speech (account of the speech, its context and aftermath)",
+      "url": "https://en.wikipedia.org/wiki/Pavel_Milyukov"
+    },
+    {
+      "accessedAt": "2026-12-01T17:05:55+00:00",
       "id": "overview",
       "title": "Playground Series S6E11 competition overview",
       "url": "https://www.kaggle.com/competitions/playground-series-s6e11/overview"
