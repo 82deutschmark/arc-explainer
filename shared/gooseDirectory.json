@@ -2773,6 +2773,20 @@
       "url": "https://www.kaggle.com/competitions/playground-series-s5e6",
       "wikiId": "competitions/playground-series-s5e6"
     },
+    "playground-series-s6e11": {
+      "closeAt": null,
+      "format": "scored",
+      "label": "Playground Series - Season 6 Episode 11 (credit card fraud detection)",
+      "officialHosts": [
+        "kaggle.com",
+        "www.kaggle.com"
+      ],
+      "scoreDirection": null,
+      "season": null,
+      "slug": "playground-series-s6e11",
+      "url": "https://www.kaggle.com/competitions/playground-series-s6e11",
+      "wikiId": "competitions/playground-series-s6e11"
+    },
     "playground-series-s6e4": {
       "closeAt": null,
       "format": "scored",
