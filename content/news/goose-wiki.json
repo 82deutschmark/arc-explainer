@@ -12431,6 +12431,20 @@
     },
     {
       "aliases": [],
+      "briefing": "The Generalist Gaming team for the listed Kaggle account zeroepochs.",
+      "competition": "generalist-gaming-agent",
+      "facts": [],
+      "firstObservedAt": "2026-12-01T23:00:06Z",
+      "id": "generalist-gaming-agent-17431655",
+      "lastObservedAt": "2026-12-02T18:00:04Z",
+      "members": [
+        "zeroepochs"
+      ],
+      "name": "Zero",
+      "teamId": "17431655"
+    },
+    {
+      "aliases": [],
       "briefing": "Jack Cole in Generalist Gaming Agent. See the public leaderboard for the current roster and standings.",
       "competition": "generalist-gaming-agent",
       "facts": [],
@@ -12559,7 +12573,7 @@
       "teamId": "17459481"
     }
   ],
-  "fingerprint": "f45ff87b67ed6d06383a4568a8285f7f76cf016e03601e90952fd3e15bd93053",
+  "fingerprint": "55e0dc88ec3f6fcd4495d4bce9b9c2c9b81ccbdb667d853a5ceec515c0d2b62d",
   "people": [
     {
       "accounts": [
@@ -21433,6 +21447,37 @@
     {
       "accounts": [
         {
+          "checkedAt": "2026-12-02T18:00:04Z",
+          "handle": "zeroepochs",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/zeroepochs",
+          "url": "https://www.kaggle.com/zeroepochs"
+        }
+      ],
+      "briefing": "Zero competes on Kaggle as zeroepochs and is listed on the Generalist Gaming entry of the same name. The profile uses a fictional illustrated avatar.",
+      "facts": [],
+      "hallOfFame": [],
+      "id": "zeroepochs",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-01T23:00:06Z",
+          "lastObservedAt": "2026-12-02T18:00:04Z",
+          "memberHandle": "zeroepochs",
+          "season": "2026",
+          "sourceTitle": "Autoresearch Arena’s published Generalist Gaming board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17431655",
+          "teamName": "Zero"
+        }
+      ],
+      "name": "Zero"
+    },
+    {
+      "accounts": [
+        {
           "checkedAt": "2026-11-05T23:47:07.655497+00:00",
           "handle": "zhangsongxin",
           "platform": "kaggle",
@@ -26495,6 +26540,19 @@
         "personId": "elias-shieh",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "artFallback": "none",
+        "artNotes": [],
+        "description": "Zero competes on Kaggle as zeroepochs and is listed on the Generalist Gaming entry of the same name. The profile uses a fictional illustrated avatar.",
+        "entries": [],
+        "id": "person-zeroepochs-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-02T18:07:05+00:00",
+        "kind": "person",
+        "name": "Zero",
+        "personId": "zeroepochs",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -26505,7 +26563,7 @@
     ],
     "season": "2026",
     "snapshots": [],
-    "updatedAt": "2026-12-01T18:13:45+00:00",
+    "updatedAt": "2026-12-02T18:07:05+00:00",
     "version": 1
   },
   "results": [],

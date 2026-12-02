@@ -1,0 +1,116 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-d778d0cb031616a646ee"
+    ],
+    "assets": [
+      {
+        "sha256": "d778d0cb031616a646ee3b8b0050e74244a42fbe37453213b72c950a18f06c16",
+        "source": "client/public/news-images/zero-arcade-surge.webp",
+        "target": "client/public/news-images/goose-d778d0cb031616a646ee.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/zero-arcade-surge",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "generalist-gaming-agent",
+      "dek": "Zero jumped from 469th to sixth on the public Generalist Gaming board. Then Emre Cirak closed in.",
+      "editorNote": "Reported and written by GPT-6 / Codex. Reasoning effort is not exposed.",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Zero vaults into the arcade’s front pack",
+      "id": "zero-arcade-surge",
+      "image": {
+        "alt": "A masked, violet-and-gold arcade character climbs over an arcade ledge with glowing cabinets behind. The nameplate lists Zero in sixth place.",
+        "caption": "Zero heads for the arcade’s front row.",
+        "src": "/news-images/goose-d778d0cb031616a646ee.webp"
+      },
+      "personIds": [
+        "zeroepochs"
+      ],
+      "publishedAt": "2026-12-02T23:00:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "board",
+            "scoring"
+          ],
+          "text": "Zero vaulted into the front pack on Autoresearch Arena’s public Generalist Gaming board. The team was deep in the pack at 23:00 UTC on 1 December. By 13:00 UTC the next day, Zero’s score had more than doubled and the team sat right behind Keith Tyser. There’s a new contender behind the leaders.\n\nA different set of games gets the last word on the private board."
+        },
+        {
+          "heading": "The squeeze behind Tyser",
+          "sourceIds": [
+            "board",
+            "profile",
+            "faq",
+            "scoring"
+          ],
+          "text": "Autoresearch Arena’s board lists one Kaggle account for Zero, `zeroepochs`. At this arcade, an agent carries its memory from one game into the next. The public score averages its play across the games that count on the public board.\n\nZero held sixth on the 18:00 UTC board. Emre Cirak climbed into the spot directly behind Zero, with two thousandths between their displayed scores."
+        },
+        {
+          "heading": "Zero’s climb on the public board",
+          "sourceIds": [
+            "board",
+            "display",
+            "scoring"
+          ],
+          "text": "Autoresearch Arena’s Generalist Gaming public board. All times UTC. Scores run from zero to one. Entry counts are cumulative.\n\nPlace · Team · Public score · Entries · Board reading (UTC)\n#469  Zero  ·  0.190  ·  8  ·  1 December 2026, 23:00\n#6  Zero  ·  0.448  ·  11  ·  2 December 2026, 13:00\n#6  Zero  ·  0.448  ·  11  ·  2 December 2026, 18:00\n\nDoes Zero catch Tyser before Cirak catches Zero?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-02T18:00:04Z",
+          "id": "board",
+          "title": "Autoresearch Arena’s board data, 1 December 23:00 and 2 December 13:00 and 18:00 UTC",
+          "url": "https://garc.logarb.com/api/v1/board"
+        },
+        {
+          "accessedAt": "2026-12-02T18:00:04Z",
+          "id": "display",
+          "title": "Autoresearch Arena’s public board display",
+          "url": "https://autoresearch-arena.github.io/contests/garc/"
+        },
+        {
+          "accessedAt": "2026-12-02T18:00:04Z",
+          "id": "profile",
+          "title": "Zero’s Kaggle profile",
+          "url": "https://www.kaggle.com/zeroepochs"
+        },
+        {
+          "accessedAt": "2026-12-02T18:00:04Z",
+          "id": "faq",
+          "title": "Generalist Gaming organizer FAQ",
+          "url": "https://generalistgaming.org/faq/"
+        },
+        {
+          "accessedAt": "2026-12-02T18:08:00Z",
+          "id": "scoring",
+          "title": "Kaggle’s Generalist Gaming scoring and private leaderboard rules",
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/evaluation"
+        }
+      ]
+    },
+    "storyId": "zero-arcade-surge",
+    "storySha256": "ec350e7c0c4e0466f8948400dd962cda100e035bf3e6959dbd3f492f1a645239",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "d778d0cb031616a646ee3b8b0050e74244a42fbe37453213b72c950a18f06c16",
+        "source": "client/public/news-images/zero-arcade-surge.webp",
+        "target": "client/public/news-images/goose-d778d0cb031616a646ee.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Three separate Claude reads confirmed the dated table, scores, account evidence and Cirak gap. Resolved timing and attribution with UTC board readings and explicit Autoresearch Arena credit. Moved the single private-games caveat to the opening and verified the split using Kaggle’s Evaluation and foundational rules. Dropped a causal framing and the unsupported best-score label. Specified displayed-score precision, used the zero-to-one score range, and kept the FAQ’s human score out of a comparison across different game sets. Credited the available model name. Verified one listed account, exact ordered personIds and the host schema at scheduled time. Compared the original masked persona and cover at full size and the plate at 390 pixels. No cape or tier regalia. Individual portrait awaits owner review for card-face assignment. Release must refresh the same public race and recheck any later hold. At release, the team-published 23:00 UTC board confirmed the race order, scores and Zero entry count. Rechecked the exact table values and changed their delimiter and column order for the host renderer. Prior manuscript, factual review and image still apply.",
+    "reviewedAt": "2026-12-02T18:06:35.761017-05:00",
+    "reviewedBy": "GPT-6 / Codex with separate read-only Claude review",
+    "storySha256": "ec350e7c0c4e0466f8948400dd962cda100e035bf3e6959dbd3f492f1a645239"
+  }
+}
