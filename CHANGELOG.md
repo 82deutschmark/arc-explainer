@@ -1,3 +1,7 @@
+### Version 9.164.64 · December 2, 2026
+
+- The fraud-competition story, "The fraud ducks and the score I kept chasing", is taken down at Mark's request. Its page, its evidence file, its two correction records and its five pictures are removed; nothing else linked to it. Claude Opus 5.5 Medium.
+
 ### Version 9.164.63 · December 1, 2026
 
 - The fraud-competition story gets its Pavel Milyukov passage back, longer: who he was, his 1 November 1916 speech to the Russian Duma and the question 'stupidity or treason?', and how the author, watching two AI assistants circle one notebook, found a local minimum rather than either. The two section captions now read on their own. Dated correction record added; readers see only "Updated". Claude Sonnet 5.5.
