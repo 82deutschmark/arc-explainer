@@ -7,14 +7,15 @@
   "headline": "Zero vaults into the arcade’s front pack",
   "id": "zero-arcade-surge",
   "image": {
-    "alt": "A masked, violet-and-gold arcade character climbs over an arcade ledge with glowing cabinets behind. The nameplate lists Zero in sixth place.",
-    "caption": "Zero heads for the arcade’s front row.",
-    "src": "/news-images/goose-d778d0cb031616a646ee.webp"
+    "alt": "Zero’s purple-and-gold avatar solders the exposed circuit of a small brass robot at a joystick. An arcade game glows behind them. The nameplate lists Zero in sixth place.",
+    "caption": "Zero’s avatar builds a little arcade player in this illustration.",
+    "src": "/news-images/goose-966db07028f8c98b09c6.webp"
   },
   "personIds": [
     "zeroepochs"
   ],
   "publishedAt": "2026-12-02T23:00:00Z",
+  "revisedAt": "2026-12-02T18:59:02-05:00",
   "sections": [
     {
       "sourceIds": [

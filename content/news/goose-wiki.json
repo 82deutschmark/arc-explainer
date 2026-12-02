@@ -132,6 +132,7 @@
     "/news-images/cards/2026/yuhua-ke-goose-v1.webp": "e4814872326cca9dc827775397375e1f51ed891a6ca991a684b9503420b71a21",
     "/news-images/cards/2026/yuritosci-otter-v1.webp": "73c84bcb9cba1166869955afb4f62c1f5aa8660f6b53206ead5058ced9f162dd",
     "/news-images/cards/2026/yuto0712-whale-v1.webp": "2d0df4aba7ce20dee6a1536b984feb1ad8254b56c3c6ddec5ee3bea489b27f4f",
+    "/news-images/cards/2026/zero-arcade-robot.webp": "42904f54063a8e84f1ad87b86ba5f992f4af1fcd2bb82c3037f21e95c589afff",
     "/news-images/cards/2026/zhang-songxin-comic-v1.webp": "0ee14db199e1772d663e4a24aa7669ed04a8ad14c97ce105b717bbc9d3dad8b7",
     "/news-images/cards/2026/zilinlu1106-comic-v1.webp": "1123f7621a670923ae63952e24676619dd82d07db825a969059ea65eefeada6b",
     "/news-images/keith-tyser-arcade-card.webp": "c58dacb019489dc3a45b31db7788b126bfcf67f0a21d0187f92c0336dd4579f1",
@@ -12573,7 +12574,7 @@
       "teamId": "17459481"
     }
   ],
-  "fingerprint": "55e0dc88ec3f6fcd4495d4bce9b9c2c9b81ccbdb667d853a5ceec515c0d2b62d",
+  "fingerprint": "2a1407f76b9b0e48db9e9f43cb9cfb3eb49586331257c94e07ab4ce310abacd9",
   "people": [
     {
       "accounts": [
@@ -26542,8 +26543,17 @@
         "setId": "generalist-gaming-agent-2026"
       },
       {
+        "art": {
+          "alt": "Zero tunes the arcade robot — card portrait",
+          "artworkId": "asset-42904f54063a8e84f1ad",
+          "commissionedAt": "2026-12-02T23:58:40+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/zero-arcade-robot.webp"
+        },
         "artFallback": "none",
-        "artNotes": [],
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-42904f54063a8e84f1ad.md"
+        ],
         "description": "Zero competes on Kaggle as zeroepochs and is listed on the Generalist Gaming entry of the same name. The profile uses a fictional illustrated avatar.",
         "entries": [],
         "id": "person-zeroepochs-generalist-gaming-agent-2026",
@@ -26563,7 +26573,7 @@
     ],
     "season": "2026",
     "snapshots": [],
-    "updatedAt": "2026-12-02T18:07:05+00:00",
+    "updatedAt": "2026-12-02T23:58:40+00:00",
     "version": 1
   },
   "results": [],

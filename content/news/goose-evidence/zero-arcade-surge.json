@@ -1,13 +1,13 @@
 {
   "package": {
     "artworkRecords": [
-      "artwork/asset-d778d0cb031616a646ee"
+      "artwork/asset-966db07028f8c98b09c6"
     ],
     "assets": [
       {
-        "sha256": "d778d0cb031616a646ee3b8b0050e74244a42fbe37453213b72c950a18f06c16",
-        "source": "client/public/news-images/zero-arcade-surge.webp",
-        "target": "client/public/news-images/goose-d778d0cb031616a646ee.webp"
+        "sha256": "966db07028f8c98b09c67401c7139cf5fc1edc807b314c774c4625f5c8b93e17",
+        "source": "client/public/news-images/zero-arcade-surge-robot.webp",
+        "target": "client/public/news-images/goose-966db07028f8c98b09c6.webp"
       }
     ],
     "canonicalUrl": "https://arc.markbarney.net/news/zero-arcade-surge",
@@ -20,14 +20,15 @@
       "headline": "Zero vaults into the arcade’s front pack",
       "id": "zero-arcade-surge",
       "image": {
-        "alt": "A masked, violet-and-gold arcade character climbs over an arcade ledge with glowing cabinets behind. The nameplate lists Zero in sixth place.",
-        "caption": "Zero heads for the arcade’s front row.",
-        "src": "/news-images/goose-d778d0cb031616a646ee.webp"
+        "alt": "Zero’s purple-and-gold avatar solders the exposed circuit of a small brass robot at a joystick. An arcade game glows behind them. The nameplate lists Zero in sixth place.",
+        "caption": "Zero’s avatar builds a little arcade player in this illustration.",
+        "src": "/news-images/goose-966db07028f8c98b09c6.webp"
       },
       "personIds": [
         "zeroepochs"
       ],
       "publishedAt": "2026-12-02T23:00:00Z",
+      "revisedAt": "2026-12-02T18:59:02-05:00",
       "sections": [
         {
           "sourceIds": [
@@ -90,15 +91,15 @@
       ]
     },
     "storyId": "zero-arcade-surge",
-    "storySha256": "ec350e7c0c4e0466f8948400dd962cda100e035bf3e6959dbd3f492f1a645239",
+    "storySha256": "0434ff5d0c8a8435e7f1824d38c18b5ece97af6334d2bc7c777425428cee205d",
     "version": 1
   },
   "review": {
     "assets": [
       {
-        "sha256": "d778d0cb031616a646ee3b8b0050e74244a42fbe37453213b72c950a18f06c16",
-        "source": "client/public/news-images/zero-arcade-surge.webp",
-        "target": "client/public/news-images/goose-d778d0cb031616a646ee.webp"
+        "sha256": "966db07028f8c98b09c67401c7139cf5fc1edc807b314c774c4625f5c8b93e17",
+        "source": "client/public/news-images/zero-arcade-surge-robot.webp",
+        "target": "client/public/news-images/goose-966db07028f8c98b09c6.webp"
       }
     ],
     "checks": [
@@ -108,9 +109,9 @@
       "art-continuity",
       "copy"
     ],
-    "notes": "Three separate Claude reads confirmed the dated table, scores, account evidence and Cirak gap. Resolved timing and attribution with UTC board readings and explicit Autoresearch Arena credit. Moved the single private-games caveat to the opening and verified the split using Kaggle’s Evaluation and foundational rules. Dropped a causal framing and the unsupported best-score label. Specified displayed-score precision, used the zero-to-one score range, and kept the FAQ’s human score out of a comparison across different game sets. Credited the available model name. Verified one listed account, exact ordered personIds and the host schema at scheduled time. Compared the original masked persona and cover at full size and the plate at 390 pixels. No cape or tier regalia. Individual portrait awaits owner review for card-face assignment. Release must refresh the same public race and recheck any later hold. At release, the team-published 23:00 UTC board confirmed the race order, scores and Zero entry count. Rechecked the exact table values and changed their delimiter and column order for the host renderer. Prior manuscript, factual review and image still apply.",
-    "reviewedAt": "2026-12-02T18:06:35.761017-05:00",
+    "notes": "Three separate Claude reads confirmed the dated table, scores, account evidence and Cirak gap. Resolved timing and attribution with UTC board readings and explicit Autoresearch Arena credit. Moved the single private-games caveat to the opening and verified the split using Kaggle’s Evaluation and foundational rules. Dropped a causal framing and the unsupported best-score label. Specified displayed-score precision, used the zero-to-one score range, and kept the FAQ’s human score out of a comparison across different game sets. Credited the available model name. Verified one listed account, exact ordered personIds and the host schema at scheduled time. Compared the original masked persona and cover at full size and the plate at 390 pixels. No cape or tier regalia. Individual portrait awaits owner review for card-face assignment. Release must refresh the same public race and recheck any later hold. At release, the team-published 23:00 UTC board confirmed the race order, scores and Zero entry count. Rechecked the exact table values and changed their delimiter and column order for the host renderer. Prior manuscript, factual review and image still apply. The owner corrected the scene. The new cover shows the recognizable public avatar soldering a tiny robot at arcade controls. Compared the art against the avatar and inspected the phone-size plate. The robot represents the software agent. The article prose and data retain their existing review.",
+    "reviewedAt": "2026-12-02T18:59:02-05:00",
     "reviewedBy": "GPT-6 / Codex with separate read-only Claude review",
-    "storySha256": "ec350e7c0c4e0466f8948400dd962cda100e035bf3e6959dbd3f492f1a645239"
+    "storySha256": "0434ff5d0c8a8435e7f1824d38c18b5ece97af6334d2bc7c777425428cee205d"
   }
 }
