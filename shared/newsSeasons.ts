@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 27-November-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) to link the season’s published award tables.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. ARC Prize 2026 closed on 2 November 2026 and goes into storage until
  *          next year; Generalist Gaming is the contest the paper follows now.
  * PURPOSE: Which contests the newspaper puts in front and which it keeps in storage. One place answers both, so the
@@ -14,6 +15,7 @@
  * SRP/DRY check: Pass — competition identities stay in shared/kaggleCompetitions.ts and story order in
  *          shared/news.ts; this file only names which contests are current and which are stored, and their links.
  */
+import { isAwardsTable, typedBoards } from './storyPage';
 import { KAGGLE_COMPETITIONS, kaggleLeaderboardUrl } from './kaggleCompetitions';
 import { NEWS_ARCHIVE, articleCompetitions, newsArticlePath, publishedCompetitionOrder, publishedStories, wirePath, type NewsArticle, type NewsCompetition, type NewsDispatch } from './news';
 
@@ -88,12 +90,15 @@ export function frontPageCompetitions(articles: NewsArticle[], dispatches: NewsD
 export function insideLinks(articles: NewsArticle[], dispatches: NewsDispatch[] = []): NewsShelfLink[] {
   const lead = KAGGLE_COMPETITIONS[NEWS_LEAD_COMPETITION];
   const stories = contestStories(articles, dispatches);
+  const awards = arc2026Stories(articles, dispatches)
+    .find(story => story.sections.some(section => typedBoards(section.text).boards.some(isAwardsTable)));
   return [
     { href: kaggleLeaderboardUrl(lead), title: `${lead.label} board`, text: 'the public leaderboard on Kaggle', external: true },
     { href: '/news/cards', title: `${lead.label} cards`, text: 'the set and the Kaggleverse career cards' },
     ...(stories[0] ? [{ href: newsArticlePath(stories[0].id), title: `${lead.label} stories`, text: `${stories.length} so far; newest: ${stories[0].headline}` }] : []),
     { href: wirePath(), title: 'The wire', text: 'short dated stories from the boards' },
     { href: NEWS_ARCHIVE.path, title: NEWS_ARCHIVE.heading, text: 'every published story by date and competition' },
+    ...(awards ? [{ href: newsArticlePath(awards.id), title: 'ARC Prize results', text: awards.headline }] : []),
     { href: ARC_2026_ARCHIVE.path, title: ARC_2026_ARCHIVE.heading, text: ARC_2026_ARCHIVE.shortText },
   ];
 }

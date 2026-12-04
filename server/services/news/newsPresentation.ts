@@ -1,7 +1,8 @@
 /**
  * Author: GPT-6.1 Sol / Codex; GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Terra / Codex; GPT-6 / Codex (reasoning effort not exposed); GPT-6 Astra Extra high; GPT-6 / Codex; GPT-6.1 Sol / Codex; GPT-6 Sol / Codex; Claude Opus 5.5 (Bubba); Claude Sonnet 5.5; Claude Opus 5.5; Claude Opus 5.5 Medium
  * 16-Nov-2026 (GPT-6 / Codex): omit bare fallback faces from the server-rendered catalog.
- * Date: 25-November-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) for final competition awards.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, story layout): every story page (edition or dispatch) prints storyPageHtml, the
  *          browser's three-column page in its reading order: the story (opening head, run-in heads, note numbers, typed
  *          tables moved out, pictures last), the dated board tables, "In this story", the editor's box (Editor-in-Chief ·
@@ -71,7 +72,7 @@ import { NEWS_STAFF_PATH, NEWS_STAFF_HEADING, NEWS_STAFF_INTRO, NEWS_HUMAN_EDITO
 import { escapeHtml as esc, SITE_ORIGIN, completeMeta } from '../../../shared/seo';
 import { catalogCardVisible, catalogGroup, catalogSetLabel, contestField, fieldTier, type CatalogGroup } from '../../../shared/cardCatalog';
 import { storyCast, type StoryCastSource } from '../../../shared/storyCast';
-import { scoreDirectionText, sectionParagraphs, storyBoards, storyNotes, storyWire, type StoryBoard, type StoryWire } from '../../../shared/storyPage';
+import { scoreDirectionText, sectionParagraphs, storyBoards, storyBoardStatus, storyNotes, storyWire, type StoryBoard, type StoryWire } from '../../../shared/storyPage';
 import { cardForPerson, collectionShareVersion, collectionCardPath, collectionCardTitle, collectionCardDescription, collectionEarnedLine, collectionStandingLabel, collectionRoleLabel, collectionShareAlt, collectionSharePath, collectionTeamCompetition, splitTeamCards,
   COLLECTION_SHARE_WIDTH, COLLECTION_SHARE_HEIGHT, type CollectionCard, type CollectionEntry, type NewsCollection } from '../../../shared/newsCollection';
 import { getNewsCollection, tryNewsCollection } from './newsCollection';
@@ -157,7 +158,7 @@ function storyMainHtml(story: PageStory, feature: NewsDispatch | undefined, refs
 /** One dated board as a table, as StoryBoardTable prints it. */
 function storyBoardHtml(board: StoryBoard, first: boolean): string {
   const direction = scoreDirectionText(board.competition);
-  return `<table><caption>${esc(board.caption)}${board.observedAt ? ` · ${timeTag(board.observedAt)}` : ''} · public board, provisional</caption><thead><tr><th scope="col">Place</th><th scope="col">Team</th><th scope="col">Score</th>${board.extraColumns.map(column => `<th scope="col">${esc(column)}</th>`).join('')}</tr></thead><tbody>${board.rows.map(row =>
+  return `<table><caption>${esc(board.caption)}${board.observedAt ? ` · ${timeTag(board.observedAt)}` : ''} · ${storyBoardStatus(board)}</caption><thead><tr><th scope="col">Place</th><th scope="col">Team</th><th scope="col">Score</th>${board.extraColumns.map(column => `<th scope="col">${esc(column)}</th>`).join('')}</tr></thead><tbody>${board.rows.map(row =>
     `<tr${row.subject ? ' class="is-subject"' : ''}><td class="pl">#${row.place.toLocaleString('en-US')}</td><td>${row.href ? `<a href="${esc(row.href)}">${esc(row.team)}</a>` : `<strong class="news-team-name">${esc(row.team)}</strong>`}</td><td class="sc">${esc(row.score)}</td>${row.extra.map((cell, index) => `<td${board.extraClasses[index] ? ` class="${board.extraClasses[index]}"` : ''}>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>${first ? `<p>${direction ? `${esc(direction)}. ` : ''}${board.boardHref ? `<a href="${esc(board.boardHref)}">The full board</a>` : ''}</p>` : ''}`;
 }
 

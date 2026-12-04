@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 27-November-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) for final competition awards.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. The Boss on the old story page: it "doesn't look anything like a newspaper,
  *          where space and real estate is a premium, and every tiny bit of space is filled with something useful".
  * PURPOSE: The three-column story page for every published story, a dispatch or an edition (with its reserved feature),
@@ -26,7 +27,7 @@ import {
   articleFigureStats, competitionName, dispatchLabel, newsDate, reportedPeople, writerCredit, NEWS_NAME,
   type CompetitorRecord, type NewsArticle, type NewsDispatch, type NewsIndex, type NewsSection, type NewsStat,
 } from '@shared/news';
-import { scoreDirectionText, sectionParagraphs, storyBoards, storyNotes, storyWire, type StoryBoard, type StoryWire } from '@shared/storyPage';
+import { scoreDirectionText, sectionParagraphs, storyBoards, storyBoardStatus, storyNotes, storyWire, type StoryBoard, type StoryWire } from '@shared/storyPage';
 import { SportsText } from './SportsText';
 import { StoryPeopleCards } from './NewsPeople';
 import { NewsEditorCredit } from './NewsEditorCredit';
@@ -82,7 +83,7 @@ export function StoryBoardTable({ board, first }: { board: StoryBoard; first: bo
   const example = board.rows[0];
   const direction = scoreDirectionText(board.competition);
   return <div className="news-storyboard">
-    <p className="news-storyboard-caption">{board.caption}{board.observedAt && <> · <time dateTime={board.observedAt}>{newsDate(board.observedAt, true)}</time></>}</p>
+    <p className="news-storyboard-caption">{board.caption}{board.observedAt && <> · <time dateTime={board.observedAt}>{newsDate(board.observedAt, true)}</time></>} · {storyBoardStatus(board)}</p>
     <div className="news-storyboard-wrap" tabIndex={0} role="region" aria-label={`${board.caption}, scrollable table`}>
       <table className="news-boxscore news-storyboard-table">
         <thead><tr><th scope="col">Place</th><th scope="col">Team</th><th scope="col">Score</th>{board.extraColumns.map(column => <th key={column} scope="col">{column}</th>)}</tr></thead>
@@ -153,7 +154,7 @@ export function NewsStoryPage({ story, feature, index, competitors = [] }: { sto
     </article>
     <aside className="news-storypage-rail" aria-label="The board and the people in this story">
       {!!boards.length && <section className="news-storypage-boards" aria-label="The board">
-        <h2 className="news-flag"><span>The board</span><em>Public board, provisional</em></h2>
+        <h2 className="news-flag"><span>The board</span></h2>
         {boards.map((board, position) => <StoryBoardTable key={board.key} board={board} first={position === 0} />)}
       </section>}
       {edition && <div className="news-storypage-checked">

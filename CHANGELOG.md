@@ -1,3 +1,7 @@
+### Version 9.164.65 · December 4, 2026
+
+- The ARC Prize wrap-up shows each track’s final places, scores and awards together. Both story renderers read the official award captions and resolve team links within the named track. GPT-6 / Codex (reasoning effort not exposed).
+
 ### Version 9.164.64 · December 2, 2026
 
 - The fraud-competition story, "The fraud ducks and the score I kept chasing", is taken down at Mark's request. Its page, its evidence file, its two correction records and its five pictures are removed; nothing else linked to it. Claude Opus 5.5 Medium.

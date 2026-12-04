@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 27-November-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) for final competition awards.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. The story page became a three-column newspaper page (the Boss: it "doesn't
  *          look anything like a newspaper"); this module holds what both renderers need to lay it out the same way.
  * PURPOSE: The shared reading of a story (a dispatch or an edition) for the three-column story page, used by the browser
@@ -36,6 +37,14 @@ const BOARD_LINE = /^\s*#(\d[\d,]*)\s+(.+?)\s*$/u;
 const FIELD_SPLIT = /\s+·\s+/u;
 /** The column header line some desks print above a table: "Place · Team · Best public score · Entries · Last submission". */
 const HEADER_LINE = /^\s*place\s*·/iu;
+
+/** An awards table is explicitly marked by the desk in its caption, before the contest label and date. */
+export const isAwardsTable = (board: TypedBoard) => board.caption.startsWith('Official awards · ');
+export function awardCompetition(board: TypedBoard): NewsCompetition | undefined {
+  if (!isAwardsTable(board)) return undefined;
+  const contestLabel = board.caption.split(FIELD_SPLIT)[1];
+  return Object.keys(KAGGLE_COMPETITIONS).find(key => KAGGLE_COMPETITIONS[key].label === contestLabel);
+}
 
 export interface TypedBoardRow { place: number; team: string; fields: string[] }
 export interface TypedBoard { caption: string; columns: string[]; rows: TypedBoardRow[] }
@@ -98,7 +107,7 @@ export interface StoryBoardRow { key: string; place: number; team: string; score
   /** The team's profile page, when the paper keeps one for this contest. */
   href?: string }
 export interface StoryBoard {
-  key: string; kind: 'box-score' | 'standings' | 'typed';
+  key: string; kind: 'box-score' | 'standings' | 'typed' | 'awards';
   /** The dated line above the table: what board, when. */
   caption: string; observedAt?: string;
   /** Column names after Place, Team and Score. */
@@ -108,6 +117,8 @@ export interface StoryBoard {
   rows: StoryBoardRow[];
   competition: NewsCompetition; boardHref?: string;
 }
+
+export const storyBoardStatus = (board: StoryBoard) => board.kind === 'awards' ? 'Final results' : 'Public board, provisional';
 
 const normalise = (text: string) => text.normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase();
 
@@ -139,8 +150,8 @@ export function storyBoards(stories: readonly BoardStory[], people: readonly New
   for (const story of stories) {
     const competitions = articleCompetitions({ competition: story.competition, competitions: story.competitions });
     // A row links to the team's profile only where the paper keeps one for this contest: by team id, else by exact name.
-    const profile = (team: string, teamId?: string) => {
-      const record = competitors.find(item => competitions.includes(item.competition) && (teamId ? item.teamId === teamId : normalise(item.name) === normalise(team)));
+    const profile = (team: string, teamId?: string, scope = competitions) => {
+      const record = competitors.find(item => scope.includes(item.competition) && (teamId ? item.teamId === teamId : normalise(item.name) === normalise(team)));
       return record ? competitorPath(record.id) : undefined;
     };
     const subject = people.find(person => person.id === story.personIds?.[0]);
@@ -154,18 +165,27 @@ export function storyBoards(stories: readonly BoardStory[], people: readonly New
         extraColumns: [], extraClasses: [], competition: story.competition, boardHref: href,
         rows: section.standings.rows.map(row => ({ key: row.teamId, place: row.rank, team: row.name, score: String(row.score), extra: [], subject: isSubject(row.name, row.teamId), href: profile(row.name, row.teamId) })),
       });
-      typedBoards(section.text).boards.forEach((board, boardIndex) => typed.push({
-        key: `typed-${sectionIndex}-${boardIndex}`, kind: 'typed', caption: board.caption,
-        extraColumns: board.columns.slice(1), extraClasses: board.columns.slice(1).map(() => ''), competition: story.competition, boardHref: href,
-        rows: board.rows.map((row, rowIndex) => ({ key: `${rowIndex}-${row.team}`, place: row.place, team: row.team, score: row.fields[0] ?? '', extra: row.fields.slice(1), subject: isSubject(row.team), href: profile(row.team) })),
-      }));
+      for (const [boardIndex, board] of typedBoards(section.text).boards.entries()) {
+        const awards = isAwardsTable(board);
+        const awardTrack = awardCompetition(board);
+        // A wrap-up can cover another contest in the same table rail. Never use its lead contest for that team's link.
+        const scope = awardTrack ? [awardTrack] : awards ? [] : competitions;
+        typed.push({
+          key: `typed-${sectionIndex}-${boardIndex}`, kind: awards ? 'awards' : 'typed', caption: board.caption,
+          extraColumns: board.columns.slice(1), extraClasses: board.columns.slice(1).map(() => ''),
+          competition: scope[0] ?? story.competition, boardHref: awards ? undefined : href,
+          rows: board.rows.map((row, rowIndex) => ({ key: `${rowIndex}-${row.team}`, place: row.place, team: row.team,
+            score: row.fields[0] ?? '', extra: row.fields.slice(1), subject: isSubject(row.team), href: profile(row.team, undefined, scope) })),
+        });
+      }
     });
     if (story.stats?.length) boards.push({
       key: 'box-score', kind: 'box-score', caption: 'The box score', observedAt: story.dataAsOf,
       extraColumns: ['Places', 'Score ±'], extraClasses: ['', 'sd'], competition: story.competition, boardHref: href,
       rows: story.stats.map(stat => ({ key: stat.teamId, place: stat.rank, team: stat.name, score: String(stat.score), extra: [placeMove(stat.rankChange), scoreChangeLabel(stat.scoreChange, '—')], subject: isSubject(stat.name, stat.teamId), href: profile(stat.name, stat.teamId) })),
     });
-    boards.push(...typed.reverse());
+    // Two final tables are simultaneous track results. Public snapshots still run newest first.
+    boards.push(...(typed.every(board => board.kind === 'awards') ? typed : typed.reverse()));
   }
   return boards;
 }

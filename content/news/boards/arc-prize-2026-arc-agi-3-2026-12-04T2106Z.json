@@ -1,0 +1,123 @@
+{
+  "id": "arc-prize-2026-arc-agi-3-2026-12-04T2106Z",
+  "competition": "arc-prize-2026-arc-agi-3",
+  "board": "private",
+  "observedAt": "2026-12-04T21:06:41+00:00",
+  "savedAt": "2026-12-04T21:07:36+00:00",
+  "source": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/boards/arc-prize-2026-arc-agi-3/final-results/2026-12-04T210640Z/kaggle-top-ten.csv",
+    "sha256": "f897e0b85fe64ea21ece57efd3742216d1ecc490404c617fb2bbb42e5c6b1d60"
+  },
+  "awardSources": [
+    {
+      "url": "https://arcprize.org/competitions/2026",
+      "savedFrom": {
+        "path": "/Volumes/Team 4TB/loose-goose/boards/arc-prize-2026-arc-agi-3/final-results/2026-12-04T210640Z/arc-prize-results.html",
+        "sha256": "c807e2d760b883801a070eb35d1d7a1299ca9112f1c847faa2047d95ad79e58d"
+      }
+    },
+    {
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "savedFrom": {
+        "path": "/Volumes/Team 4TB/loose-goose/boards/arc-prize-2026-arc-agi-3/final-results/2026-12-04T210640Z/arc-prize-analysis.html",
+        "sha256": "3125057ac436a18d9eac0e2467851a108e32ace63dfdae58cb1a5d588ff3f346"
+      }
+    }
+  ],
+  "covers": "Final ARC-AGI-3 private top ten. Scores are percentages. Place follows ARC Prize for the 5 prizewinners and Kaggle for the remaining rows. kaggleRow gives the original row number in Kaggle’s response. Year-end track awards are in US dollars. A null award means the organizer listed no year-end high-score award for that place.",
+  "doesNotCover": "Public standings, paper and milestone awards, or teams outside the final top ten.",
+  "columns": [
+    "place",
+    "teamId",
+    "team",
+    "score",
+    "yearEndTrackAwardUsd",
+    "kaggleRow"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "teamId": "15486995",
+      "team": "Tufa Labs",
+      "score": "72.56",
+      "yearEndTrackAwardUsd": 40000,
+      "kaggleRow": 1
+    },
+    {
+      "place": 2,
+      "teamId": "15499660",
+      "team": "Yi-Chia Chen @ Fields Model",
+      "score": "71.16",
+      "yearEndTrackAwardUsd": 15000,
+      "kaggleRow": 2
+    },
+    {
+      "place": 3,
+      "teamId": "15770880",
+      "team": "NVARC3",
+      "score": "59.30",
+      "yearEndTrackAwardUsd": 10000,
+      "kaggleRow": 3
+    },
+    {
+      "place": 4,
+      "teamId": "15487093",
+      "team": "xz",
+      "score": "56.68",
+      "yearEndTrackAwardUsd": 5000,
+      "kaggleRow": 4
+    },
+    {
+      "place": 5,
+      "teamId": "16490178",
+      "team": "Grigoriy Zatravkin & co",
+      "score": "55.67",
+      "yearEndTrackAwardUsd": 5000,
+      "kaggleRow": 5
+    },
+    {
+      "place": 6,
+      "teamId": "16021367",
+      "team": "the last dance 🕺",
+      "score": "54.27",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 6
+    },
+    {
+      "place": 7,
+      "teamId": "15494354",
+      "team": "Van-Phuc Huynh & Tran M Tien",
+      "score": "53.99",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 7
+    },
+    {
+      "place": 8,
+      "teamId": "16153655",
+      "team": "mtg",
+      "score": "53.22",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 8
+    },
+    {
+      "place": 9,
+      "teamId": "16429297",
+      "team": "All your GPU are belong to us",
+      "score": "53.21",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 9
+    },
+    {
+      "place": 10,
+      "teamId": "16132261",
+      "team": "artificialagencylab.com",
+      "score": "53.01",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 10
+    }
+  ],
+  "citedBy": [
+    "arc-prize-wrap-up"
+  ]
+}

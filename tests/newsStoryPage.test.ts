@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 27-November-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) for final competition awards.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. Checks the three-column story page the Boss approved on 27 November:
  *          the typed board read into a real table, the subject's row marked, numbered notes in first-citation order,
  *          the contest wire, the editor's box, and the browser page and server HTML printing the parts in one order.
@@ -60,6 +61,34 @@ describe('the story page', () => {
     expect(opening[1].rows[0].team).toBe('Tong Hui Kang');
     // Keith's story prints no board, so its board column starts with the cards.
     expect(storyBoards([dispatch('keith-tyser-arcade')], index.people)).toEqual([]);
+  });
+
+  it('renders both ARC award lists as final, with ten places and separate award cells', () => {
+    vi.stubGlobal('React', React);
+    const id = 'arc-prize-wrap-up';
+    const path = `/news/${id}`;
+    const boards = storyBoards([dispatch(id)], index.people, index.competitors);
+    expect(resolveNewsMeta('/news')!.tags.bodyHtml).toContain(`href="${path}"`);
+    expect(resolveNewsMeta(STORY_ARC_ARCHIVE.path)!.tags.bodyHtml).toContain(`href="${path}"`);
+    expect(boards.map(board => board.competition)).toEqual(['arc-2', 'arc-3']);
+    for (const board of boards) {
+      expect(board.kind).toBe('awards');
+      expect(board.extraColumns).toContain('Award');
+      expect(board.rows).toHaveLength(10);
+      expect(board.boardHref).toBeUndefined();
+      for (const row of board.rows) {
+        expect(row.extra).toHaveLength(1);
+        expect(row.extra[0]).toMatch(/^(\$[\d,]+|—)$/);
+      }
+    }
+    for (const html of [render(path, index), resolveNewsMeta(path)!.tags.bodyHtml!]) {
+      for (const card of ['team-yi-chia-chen-arc-2-2026', 'team-tufa-labs-arc-3-2026']) {
+        expect(html).toContain(`/api/news/cards/${card}/thumb.webp`);
+      }
+      expect(html.match(/<th scope="col">Award<\/th>/g)).toHaveLength(2);
+      expect(html.match(/Final results/g)?.length).toBeGreaterThanOrEqual(2);
+      expect(html).not.toMatch(/official awards[^<]*provisional/i);
+    }
   });
 
   it('numbers each cited source once, in first-citation order, with the numbers after each section', () => {

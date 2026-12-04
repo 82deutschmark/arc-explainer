@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 27-November-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) to include each winning track entry in a final-results story.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, story layout): board rows are read by typedBoards() in shared/storyPage.ts, the
  *          same reader as the story page's board column, so the cards and the board table never disagree.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. One rule for every story's "In this story" cards, replacing the hand-typed
@@ -24,7 +25,7 @@ import { catalogCardVisible, catalogSet, catalogSetLabel } from './cardCatalog';
 import { KAGGLE_COMPETITIONS } from './kaggleCompetitions';
 import { competitionName, type NewsCompetition, type StoryCardFace } from './news';
 import { collectionShareVersion, type CollectionCard, type NewsCollection } from './newsCollection';
-import { typedBoards } from './storyPage';
+import { awardCompetition, typedBoards } from './storyPage';
 
 /** What the rule reads from a story. A NewsArticle and a NewsDispatch both fit. */
 export interface StoryCastSource {
@@ -108,6 +109,18 @@ export function storyCast(collection: NewsCollection, stories: readonly StoryCas
   // Hidden bare faces stay out of the story row just as they stay out of the catalog.
   const cards = collection.cards.filter(card => catalogCardVisible(card));
 
+  // Award two different tracks to the same team and each winning entry keeps its own card.
+  const winners: CollectionCard[] = [];
+  for (const story of stories) for (const section of story.sections) for (const board of typedBoards(section.text).boards) {
+    const track = awardCompetition(board);
+    if (!track) continue;
+    for (const row of board.rows.filter(row => row.place === 1)) {
+      const card = cards.find(card => card.kind === 'team' && card.entries.some(entry =>
+        entry.competition === track && normalise(entry.teamName) === normalise(row.team)));
+      if (card && !winners.includes(card)) winners.push(card);
+    }
+  }
+
   // Every identity that owns cards, its cards newest issued first.
   const members = new Map<string, Member>();
   for (const card of cards) {
@@ -164,6 +177,7 @@ export function storyCast(collection: NewsCollection, stories: readonly StoryCas
   const push = (key: string | undefined) => { if (key && members.has(key) && !order.includes(key)) order.push(key); };
   // 3. The subject first.
   push(listed.find(key => members.has(key)));
+  for (const winner of winners) push(memberKey(winner));
   // 4. A hand-typed face may move its person forward (never in front of the subject, never into a story they are not in).
   const faces = stories.flatMap(story => story.cardFaces ?? []);
   const board = stories.flatMap(boardNames).flatMap(row => resolve(row.teamId && byTeam.has(row.teamId) ? byTeam.get(row.teamId) : byName.get(normalise(row.name))));
@@ -196,7 +210,9 @@ export function storyCast(collection: NewsCollection, stories: readonly StoryCas
   for (const key of order) {
     const member = members.get(key)!;
     const own: StoryCastTile[] = [];
-    for (const card of key === subject ? ranked(member) : ranked(member).slice(0, 1)) {
+    const winningEntries = winners.filter(card => memberKey(card) === key);
+    const selected = winningEntries.length ? winningEntries : ranked(member).slice(0, 1);
+    for (const card of key === subject ? ranked(member) : selected) {
       const base = `/api/news/cards/${encodeURIComponent(card.id)}`, version = collectionShareVersion(card, collection);
       const set = storyCastSetLabel(card, sets);
       const tile = (side: 'front' | 'back'): StoryCastTile => ({

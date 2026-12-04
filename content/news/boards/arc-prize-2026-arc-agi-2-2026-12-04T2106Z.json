@@ -1,0 +1,123 @@
+{
+  "id": "arc-prize-2026-arc-agi-2-2026-12-04T2106Z",
+  "competition": "arc-prize-2026-arc-agi-2",
+  "board": "private",
+  "observedAt": "2026-12-04T21:06:41+00:00",
+  "savedAt": "2026-12-04T21:07:36+00:00",
+  "source": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/boards/arc-prize-2026-arc-agi-2/final-results/2026-12-04T210640Z/kaggle-top-ten.csv",
+    "sha256": "d6b84ec806bb94d2ea3e63922c67ee1411952cf92373866c1c714ed30699b8b5"
+  },
+  "awardSources": [
+    {
+      "url": "https://arcprize.org/competitions/2026",
+      "savedFrom": {
+        "path": "/Volumes/Team 4TB/loose-goose/boards/arc-prize-2026-arc-agi-2/final-results/2026-12-04T210640Z/arc-prize-results.html",
+        "sha256": "c807e2d760b883801a070eb35d1d7a1299ca9112f1c847faa2047d95ad79e58d"
+      }
+    },
+    {
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "savedFrom": {
+        "path": "/Volumes/Team 4TB/loose-goose/boards/arc-prize-2026-arc-agi-2/final-results/2026-12-04T210640Z/arc-prize-analysis.html",
+        "sha256": "3125057ac436a18d9eac0e2467851a108e32ace63dfdae58cb1a5d588ff3f346"
+      }
+    }
+  ],
+  "covers": "Final ARC-AGI-2 private top ten. Scores are percentages. Place follows ARC Prize for the 8 prizewinners and Kaggle for the remaining rows. kaggleRow gives the original row number in Kaggle’s response. Year-end track awards are in US dollars. A null award means the organizer listed no year-end high-score award for that place. The two teams on 83.47% are in ARC Prize’s award order. Kaggle returned nvbanana sixth and _hans seventh. ARC Prize awarded _hans sixth and nvbanana seventh.",
+  "doesNotCover": "Public standings, paper and milestone awards, or teams outside the final top ten.",
+  "columns": [
+    "place",
+    "teamId",
+    "team",
+    "score",
+    "yearEndTrackAwardUsd",
+    "kaggleRow"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "teamId": "15501171",
+      "team": "Yi-Chia Chen @ Fields Model",
+      "score": "91.25",
+      "yearEndTrackAwardUsd": 427500,
+      "kaggleRow": 1
+    },
+    {
+      "place": 2,
+      "teamId": "16756524",
+      "team": "Tufa Labs",
+      "score": "90.00",
+      "yearEndTrackAwardUsd": 77500,
+      "kaggleRow": 2
+    },
+    {
+      "place": 3,
+      "teamId": "16297545",
+      "team": "I have an overfitting problem",
+      "score": "87.22",
+      "yearEndTrackAwardUsd": 62500,
+      "kaggleRow": 3
+    },
+    {
+      "place": 4,
+      "teamId": "16942017",
+      "team": "okiek",
+      "score": "85.56",
+      "yearEndTrackAwardUsd": 57500,
+      "kaggleRow": 4
+    },
+    {
+      "place": 5,
+      "teamId": "16373916",
+      "team": "Majkel1337",
+      "score": "83.61",
+      "yearEndTrackAwardUsd": 25000,
+      "kaggleRow": 5
+    },
+    {
+      "place": 6,
+      "teamId": "16768245",
+      "team": "_hans",
+      "score": "83.47",
+      "yearEndTrackAwardUsd": 20000,
+      "kaggleRow": 7
+    },
+    {
+      "place": 7,
+      "teamId": "15486939",
+      "team": "nvbanana",
+      "score": "83.47",
+      "yearEndTrackAwardUsd": 15000,
+      "kaggleRow": 6
+    },
+    {
+      "place": 8,
+      "teamId": "17021430",
+      "team": "Ravi Teja Chilakala",
+      "score": "83.19",
+      "yearEndTrackAwardUsd": 15000,
+      "kaggleRow": 8
+    },
+    {
+      "place": 9,
+      "teamId": "16797706",
+      "team": "S & M & N & S & Y",
+      "score": "82.50",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 9
+    },
+    {
+      "place": 10,
+      "teamId": "16505371",
+      "team": "guoqin gu",
+      "score": "82.36",
+      "yearEndTrackAwardUsd": null,
+      "kaggleRow": 10
+    }
+  ],
+  "citedBy": [
+    "arc-prize-wrap-up"
+  ]
+}
