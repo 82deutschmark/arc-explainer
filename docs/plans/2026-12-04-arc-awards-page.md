@@ -12,3 +12,7 @@ Use the reviewed Goose dispatch and its permanent address. A dated table caption
 names the columns, including score and award, and each place keeps its own row. Render both tracks
 in the order the desk filed them and link the newest ARC results from the existing front-page Inside box. Check the two tables, cover, opening, cast and source notes on the
 existing page at phone width, then push the authorized story to the host.
+
+## Cover and byline correction
+
+Keep the original story address and publication time. Register the requested writer credit, bind the revised cover and byline to the reviewed dispatch, and record the revision. Verify the new cover and the exact byline on the article at phone and desktop widths.

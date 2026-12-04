@@ -94,6 +94,8 @@
 .news-kicker span + span { padding-left: 8px; border-left: 1px solid var(--hair); }
 .news-dek { margin: 0 0 8px; color: var(--ink-2); font: italic 17px/1.42 var(--serif); }
 .news-byline { margin: 8px 0 10px; padding: 4px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); font: 700 10px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+/* The wrap-up's commissioned byline keeps the writer's requested capitalization. */
+#arc-prize-wrap-up .news-byline span { text-transform: none; }
 .news-byline span { color: var(--muted); font-weight: 400; }
 .news-byline a { text-decoration: underline; }
 .news-read { display: inline-block; margin-top: 8px; color: var(--accent) !important; font: 700 11px/1.4 var(--sans); letter-spacing: .04em; }

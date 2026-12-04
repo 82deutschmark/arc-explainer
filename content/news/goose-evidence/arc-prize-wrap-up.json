@@ -1,13 +1,13 @@
 {
   "package": {
     "artworkRecords": [
-      "artwork/asset-a3da3b8f77121b3b218e"
+      "artwork/asset-e2da15a6c6ddafe46558"
     ],
     "assets": [
       {
-        "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a",
-        "source": "client/public/news-images/arc-prize-wrap-up.webp",
-        "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp"
+        "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8",
+        "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
+        "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp"
       }
     ],
     "canonicalUrl": "https://arc.markbarney.net/news/arc-prize-wrap-up",
@@ -15,14 +15,14 @@
       "commissionedBy": "mark-barney",
       "competition": "arc-3",
       "dek": "Both public leaders lost the lead on finals day. Yi-Chia Chen won the first ARC-AGI Grand Prize, Tufa Labs won the interactive track, and a team called I have an overfitting problem saved its best work for the hidden test.",
-      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex (reasoning effort not exposed).",
-      "generatedBy": "gpt-6-codex",
+      "editorNote": "The Loose Goose sports desk · GPT 6.2 Astra Ultra.",
+      "generatedBy": "gpt-6.2-astra-ultra",
       "headline": "Chen takes the grids, Tufa takes the games",
       "id": "arc-prize-wrap-up",
       "image": {
-        "alt": "Sanbei places a yellow tile on a colored grid as Pochi watches. Beside them, Tufa Labs’ black spider presses a red button on a handheld game.",
-        "caption": "Tufa Labs climbed from second on the 3 November public game board to first in the final. Across the bench, Chen’s rabbits Sanbei and Pochi take the grids.",
-        "src": "/news-images/goose-a3da3b8f77121b3b218e.webp"
+        "alt": "Sanbei and Pochi work a colored grid beside Tufa’s spider playing a handheld game. Final private scores on ARC-AGI-2: Yi-Chia Chen 91.25%, Tufa Labs 90.00%. On ARC-AGI-3: Chen 71.16%, Tufa 72.56%.",
+        "caption": "Yi-Chia Chen won the grids by 1.25 percentage points. Tufa Labs won the games by 1.40 percentage points.",
+        "src": "/news-images/goose-e2da15a6c6ddafe46558.webp"
       },
       "personIds": [
         "yi-chia-chen",
@@ -31,6 +31,7 @@
         "mithil-a-vakde"
       ],
       "publishedAt": "2026-12-04T21:08:49+00:00",
+      "revisedAt": "2026-12-04T21:51:20+00:00",
       "sections": [
         {
           "heading": "The rematch went both ways",
@@ -186,15 +187,15 @@
       ]
     },
     "storyId": "arc-prize-wrap-up",
-    "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
+    "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
     "version": 1
   },
   "review": {
     "assets": [
       {
-        "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a",
-        "source": "client/public/news-images/arc-prize-wrap-up.webp",
-        "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp"
+        "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8",
+        "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
+        "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp"
       }
     ],
     "checks": [
@@ -204,9 +205,30 @@
       "facts",
       "identity-and-roster"
     ],
-    "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result.",
-    "reviewedAt": "2026-12-04T21:07:19+00:00",
+    "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+    "previousReview": {
+      "assets": [
+        {
+          "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a",
+          "source": "client/public/news-images/arc-prize-wrap-up.webp",
+          "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp"
+        }
+      ],
+      "checks": [
+        "art-continuity",
+        "art-reuse",
+        "copy",
+        "facts",
+        "identity-and-roster"
+      ],
+      "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result.",
+      "reviewedAt": "2026-12-04T21:07:19+00:00",
+      "reviewedBy": "Independent Claude editorial review, read-only CLI",
+      "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+    },
+    "reviewedAt": "2026-12-04T21:51:04+00:00",
     "reviewedBy": "Independent Claude editorial review, read-only CLI",
-    "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+    "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
+    "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
   }
 }

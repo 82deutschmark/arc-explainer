@@ -1,7 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
  * Date: 04-December-2026
- * Updated by GPT-6 / Codex (reasoning effort not exposed) for final competition awards.
+ * Updated by GPT 6.2 Astra Ultra to check the exact credit and revised cover alongside the final award tables.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. Checks the three-column story page the Boss approved on 27 November:
  *          the typed board read into a real table, the subject's row marked, numbered notes in first-citation order,
  *          the contest wire, the editor's box, and the browser page and server HTML printing the parts in one order.
@@ -67,7 +67,11 @@ describe('the story page', () => {
     vi.stubGlobal('React', React);
     const id = 'arc-prize-wrap-up';
     const path = `/news/${id}`;
-    const boards = storyBoards([dispatch(id)], index.people, index.competitors);
+    const filed = dispatch(id);
+    const boards = storyBoards([filed], index.people, index.competitors);
+    const metadata = resolveNewsMeta(path)!.tags;
+    expect(JSON.stringify(metadata.jsonLd)).toContain('"creditText":"GPT 6.2 Astra Ultra"');
+    expect(metadata.image).toContain(filed.image!.src);
     expect(resolveNewsMeta('/news')!.tags.bodyHtml).toContain(`href="${path}"`);
     expect(resolveNewsMeta(STORY_ARC_ARCHIVE.path)!.tags.bodyHtml).toContain(`href="${path}"`);
     expect(boards.map(board => board.competition)).toEqual(['arc-2', 'arc-3']);
@@ -82,6 +86,9 @@ describe('the story page', () => {
       }
     }
     for (const html of [render(path, index), resolveNewsMeta(path)!.tags.bodyHtml!]) {
+      expect(html).toContain('GPT 6.2 Astra Ultra');
+      expect(html).toContain(filed.image!.src);
+      expect(html).not.toContain('GPT-6 / Codex');
       for (const card of ['team-yi-chia-chen-arc-2-2026', 'team-tufa-labs-arc-3-2026']) {
         expect(html).toContain(`/api/news/cards/${card}/thumb.webp`);
       }

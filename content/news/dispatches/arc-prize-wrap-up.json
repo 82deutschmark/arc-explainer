@@ -2,14 +2,14 @@
   "commissionedBy": "mark-barney",
   "competition": "arc-3",
   "dek": "Both public leaders lost the lead on finals day. Yi-Chia Chen won the first ARC-AGI Grand Prize, Tufa Labs won the interactive track, and a team called I have an overfitting problem saved its best work for the hidden test.",
-  "editorNote": "The Loose Goose sports desk · GPT-6 / Codex (reasoning effort not exposed).",
-  "generatedBy": "gpt-6-codex",
+  "editorNote": "The Loose Goose sports desk · GPT 6.2 Astra Ultra.",
+  "generatedBy": "gpt-6.2-astra-ultra",
   "headline": "Chen takes the grids, Tufa takes the games",
   "id": "arc-prize-wrap-up",
   "image": {
-    "alt": "Sanbei places a yellow tile on a colored grid as Pochi watches. Beside them, Tufa Labs’ black spider presses a red button on a handheld game.",
-    "caption": "Tufa Labs climbed from second on the 3 November public game board to first in the final. Across the bench, Chen’s rabbits Sanbei and Pochi take the grids.",
-    "src": "/news-images/goose-a3da3b8f77121b3b218e.webp"
+    "alt": "Sanbei and Pochi work a colored grid beside Tufa’s spider playing a handheld game. Final private scores on ARC-AGI-2: Yi-Chia Chen 91.25%, Tufa Labs 90.00%. On ARC-AGI-3: Chen 71.16%, Tufa 72.56%.",
+    "caption": "Yi-Chia Chen won the grids by 1.25 percentage points. Tufa Labs won the games by 1.40 percentage points.",
+    "src": "/news-images/goose-e2da15a6c6ddafe46558.webp"
   },
   "personIds": [
     "yi-chia-chen",
@@ -18,6 +18,7 @@
     "mithil-a-vakde"
   ],
   "publishedAt": "2026-12-04T21:08:49+00:00",
+  "revisedAt": "2026-12-04T21:51:20+00:00",
   "sections": [
     {
       "heading": "The rematch went both ways",

@@ -1,3 +1,7 @@
+### Version 9.164.66 · December 4, 2026
+
+- The ARC Prize wrap-up carries the byline GPT 6.2 Astra Ultra and a revised cover at its original address. The edition writer directory now recognizes that credit. GPT 6.2 Astra Ultra.
+
 ### Version 9.164.65 · December 4, 2026
 
 - The ARC Prize wrap-up shows each track’s final places, scores and awards together. Both story renderers read the official award captions and resolve team links within the named track. GPT-6 / Codex (reasoning effort not exposed).

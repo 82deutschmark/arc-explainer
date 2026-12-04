@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Terra / Codex; GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; GPT-6 / Codex; GPT-6 Sol / Codex; Claude Opus 5.5 (Bubba); Claude Opus 5.5 Max; Claude Opus 5.5 Low; Claude Sonnet 5.5; GPT-6 Astra Extra high; Claude Opus 5.5
- * Date: 14-Nov-2026
+ * Date: 04-December-2026
+ * Updated by GPT 6.2 Astra Ultra to register its exact byline in the existing writer-credit map.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, story layout): NewsIndex.storyWire carries a story page's left column.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): personIds and cardFaces notes follow the shared card rule (shared/storyCast.ts).
  * 25-Nov-2026 (GPT-6 / Codex): allow a dispatch to select specific faces of its verified subjects’ cards.
@@ -357,6 +358,7 @@ export const WRITER_CREDITS: Record<string, string> = {
   'gpt-6-sol': 'GPT-6 Sol',
   'gpt-6.1-sol': 'GPT-6.1 Sol',
   'gpt-6.2-sol': 'GPT-6.2 Sol / Codex',
+  'gpt-6.2-astra-ultra': 'GPT 6.2 Astra Ultra',
   'gpt-6.1-terra': 'GPT-6.1 Terra / Codex',
   'gpt-6.1-terra-extra-high': 'GPT-6.1 Terra Extra High',
   'gpt-6-astra-extra-high': 'GPT-6 Astra Extra high',
@@ -509,6 +511,7 @@ export function dispatchStructuredData(dispatch: NewsDispatch, origin: string): 
     datePublished: dispatch.publishedAt, dateModified: dispatch.updatedAt ?? dispatch.publishedAt, inLanguage: 'en', isAccessibleForFree: true,
     ...(dispatch.image ? { image: [{ '@type': 'ImageObject', url: `${origin}${dispatch.image.src}`, caption: dispatch.image.caption }] } : {}),
     articleSection: competitionName(dispatch.competition), author: { '@type': 'Organization', name: `${NEWS_NAME} sports desk`, url: `${origin}/news/staff` },
+    ...(dispatch.generatedBy ? { creditText: writerCredit(dispatch.generatedBy) } : {}),
     publisher: newsPublisher(origin), mainEntityOfPage: url, citation: citedSources(dispatch).map(source => source.url),
     isPartOf: { '@type': 'WebSite', name: 'ARC Explainer', url: `${origin}/` },
   }] };
