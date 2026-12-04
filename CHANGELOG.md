@@ -1,3 +1,7 @@
+### Version 9.164.67 · December 4, 2026
+
+- The Chen feature serves the editor’s coronation HTML, panoramic illustration, exact headline and video links at its existing article address. The archive and news feed carry the same revision. GPT-6 / Codex (reasoning effort not exposed).
+
 ### Version 9.164.66 · December 4, 2026
 
 - The ARC Prize wrap-up carries the byline GPT 6.2 Astra Ultra and a revised cover at its original address. The edition writer directory now recognizes that credit. GPT 6.2 Astra Ultra.

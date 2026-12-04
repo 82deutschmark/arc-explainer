@@ -1,89 +1,74 @@
 {
   "package": {
     "artworkRecords": [
-      "artwork/asset-b2826168146a40fb29a8"
+      "artwork/asset-50645f07f164b616272a"
     ],
     "assets": [
       {
-        "sha256": "b2826168146a40fb29a8c39fa29f1acefe55aca652abba0c2206aaaaa386e491",
-        "source": "client/public/news-images/chen-takes-the-crown-hall.webp",
-        "target": "client/public/news-images/goose-b2826168146a40fb29a8.webp"
+        "sha256": "50645f07f164b616272a7c085f136fd45250f6f99635e2048041e2cf32acbe70",
+        "source": "client/public/news-images/chen-takes-the-crown-panorama.webp",
+        "target": "client/public/news-images/goose-50645f07f164b616272a.webp"
       }
     ],
     "canonicalUrl": "https://arc.markbarney.net/news/chen-takes-the-crown",
     "dispatch": {
       "commissionedBy": "mark-barney",
       "competition": "arc-2",
-      "dek": "Tufa Labs led at the close. Then came the hidden grids, a last-lap reversal and the first ARC-AGI Grand Prize.",
+      "dek": "One competitor, two rabbits and the first ARC-AGI Grand Prize. Meet the Kaggle contender who chased Tufa Labs through October and took the crown on the hidden grids.",
       "editorNote": "The Loose Goose sports desk · GPT-6 / Codex (reasoning effort not exposed).",
       "generatedBy": "gpt-6-codex",
-      "headline": "Yi-Chia Chen takes the crown",
+      "headline": "The ARC-AGI Queen Is Crowned: Yi-Chia Chen and Her Amazing Run in the Wrap-Up of a Crazy 2026.",
       "id": "chen-takes-the-crown",
       "image": {
-        "alt": "Yi-Chia Chen sits on a floating GPU throne with her rabbits, Sanbei and Pochi. The labels show ARC-AGI-2 first at 91.25% and ARC-AGI-3 second at 71.16%.",
-        "caption": "Sanbei and Pochi have the best seats in the hall for Chen’s two final results.",
-        "src": "/news-images/goose-b2826168146a40fb29a8.webp"
+        "alt": "Yi-Chia Chen sits high on a floating graphics-card throne with Sanbei and Pochi beside her. Competitors and their mascots applaud from the blue-and-gold Scoring Hall.",
+        "caption": "The Goose’s imagined coronation. Sanbei and Pochi have the best seats in the Scoring Hall.",
+        "src": "/news-images/goose-50645f07f164b616272a.webp"
       },
       "personIds": [
         "yi-chia-chen"
       ],
       "publishedAt": "2026-12-04T22:46:00+00:00",
+      "revisedAt": "2026-12-04T23:02:00+00:00",
       "sections": [
         {
-          "heading": "The crown changes hands",
+          "heading": "Three Rabbits",
           "sourceIds": [
-            "results",
-            "interview",
-            "two-crowns"
+            "analysis",
+            "profile",
+            "paper",
+            "arc3-discussion",
+            "interview"
           ],
-          "text": "Yi-Chia Chen asked ARC Prize to put her rabbit on screen for the winner’s interview. Fair enough. She’d already put herself at the top of the board. Chen beat Tufa Labs on the hidden ARC-AGI-2 grids and took the first ARC-AGI Grand Prize. The double-degree student we met this autumn had one name on her Kaggle roster and Fields Model on her banner."
+          "text": "Sanbei has claimed one armrest. Pochi sits upright on the other. Between them, on a throne built from graphics cards, sits Yi-Chia Chen. She earned that seat on the hidden grids of ARC-AGI-2, winning the first ARC-AGI Grand Prize.\n\nKaggle knew her as Three Rabbits, spelled threerabbits on the board. Behind the handle were one person and two rabbits. Chen’s Kaggle roster lists one account. She and Simon Frieder co-authored the technical report. In her write-up she thanked Frieder and the Fields Model Initiative for their support, and Sanbei and Pochi for keeping her company through months of competition. In the winner’s interview, she asked for a rabbit to get some screen time."
         },
         {
-          "heading": "Tufa had the lead",
+          "heading": "The leads changed sides",
           "sourceIds": [
-            "october-nine",
             "october-thirteen",
             "two-crowns",
-            "analysis",
-            "chen-discussion",
-            "paper"
+            "analysis"
           ],
-          "text": "By early October Tufa Labs had put a score on the public board that made the field chase it for the rest of the contest. Chen sat third that day. She passed rabbithole for second, then closed to less than a point behind Tufa. When submissions closed, the lab still had the lead the spectators could see.\n\nChen sent two entries into the hidden round. The version she told Kaggle readers she was more optimistic about had scored lower in public. It’s the version ARC Prize links in its results analysis.\n\nIn her report with Simon Frieder, Chen describes trimming the model’s specialist parts and packing the ones she kept into three bits to fit the model and many puzzle-solving sessions into the competition’s memory limit. Two solvers worked independently, then a separate agent compared and refined their answers."
+          "text": "By late October, Chen and Tufa Labs had taken the lead on different boards. Tufa led the ARC-AGI-2 grid puzzles. Chen passed the team called rabbithole and closed to within a point of Tufa. On ARC-AGI-3, the interactive games, Chen overtook Tufa and led into the finish. The private boards would settle the prizes.\n\nThe final boards flipped both races. Chen won the grid puzzles. Tufa won the games, with Chen right behind. Her grid entry sent two agents to write and test solutions independently and a third to compare their answers."
         },
         {
-          "heading": "The final podium",
+          "heading": "Chen’s final private results",
           "sourceIds": [
-            "results",
-            "final-board",
-            "public-comparison"
+            "analysis",
+            "results"
           ],
-          "text": "ARC-AGI-2 public board read on 3 December and final private board released on 4 December 2026.\n\nYi-Chia Chen @ Fields Model. Public #2 (87.22%). Final #1 (91.25%). Track payout $427,500.\n\nTufa Labs. Public #1 (88.06%). Final #2 (90.00%). Track payout $77,500.\n\nI have an overfitting problem. Public #10 (77.22%). Final #3 (87.22%). Track payout $62,500."
+          "text": "ARC Prize · 4 December 2026\n\nARC-AGI-2 · grid puzzles. Final #1 (91.25%).\n\nARC-AGI-3 · interactive games. Final #2 (71.16%)."
         },
         {
-          "heading": "The other crown",
+          "heading": "The rabbits get the microphone",
           "sourceIds": [
             "hop",
-            "arc3-discussion",
-            "results"
+            "mlst",
+            "analysis"
           ],
-          "text": "The same two names traded places on the interactive ARC-AGI-3 track. There Chen led the public board, and Tufa won the final. After the close, Tufa’s Jeroen Cottaar congratulated her on that public lead and asked how much extra training had helped. In the same thread Chen thanked Sanbei and Pochi for keeping her company through the race.\n\nThose two have already had their turn at the microphone. Watch Hop to the Top! An explanation for every bunny, our earlier explainer on Chen’s public-leading ARC-AGI-3 entry, hosted by Sanbei and Pochi."
-        },
-        {
-          "heading": "The next board",
-          "sourceIds": [
-            "analysis",
-            "results"
-          ],
-          "text": "Four teams cleared the old prize threshold on the hidden grids, and all four opened their code. That crown belongs to the grid puzzles under Kaggle’s limits, where the contestants fought for it. ARC Prize is aiming to launch its next benchmark in early 2027. After trading crowns on the same day, Chen and Tufa have a new board to build for."
+          "text": "We put Sanbei and Pochi behind the microphones for our explainer about Chen’s public-leading games entry. They walk you through what her agent did when it got stuck and why the hardest levels got a different treatment.\n\nWe’re watching Tim Scarfe’s Machine Learning Street Talk for a Chen interview.\n\nARC Prize is already pointing to its next benchmark. The field heads into it with Chen’s winning code out in the open."
         }
       ],
       "sources": [
-        {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "results",
-          "title": "ARC Prize official results and track payouts",
-          "url": "https://arcprize.org/competitions/2026"
-        },
         {
           "accessedAt": "2026-12-04T20:02:57+00:00",
           "id": "analysis",
@@ -91,34 +76,10 @@
           "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
         },
         {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "final-board",
-          "title": "Kaggle final ARC-AGI-2 leaderboard",
-          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard"
-        },
-        {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "october-nine",
-          "title": "Tufa sets the public high on October 9",
-          "url": "https://arc.markbarney.net/news/2026-10-09-evening-arc-2"
-        },
-        {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "october-thirteen",
-          "title": "Chen moves into second on October 13",
-          "url": "https://arc.markbarney.net/news/2026-10-13-evening-arc-2"
-        },
-        {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "two-crowns",
-          "title": "The Goose’s autumn Tufa–Chen race report",
-          "url": "https://arc.markbarney.net/news/2026-10-31-saturday-two-crowns-tufa-chen"
-        },
-        {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "chen-discussion",
-          "title": "Chen’s ARC-AGI-2 Kaggle write-up",
-          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/discussion/755801"
+          "accessedAt": "2026-12-04T22:58:54+00:00",
+          "id": "profile",
+          "title": "Yi-Chia Chen on Kaggle",
+          "url": "https://www.kaggle.com/threerabbits"
         },
         {
           "accessedAt": "2026-12-04T20:02:57+00:00",
@@ -136,32 +97,50 @@
           "accessedAt": "2026-12-04T20:02:57+00:00",
           "id": "interview",
           "title": "ARC Prize winner interview with Chen",
-          "url": "https://youtu.be/AKI9uF1UUsw"
+          "url": "https://www.youtube.com/watch?v=AKI9uF1UUsw"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "october-thirteen",
+          "title": "Chen moves into second on October 13",
+          "url": "https://arc.markbarney.net/news/2026-10-13-evening-arc-2"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "two-crowns",
+          "title": "The Goose’s autumn Tufa–Chen race report",
+          "url": "https://arc.markbarney.net/news/2026-10-31-saturday-two-crowns-tufa-chen"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "results",
+          "title": "ARC Prize official results and track payouts",
+          "url": "https://arcprize.org/competitions/2026"
         },
         {
           "accessedAt": "2026-12-04T20:02:57+00:00",
           "id": "hop",
           "title": "Watch Hop to the Top! An explanation for every bunny",
-          "url": "https://youtu.be/lO7KeT25dyg"
+          "url": "https://www.youtube.com/watch?v=lO7KeT25dyg"
         },
         {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "public-comparison",
-          "title": "Archived ARC-AGI-2 public board",
-          "url": "https://arc.markbarney.net/arc-leaderboards"
+          "accessedAt": "2026-12-04T22:58:54+00:00",
+          "id": "mlst",
+          "title": "Follow Machine Learning Street Talk with Tim Scarfe",
+          "url": "https://www.youtube.com/@MachineLearningStreetTalk"
         }
       ]
     },
     "storyId": "chen-takes-the-crown",
-    "storySha256": "570349f4eaf53716baf85db3a54ffa13e312ef5274633501bec975e67f5fb79d",
+    "storySha256": "256f0001abecb9dc54d3466e86b6c0ca210b7c8a0ef3cf55249aa976d20764b6",
     "version": 1
   },
   "review": {
     "assets": [
       {
-        "sha256": "b2826168146a40fb29a8c39fa29f1acefe55aca652abba0c2206aaaaa386e491",
-        "source": "client/public/news-images/chen-takes-the-crown-hall.webp",
-        "target": "client/public/news-images/goose-b2826168146a40fb29a8.webp"
+        "sha256": "50645f07f164b616272a7c085f136fd45250f6f99635e2048041e2cf32acbe70",
+        "source": "client/public/news-images/chen-takes-the-crown-panorama.webp",
+        "target": "client/public/news-images/goose-50645f07f164b616272a.webp"
       }
     ],
     "checks": [
@@ -171,9 +150,9 @@
       "facts",
       "identity-and-roster"
     ],
-    "notes": "The reviewer checked the official results, private and closing public places, track payouts, cover description and the order of finish on the games track. The unsupported clause about the format being retired was removed. The production script for Hop to the Top confirms the two rabbit hosts. The editor selected the supplied hall illustration for the feature and the supplied arcade illustration for the ARC-AGI-3 card. Both art files were checked against the supplied images and official final results.",
-    "reviewedAt": "2026-12-04T22:42:38+00:00",
-    "reviewedBy": "Independent Claude editorial review, read-only CLI",
-    "storySha256": "570349f4eaf53716baf85db3a54ffa13e312ef5274633501bec975e67f5fb79d"
+    "notes": "Two independent editorial passes checked the podium, Grand Prize track, single-account roster, Frieder’s coauthorship, public-to-private reversal, and the video links. Final copy identifies the grid track, credits Frieder, names the rival, and describes MLST as a show the Goose is watching. The selected panorama and its exact delivery WebP were checked on the host at phone width. The caption describes background figures collectively. The HTML and dispatch preserve the permanent article address.",
+    "reviewedAt": "2026-12-04T23:01:59+00:00",
+    "reviewedBy": "Independent Claude Sonnet editorial review (read-only CLI)",
+    "storySha256": "256f0001abecb9dc54d3466e86b6c0ca210b7c8a0ef3cf55249aa976d20764b6"
   }
 }

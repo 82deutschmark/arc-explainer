@@ -1,7 +1,8 @@
 /**
- * Author: GPT-6.1 Sol / Codex; existing contributors credited below
- * Date: 2026-10-27
- * PURPOSE: Serve the research-focused sitemap without fetching or advertising individual approved-game URLs.
+ * Author: GPT-6 / Codex; GPT-6.1 Sol / Codex; existing contributors credited below
+ * Date: 04-December-2026
+ * 04-Dec-2026 (GPT-6 / Codex): serve the tracked Chen coronation HTML at its published permalink.
+ * PURPOSE: Serve the research sitemap and publish standalone HTML at canonical, indexed URLs.
  * SRP/DRY check: Pass — reuses the shared approval feed, mirror/player, content and metadata policy.
  */
 /**
@@ -79,6 +80,21 @@ export function seoRouting(req: Request, res: Response, next: NextFunction): voi
   if (target || (route !== req.path && !path.extname(route))) {
     const query = req.originalUrl.includes('?') ? req.originalUrl.slice(req.originalUrl.indexOf('?')) : '';
     res.redirect(308, `${target || route}${query}`);
+    return;
+  }
+  if (route === '/news/chen-takes-the-crown') {
+    // Keep the dispatch lookup authoritative so an unpublished or rejected page cannot serve its HTML.
+    const { status, tags } = resolvePageMeta(route);
+    res.setHeader('Cache-Control', 'no-cache');
+    if (status !== 200) {
+      res.status(status).set('X-Robots-Tag', 'noindex, follow').type('html').send(
+        `<!doctype html><html lang="en"><head><meta charset="utf-8">${generateMetaTags(tags)}</head><body>${tags.bodyHtml ?? ''}</body></html>`,
+      );
+      return;
+    }
+    res.sendFile(path.resolve('content/news/pages/chen-takes-the-crown.html'), error => {
+      if (error) next(error);
+    });
     return;
   }
   if (route === '/feedback') {
