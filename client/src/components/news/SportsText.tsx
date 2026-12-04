@@ -8,8 +8,8 @@ import { Fragment } from 'react';
 import { figureRuns, figureClass, statScores, statTeamNames, type FigureSpan } from '@shared/newsFigures';
 import { competitionName, type NewsStat, type NewsCompetition } from '@shared/news';
 import { KAGGLE_COMPETITIONS } from '@shared/kaggleCompetitions';
-export function SportsText({ text, stats = [], figures = [], teamNames = [] }: { text: string; stats?: NewsStat[]; figures?: FigureSpan[]; teamNames?: string[] }) {
-  return <>{figureRuns(text, statScores(stats), figures, [...statTeamNames(stats), ...teamNames]).map((run, index) => run.kind === 'team'
+export function SportsText({ text, stats = [], figures = [], teamNames = [], scores = [] }: { text: string; stats?: NewsStat[]; figures?: FigureSpan[]; teamNames?: string[]; scores?: number[] }) {
+  return <>{figureRuns(text, [...statScores(stats), ...scores], figures, [...statTeamNames(stats), ...teamNames]).map((run, index) => run.kind === 'team'
     ? <strong key={index} className="news-team-name">{run.text}</strong>
     : run.kind ? <span key={index} className={figureClass(run.kind)}>{run.text}</span>
     : <Fragment key={index}>{run.text}</Fragment>)}</>;

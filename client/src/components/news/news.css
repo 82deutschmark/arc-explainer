@@ -706,6 +706,9 @@
 /* Run-in section heads: bold small capitals that start the section's first paragraph. */
 .news-runin { color: var(--ink); font: 800 12px/1 var(--sans); letter-spacing: .09em; text-transform: uppercase; }
 .news-opening-head { display: block; margin: 0 0 6px; line-height: 1.3; }
+.news-standalone-headings .news-opening-head { break-after: avoid; }
+.news-standalone-headings .news-story-section + .news-story-section { padding-top: 10px; }
+.news-standalone-headings .news-dispatch-text { hyphens: manual; }
 .news-inset { break-inside: avoid; margin: 3px 0 10px; }
 .news-inset img { display: block; width: 100%; height: auto; border: 1px solid var(--ink); }
 .news-inset figcaption { margin-top: 3px; color: var(--muted); font: italic 11px/1.35 var(--serif); }

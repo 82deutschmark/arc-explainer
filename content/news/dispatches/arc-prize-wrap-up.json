@@ -62,7 +62,7 @@
     },
     {
       "heading": "The paper podium",
-      "text": "Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra won the $50,000 first paper prize for PRO-LONG. Their agent keeps the whole play-by-play. When a familiar obstacle turns up, it can write a search for the move it tried half a game ago and see what happened.\n\nMithil Vakde took second and $20,000 for Looped mdlARC. Vakde’s small model runs the same layers again before it commits to the next cell. David Courtis, Wenhao Li and Scott Sanner took third and $5,000 for OPINE-World. Their agent writes down how it thinks a game works in Python. A move that breaks its prediction gives it a rule to fix.\n\nEight papers earned honorable mentions at $2,500 apiece. Daniel Franzen, Hazem Lashen and Jack Cole each earned one for individual work. Jack Cole competed on ARC Mutants with Loose Goose editor Mark Barney. Ku Onoda, Haruto Kawano, Shota Takashiro and Kohei Hayashi shared one for their study of how often a world model needs to see an example. Nicky Case and Nora Danger earned another for AlexNot, their symbolic puzzle solver.\n\nNull Hypothesis Enthusiasts won a mention for The Idea Gap. The authors are Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey, Anurag Purushottam, Pawan Rajput, Piyush Tripathi and Rakhi Verma. The last two mentions bring us back to the champions. Tufa Labs earned one for General approaches now beat domain-specific tricks. Chen shared one with Simon Frieder for Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3.\n\nThis was the last Kaggle outing for the original grid-puzzle format. ARC Prize is aiming for the first quarter of 2027 with ARC-AGI-4. After a season spent figuring out somebody else’s rules, the organizers want to see what the contenders can invent.",
+      "text": "Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra won the $50,000 first paper prize for PRO-LONG. Their agent keeps the whole play-by-play. When a familiar obstacle turns up, it can write a search for the move it tried half a game ago and see what happened.\n\nMithil Vakde took second and $20,000 for Looped mdlARC. Vakde’s small model runs the same layers again before it commits to the next cell.\n\nDavid Courtis, Wenhao Li and Scott Sanner took third and $5,000 for OPINE-World. Their agent writes down how it thinks a game works in Python. A move that breaks its prediction gives it a rule to fix.\n\nEight papers earned honorable mentions at $2,500 apiece. Daniel Franzen, Hazem Lashen and Jack Cole each earned one for individual work. Jack Cole competed on ARC Mutants with Loose Goose editor Mark Barney. Ku Onoda, Haruto Kawano, Shota Takashiro and Kohei Hayashi shared one for their study of how often a world model needs to see an example. Nicky Case and Nora Danger earned another for AlexNot, their symbolic puzzle solver.\n\nNull Hypothesis Enthusiasts won a mention for The Idea Gap. The authors are Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey, Anurag Purushottam, Pawan Rajput, Piyush Tripathi and Rakhi Verma. The last two mentions bring us back to the champions. Tufa Labs earned one for General approaches now beat domain-specific tricks. Chen shared one with Simon Frieder for Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3.\n\nThis was the last Kaggle outing for the original grid-puzzle format. ARC Prize is aiming for the first quarter of 2027 with ARC-AGI-4. After a season spent figuring out somebody else’s rules, the organizers want to see what the contenders can invent.",
       "sourceIds": [
         "analysis",
         "awards",
@@ -171,5 +171,47 @@
       "accessedAt": "2026-12-04T21:04:42+00:00"
     }
   ],
-  "revisedAt": "2026-12-04T22:21:43+00:00"
+  "revisedAt": "2026-12-04T22:34:26+00:00",
+  "verifiedProseNames": [
+    "Yi-Chia Chen",
+    "Chen",
+    "Tufa",
+    "Odd Dice",
+    "Russell Kirk",
+    "Grigoriy Zatravkin",
+    "Daniel Franzen",
+    "Reki",
+    "Md Boktiar Mahbub Murad",
+    "Lord Han Solo",
+    "Lohit Siriki",
+    "Alexis Fox",
+    "Junlin Wang",
+    "Paul Rosu",
+    "Bhuwan Dhingra",
+    "Mithil Vakde",
+    "Vakde",
+    "David Courtis",
+    "Wenhao Li",
+    "Scott Sanner",
+    "Hazem Lashen",
+    "Jack Cole",
+    "ARC Mutants",
+    "Mark Barney",
+    "Ku Onoda",
+    "Haruto Kawano",
+    "Shota Takashiro",
+    "Kohei Hayashi",
+    "Nicky Case",
+    "Nora Danger",
+    "Null Hypothesis Enthusiasts",
+    "Satyam Dwivedi",
+    "Nishi Kumari",
+    "Diwakar Mishra",
+    "Avinash Pandey",
+    "Anurag Purushottam",
+    "Pawan Rajput",
+    "Piyush Tripathi",
+    "Rakhi Verma",
+    "Simon Frieder"
+  ]
 }

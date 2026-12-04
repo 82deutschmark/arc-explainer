@@ -605,7 +605,7 @@ def publish(draft, brief, root=ROOT):
 
 def validate_dispatch(draft):
     required = {'id', 'competition', 'publishedAt', 'headline', 'sections', 'sources'}
-    if not isinstance(draft, dict) or not required <= draft.keys() or set(draft) - required - {'image', 'interpretation', 'generatedBy', 'commissionedBy', 'editorNote', 'dek', 'personIds', 'revisedAt', 'cardFaces'}:
+    if not isinstance(draft, dict) or not required <= draft.keys() or set(draft) - required - {'image', 'interpretation', 'generatedBy', 'commissionedBy', 'editorNote', 'dek', 'personIds', 'revisedAt', 'cardFaces', 'verifiedProseNames'}:
         raise ValueError('invalid dispatch fields')
     if 'personIds' in draft:
         cast = draft['personIds']
@@ -613,6 +613,12 @@ def validate_dispatch(draft):
                 or any(not isinstance(person, str) or not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,99}', person) for person in cast)
                 or len(set(cast)) != len(cast)):
             raise ValueError('dispatch cast needs unique person IDs')
+    if 'verifiedProseNames' in draft:
+        names = draft['verifiedProseNames']
+        if not isinstance(names, list) or len(names) > 100:
+            raise ValueError('invalid prose names')
+        for name in names:
+            text(name, 'verified prose name', 200)
     if 'cardFaces' in draft:
         faces = draft['cardFaces']
         if (not isinstance(faces, list) or not 1 <= len(faces) <= 8

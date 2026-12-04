@@ -16,3 +16,7 @@ existing page at phone width, then push the authorized story to the host.
 ## Cover and byline correction
 
 Keep the original story address and publication time. Register the requested writer credit, bind the revised cover and byline to the reviewed dispatch, and record the revision. Verify the new cover and the exact byline on the article at phone and desktop widths.
+
+## Prose typography
+
+The results page highlights names verified by the competition and the story sources, uses the house styles for scores and point differences, and gives the award sections their own headings. Check the same markup in the browser and plain server output.

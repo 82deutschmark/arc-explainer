@@ -54,7 +54,7 @@ const notAfter = (value: string, limit: number) => Math.floor(Date.parse(value) 
 const dispatchImage = z.object({ src: z.string().regex(/^\/news-images\/[a-z0-9-]+\.(png|jpg|webp)$/), alt: readableAlt, caption: text.max(700) }).strict();
 export const newsDispatchSchema = z.object({
   id: safeId, competition, publishedAt: stamp, revisedAt: stamp.optional(), headline: text.max(240), dek: text.max(700).optional(),
-  personIds: castIds.optional(),
+  personIds: castIds.optional(), verifiedProseNames: z.array(text.max(200)).max(100).optional(),
   cardFaces: z.array(z.object({ cardId: safeId, side: z.enum(['front', 'back']), label: text.max(60) }).strict())
     .min(1).max(8).refine(items => new Set(items.map(item => `${item.cardId}:${item.side}`)).size === items.length, 'Duplicate card face').optional(),
   generatedBy: z.enum(NEWS_EDITION_WRITERS).optional(),

@@ -2,7 +2,7 @@
   "package": {
     "version": 1,
     "storyId": "arc-prize-wrap-up",
-    "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
+    "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
     "canonicalUrl": "https://arc.markbarney.net/news/arc-prize-wrap-up",
     "dispatch": {
       "id": "arc-prize-wrap-up",
@@ -68,7 +68,7 @@
         },
         {
           "heading": "The paper podium",
-          "text": "Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra won the $50,000 first paper prize for PRO-LONG. Their agent keeps the whole play-by-play. When a familiar obstacle turns up, it can write a search for the move it tried half a game ago and see what happened.\n\nMithil Vakde took second and $20,000 for Looped mdlARC. Vakde’s small model runs the same layers again before it commits to the next cell. David Courtis, Wenhao Li and Scott Sanner took third and $5,000 for OPINE-World. Their agent writes down how it thinks a game works in Python. A move that breaks its prediction gives it a rule to fix.\n\nEight papers earned honorable mentions at $2,500 apiece. Daniel Franzen, Hazem Lashen and Jack Cole each earned one for individual work. Jack Cole competed on ARC Mutants with Loose Goose editor Mark Barney. Ku Onoda, Haruto Kawano, Shota Takashiro and Kohei Hayashi shared one for their study of how often a world model needs to see an example. Nicky Case and Nora Danger earned another for AlexNot, their symbolic puzzle solver.\n\nNull Hypothesis Enthusiasts won a mention for The Idea Gap. The authors are Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey, Anurag Purushottam, Pawan Rajput, Piyush Tripathi and Rakhi Verma. The last two mentions bring us back to the champions. Tufa Labs earned one for General approaches now beat domain-specific tricks. Chen shared one with Simon Frieder for Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3.\n\nThis was the last Kaggle outing for the original grid-puzzle format. ARC Prize is aiming for the first quarter of 2027 with ARC-AGI-4. After a season spent figuring out somebody else’s rules, the organizers want to see what the contenders can invent.",
+          "text": "Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra won the $50,000 first paper prize for PRO-LONG. Their agent keeps the whole play-by-play. When a familiar obstacle turns up, it can write a search for the move it tried half a game ago and see what happened.\n\nMithil Vakde took second and $20,000 for Looped mdlARC. Vakde’s small model runs the same layers again before it commits to the next cell.\n\nDavid Courtis, Wenhao Li and Scott Sanner took third and $5,000 for OPINE-World. Their agent writes down how it thinks a game works in Python. A move that breaks its prediction gives it a rule to fix.\n\nEight papers earned honorable mentions at $2,500 apiece. Daniel Franzen, Hazem Lashen and Jack Cole each earned one for individual work. Jack Cole competed on ARC Mutants with Loose Goose editor Mark Barney. Ku Onoda, Haruto Kawano, Shota Takashiro and Kohei Hayashi shared one for their study of how often a world model needs to see an example. Nicky Case and Nora Danger earned another for AlexNot, their symbolic puzzle solver.\n\nNull Hypothesis Enthusiasts won a mention for The Idea Gap. The authors are Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey, Anurag Purushottam, Pawan Rajput, Piyush Tripathi and Rakhi Verma. The last two mentions bring us back to the champions. Tufa Labs earned one for General approaches now beat domain-specific tricks. Chen shared one with Simon Frieder for Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3.\n\nThis was the last Kaggle outing for the original grid-puzzle format. ARC Prize is aiming for the first quarter of 2027 with ARC-AGI-4. After a season spent figuring out somebody else’s rules, the organizers want to see what the contenders can invent.",
           "sourceIds": [
             "analysis",
             "awards",
@@ -177,7 +177,49 @@
           "accessedAt": "2026-12-04T21:04:42+00:00"
         }
       ],
-      "revisedAt": "2026-12-04T22:21:43+00:00"
+      "revisedAt": "2026-12-04T22:34:26+00:00",
+      "verifiedProseNames": [
+        "Yi-Chia Chen",
+        "Chen",
+        "Tufa",
+        "Odd Dice",
+        "Russell Kirk",
+        "Grigoriy Zatravkin",
+        "Daniel Franzen",
+        "Reki",
+        "Md Boktiar Mahbub Murad",
+        "Lord Han Solo",
+        "Lohit Siriki",
+        "Alexis Fox",
+        "Junlin Wang",
+        "Paul Rosu",
+        "Bhuwan Dhingra",
+        "Mithil Vakde",
+        "Vakde",
+        "David Courtis",
+        "Wenhao Li",
+        "Scott Sanner",
+        "Hazem Lashen",
+        "Jack Cole",
+        "ARC Mutants",
+        "Mark Barney",
+        "Ku Onoda",
+        "Haruto Kawano",
+        "Shota Takashiro",
+        "Kohei Hayashi",
+        "Nicky Case",
+        "Nora Danger",
+        "Null Hypothesis Enthusiasts",
+        "Satyam Dwivedi",
+        "Nishi Kumari",
+        "Diwakar Mishra",
+        "Avinash Pandey",
+        "Anurag Purushottam",
+        "Pawan Rajput",
+        "Piyush Tripathi",
+        "Rakhi Verma",
+        "Simon Frieder"
+      ]
     },
     "assets": [
       {
@@ -191,7 +233,7 @@
     ]
   },
   "review": {
-    "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
+    "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
     "assets": [
       {
         "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
@@ -207,16 +249,16 @@
       "identity-and-roster"
     ],
     "reviewedBy": "Independent Claude editorial review, read-only CLI",
-    "reviewedAt": "2026-12-04T22:21:27+00:00",
-    "supersedes": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
-    "notes": "Independent Claude review confirmed the winning scores and column logic. Production visually verified the exact image at 343 pixels, with relief only on 91.25% and 72.56%, and confirmed both tracks and all scores remain legible.",
+    "reviewedAt": "2026-12-04T22:33:59+00:00",
+    "supersedes": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
+    "notes": "Independent Claude review checked the typography identities against the manuscript and organizer record and recommended publish. Paragraph breaks separate the paper podium entries. The board scores, award amounts and cover match the previous review.",
     "previousReview": {
-      "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
+      "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
       "assets": [
         {
-          "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
-          "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp",
-          "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8"
+          "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
+          "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp",
+          "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb"
         }
       ],
       "checks": [
@@ -227,16 +269,16 @@
         "identity-and-roster"
       ],
       "reviewedBy": "Independent Claude editorial review, read-only CLI",
-      "reviewedAt": "2026-12-04T21:51:04+00:00",
-      "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
-      "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+      "reviewedAt": "2026-12-04T22:21:27+00:00",
+      "supersedes": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
+      "notes": "Independent Claude review confirmed the winning scores and column logic. Production visually verified the exact image at 343 pixels, with relief only on 91.25% and 72.56%, and confirmed both tracks and all scores remain legible.",
       "previousReview": {
-        "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
+        "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
         "assets": [
           {
-            "source": "client/public/news-images/arc-prize-wrap-up.webp",
-            "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp",
-            "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a"
+            "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
+            "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp",
+            "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8"
           }
         ],
         "checks": [
@@ -247,8 +289,29 @@
           "identity-and-roster"
         ],
         "reviewedBy": "Independent Claude editorial review, read-only CLI",
-        "reviewedAt": "2026-12-04T21:07:19+00:00",
-        "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result."
+        "reviewedAt": "2026-12-04T21:51:04+00:00",
+        "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
+        "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+        "previousReview": {
+          "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
+          "assets": [
+            {
+              "source": "client/public/news-images/arc-prize-wrap-up.webp",
+              "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp",
+              "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a"
+            }
+          ],
+          "checks": [
+            "art-continuity",
+            "art-reuse",
+            "copy",
+            "facts",
+            "identity-and-roster"
+          ],
+          "reviewedBy": "Independent Claude editorial review, read-only CLI",
+          "reviewedAt": "2026-12-04T21:07:19+00:00",
+          "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result."
+        }
       }
     }
   }

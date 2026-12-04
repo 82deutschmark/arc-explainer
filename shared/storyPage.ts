@@ -17,9 +17,10 @@
  * SRP/DRY check: Pass. Reuses citedSources, competitionStories, publishedStories and the labels in shared/news.ts;
  *          shared/storyCast.ts reads its board rows through typedBoards(), so the cards and the board table agree.
  */
+import { statScores, statTeamNames } from './newsFigures';
 import { KAGGLE_COMPETITIONS } from './kaggleCompetitions';
 import {
-  articleCompetitions, citedSources, competitionName, competitionStories, dispatchLabel, editionLabel, newsArticlePath, publishedStories,
+  articleCompetitions, articleFigureStats, citedSources, competitionName, competitionStories, dispatchLabel, editionLabel, newsArticlePath, publishedStories,
   competitorPath, scoreChangeLabel,
   type CompetitorRecord, type NewsArticle, type NewsCompetition, type NewsDispatch, type NewsPerson, type NewsSection, type NewsSource,
 } from './news';
@@ -100,6 +101,22 @@ export function typedBoards(text: string): { boards: TypedBoard[]; prose: string
 /** A section's words as the story column prints them: paragraphs, with any typed table moved to the board column. */
 export const sectionParagraphs = (section: Pick<NewsSection, 'text'>): string[] =>
   typedBoards(section.text).prose.split(/\n\s*\n+/).map(paragraph => paragraph.trim()).filter(Boolean);
+
+/** Give prose the same team names and scores as its source tables, plus independently verified names. */
+export function storyTypography(story: NewsArticle | NewsDispatch) {
+  const edition = 'edition' in story;
+  const stats = edition ? articleFigureStats(story) : [];
+  const boards = story.sections.flatMap(section => typedBoards(section.text).boards);
+  return {
+    scores: [...statScores(stats), ...boards.flatMap(board => board.rows.flatMap(row => {
+      const value = row.fields[0];
+      return /^\d[\d,]*(?:\.\d+)?%?$/.test(value) ? [Number(value.replace(/[, %]/g, ''))] : [];
+    }))],
+    teamNames: [...statTeamNames(stats), ...boards.flatMap(board => board.rows.map(row => row.team)),
+      ...(edition ? story.verifiedTeamNames ?? [] : story.verifiedProseNames ?? [])],
+    sectionHeads: boards.some(isAwardsTable),
+  };
+}
 
 // ── The right column's boards ───────────────────────────────────────────────────────────────────────────────────
 

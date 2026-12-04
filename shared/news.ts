@@ -150,6 +150,8 @@ export interface NewsDispatch {
   /** Ordered, verified story cast; the first is the story's subject. Empty means no single subject: the card rule
    *  (shared/storyCast.ts) still adds everyone on the story's board or named in it who holds a card for its contest. */
   personIds?: string[];
+  /** Source-verified names and aliases to emphasize in prose, independent of card eligibility. */
+  verifiedProseNames?: string[];
   /** Hand-typed faces: they may move a person forward or add a back face, never limit the cards shown. */
   cardFaces?: StoryCardFace[];
   /** Historical dispatches lack a writer ID; new features record their actual writer. */

@@ -87,6 +87,14 @@ describe('the story page', () => {
     }
     for (const html of [render(path, index), resolveNewsMeta(path)!.tags.bodyHtml!]) {
       expect(html).toContain('GPT 6.2 Astra Ultra');
+      const prose = html.split('class="news-columns')[1].split('<aside')[0].split('class="news-storypage-rail"')[0];
+      expect(prose).toMatch(/<h3[^>]*>The paper podium<\/h3>/);
+      for (const name of ['Yi-Chia Chen', 'Tufa Labs', 'Daniel Franzen', 'Alexis Fox', 'Md Boktiar Mahbub Murad']) {
+        expect(prose).toContain(`<strong class="news-team-name">${name}</strong>`);
+      }
+      expect(prose).toContain('<span class="sc">24.03%</span>');
+      expect(prose).toContain('<span class="sd">1.40</span> percentage points');
+      expect(prose).toContain('($25,000)');
       expect(html).toContain(filed.image!.src);
       expect(html).not.toContain('GPT-6 / Codex');
       for (const card of ['team-yi-chia-chen-arc-2-2026', 'team-tufa-labs-arc-3-2026']) {

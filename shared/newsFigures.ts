@@ -67,9 +67,20 @@ export function figureRuns(text: string, scores: number[] = [], explicit: Figure
     const rangeQuantity = /^\s+(?:to|[–-])\s*\d[\d,]*(?:\.\d+)?\s*(?:%|percent|hours?\b|days?\b|seconds?\b|GB\b|tokens?\b)/i.test(after);
     const quantity = rangeQuantity || /[$€£¥]/.test(text[start - 1] ?? '') || /^\s*(?:%|percent|teams?\b|accounts?\b|submissions?\b|days?\b|hours?\b|minutes?\b|seconds?\b|years?\b|GB\b|tokens?\b|parameters?\b|century\b)/i.test(after);
     const date = month.test(before) || /^\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/.test(after) || /\d[-/:]$/.test(before) || /^[-/:]\d/.test(after);
+    const percent = /^%/.test(after);
+    const pointUnit = /^[- ](?:percentage |score[- ])?points?\b/i.test(after);
+    const labelledPercent = /\b(?:score(?:s)?(?: of| is| was)?|scored|scoring)\s*[:=]?\s*$/i.test(before)
+      || /\b(?:private|winning|final) score on ARC-AGI-\d was\s*$/i.test(before);
     const technical = /\b(?:version|model|release)\b[^.;]*$/i.test(before.replace(/\d\.(?=\d)/g, '0'));
     const quoted = quotes.some(([from, to]) => start >= from && end <= to);
     let kind = spans.get(start)?.end === end ? spans.get(start)!.kind : undefined;
+    if (!kind && !wordEdge && !date && !quoted && pointUnit && !/[$€£¥]/.test(text[start - 1] ?? '')) kind = 'difference';
+    if (!kind && !wordEdge && !date && !quoted && percent &&
+        (labelledPercent || (sourceScores.has(String(Number(raw.replaceAll(',', ''))))
+          && /\b(?:at|with|on|from|to|reached|hit|posted)\s*$/i.test(before)))) {
+      selected.push({ start, end: end + 1, kind: 'score', value: raw });
+      continue;
+    }
     if (!kind && !wordEdge && !quantity && !date && !quoted) {
       if (/^#\d/.test(raw) || /(?:st|nd|rd|th)$/.test(raw) || /\b(?:rank(?:ed)?|place|position)\s*#?\s*$/i.test(before)) kind = 'place';
       else if (/\b(?:score(?:s)?(?: of| is| was)?|scored|scoring)\s*[:=]?\s*$/i.test(before)) kind = 'score';

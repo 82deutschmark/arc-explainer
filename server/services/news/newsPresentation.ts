@@ -72,7 +72,7 @@ import { NEWS_STAFF_PATH, NEWS_STAFF_HEADING, NEWS_STAFF_INTRO, NEWS_HUMAN_EDITO
 import { escapeHtml as esc, SITE_ORIGIN, completeMeta } from '../../../shared/seo';
 import { catalogCardVisible, catalogGroup, catalogSetLabel, contestField, fieldTier, type CatalogGroup } from '../../../shared/cardCatalog';
 import { storyCast, type StoryCastSource } from '../../../shared/storyCast';
-import { scoreDirectionText, sectionParagraphs, storyBoards, storyBoardStatus, storyNotes, storyWire, type StoryBoard, type StoryWire } from '../../../shared/storyPage';
+import { scoreDirectionText, sectionParagraphs, storyBoards, storyBoardStatus, storyNotes, storyTypography, storyWire, type StoryBoard, type StoryWire } from '../../../shared/storyPage';
 import { cardForPerson, collectionShareVersion, collectionCardPath, collectionCardTitle, collectionCardDescription, collectionEarnedLine, collectionStandingLabel, collectionRoleLabel, collectionShareAlt, collectionSharePath, collectionTeamCompetition, splitTeamCards,
   COLLECTION_SHARE_WIDTH, COLLECTION_SHARE_HEIGHT, type CollectionCard, type CollectionEntry, type NewsCollection } from '../../../shared/newsCollection';
 import { getNewsCollection, tryNewsCollection } from './newsCollection';
@@ -116,24 +116,25 @@ function dispatchHtml(dispatch: NewsDispatch, subjects: NewsPerson[] = [], perma
 
 type PageStory = NewsArticle | NewsDispatch;
 const isEditionStory = (story: PageStory): story is NewsArticle => 'edition' in story;
-const pageFigure = (image: { src: string; alt: string; caption: string }, className?: string) =>
-  `<figure${className ? ` class="${className}"` : ''}><a href="${esc(image.src)}"><img src="${esc(image.src)}" alt="${esc(image.alt)}"/></a><figcaption>${esc(image.caption)}</figcaption></figure>`;
+const pageFigure = (image: { src: string; alt: string; caption: string }, className?: string, caption = esc(image.caption)) =>
+  `<figure${className ? ` class="${className}"` : ''}><a href="${esc(image.src)}"><img src="${esc(image.src)}" alt="${esc(image.alt)}"/></a><figcaption>${caption}</figcaption></figure>`;
 const noteRefsHtml = (numbers: number[]) => numbers.length ? `<sup class="news-noterefs">${numbers.map(number => `<a href="#note-${number}">${number}</a>`).join(',')}</sup>` : '';
 
 /**
  * A story's words as the story page prints them (StoryText in NewsStoryPage.tsx): the opening section's head above it,
  * later heads run in, typed tables moved to the board column, note numbers after each section, the pictures last.
  */
-function storyTextHtml(story: PageStory, refs: number[][], scores: number[], teamNames: string[], extraPicture?: { src: string; alt: string; caption: string }): string {
+function storyTextHtml(story: PageStory, refs: number[][], extraPicture?: { src: string; alt: string; caption: string }): string {
+  const { scores, teamNames, sectionHeads } = storyTypography(story);
   const text = (value: string) => figuresHtml(value, esc, scores, [], teamNames);
   const sections = story.sections.map((section, index) => {
     const paragraphs = sectionParagraphs(section);
-    const runIn = section.heading && index > 0 ? `<strong class="news-runin">${esc(section.heading)}</strong> ` : '';
+    const runIn = section.heading && index > 0 && !sectionHeads ? `<strong class="news-runin">${esc(section.heading)}</strong> ` : '';
     const body = paragraphs.length
       ? paragraphs.map((paragraph, position) => `<p>${position === 0 ? runIn : ''}${text(paragraph)}${position === paragraphs.length - 1 ? noteRefsHtml(refs[index] ?? []) : ''}</p>`).join('')
       : runIn ? `<p>${runIn}${noteRefsHtml(refs[index] ?? [])}</p>` : '';
     const sceneBook = !isEditionStory(story) && story.id === 'on-the-private' && index === 0 ? `<p><a href="/news-scene-books/on-the-private/index.html">Explore the scene book and production stills ↗</a></p>` : '';
-    return `<section>${index === 0 && section.heading ? `<h3>${esc(section.heading)}</h3>` : ''}${body}${sceneBook}</section>`;
+    return `<section>${(index === 0 || sectionHeads) && section.heading ? `<h3>${esc(section.heading)}</h3>` : ''}${body}${sceneBook}</section>`;
   }).join('');
   const take = !isEditionStory(story) && story.interpretation ? `<p><strong>${esc(NEWS_NAME)}’s take:</strong> ${esc(story.interpretation)}</p>` : '';
   const pictures = [...(extraPicture ? [extraPicture] : []), ...story.sections.flatMap(section => section.image ? [section.image] : [])];
@@ -145,14 +146,16 @@ function storyMainHtml(story: PageStory, feature: NewsDispatch | undefined, refs
   const edition = isEditionStory(story) ? story : undefined;
   const figures = edition ? articleFigureStats(edition) : [];
   const scores = statScores(figures), teamNames = [...statTeamNames(figures), ...(edition?.verifiedTeamNames ?? [])];
+  const typography = storyTypography(story);
+  const coverTypography = feature?.image ? storyTypography(feature) : typography;
   const cover = feature?.image ?? story.image;
   const meta = edition
     ? `<p>${kicker(edition)}</p><p>${esc(NEWS_NAME)} sports desk · ${esc(writerCredit(edition.generatedBy))}</p>`
     : `<p>${esc(competitionName(story.competition))} · ${esc(dispatchLabel(story as NewsDispatch))}</p><p>${timeTag(story.publishedAt)}${story.generatedBy ? ` · ${esc(writerCredit(story.generatedBy))}` : ''}</p>`;
-  return `<article id="${esc(story.id)}" class="news-storypage-story">${meta}<h1>${figuresHtml(story.headline, esc, scores, [], teamNames)}</h1>${story.dek ? `<p>${figuresHtml(story.dek, esc, scores, [], teamNames)}</p>` : ''}${revisionsHtml(story)}
+  return `<article id="${esc(story.id)}" class="news-storypage-story">${meta}<h1>${figuresHtml(story.headline, esc, scores, [], teamNames)}</h1>${story.dek ? `<p>${figuresHtml(story.dek, esc, typography.scores, [], typography.teamNames)}</p>` : ''}${revisionsHtml(story)}
     ${edition ? `<p>Published ${timeTag(edition.publishedAt, false)}. Board date ${timeTag(edition.dataAsOf, true)}. Exact source observations remain in the archived reporting data.</p>` : ''}
-    ${cover ? pageFigure(cover) : ''}${feature ? `<div id="${esc(feature.id)}"><h2>${esc(feature.headline)}</h2>${storyTextHtml(feature, refs[0] ?? [], scores, teamNames)}</div>${edition ? `<h2>${esc(edition.headline)}</h2>` : ''}` : ''}
-    ${storyTextHtml(story, refs[feature ? 1 : 0] ?? [], scores, teamNames, edition?.image && edition.image.src !== cover?.src ? edition.image : undefined)}</article>`;
+    ${cover ? pageFigure(cover, undefined, figuresHtml(cover.caption, esc, coverTypography.scores, [], coverTypography.teamNames)) : ''}${feature ? `<div id="${esc(feature.id)}"><h2>${esc(feature.headline)}</h2>${storyTextHtml(feature, refs[0] ?? [])}</div>${edition ? `<h2>${esc(edition.headline)}</h2>` : ''}` : ''}
+    ${storyTextHtml(story, refs[feature ? 1 : 0] ?? [], edition?.image && edition.image.src !== cover?.src ? edition.image : undefined)}</article>`;
 }
 
 /** One dated board as a table, as StoryBoardTable prints it. */

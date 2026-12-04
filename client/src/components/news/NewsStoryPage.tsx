@@ -25,9 +25,9 @@ import { Fragment, useContext } from 'react';
 import { Link } from 'wouter';
 import {
   articleFigureStats, competitionName, dispatchLabel, newsDate, reportedPeople, writerCredit, NEWS_NAME,
-  type CompetitorRecord, type NewsArticle, type NewsDispatch, type NewsIndex, type NewsSection, type NewsStat,
+  type CompetitorRecord, type NewsArticle, type NewsDispatch, type NewsIndex, type NewsSection,
 } from '@shared/news';
-import { scoreDirectionText, sectionParagraphs, storyBoards, storyBoardStatus, storyNotes, storyWire, type StoryBoard, type StoryWire } from '@shared/storyPage';
+import { scoreDirectionText, sectionParagraphs, storyBoards, storyBoardStatus, storyNotes, storyTypography, storyWire, type StoryBoard, type StoryWire } from '@shared/storyPage';
 import { SportsText } from './SportsText';
 import { StoryPeopleCards } from './NewsPeople';
 import { NewsEditorCredit } from './NewsEditorCredit';
@@ -47,18 +47,18 @@ function NoteRefs({ numbers }: { numbers: number[] }) {
 }
 
 /** One section: the run-in head starts its first paragraph; its note numbers close it. Its picture is placed by StoryText. */
-function StorySection({ section, refs, stats, teamNames, after, opening = false }: { section: NewsSection; refs: number[]; stats: NewsStat[]; teamNames?: string[]; after?: React.ReactNode; opening?: boolean }) {
+function StorySection({ section, refs, typography, after, opening = false }: { section: NewsSection; refs: number[]; typography: ReturnType<typeof storyTypography>; after?: React.ReactNode; opening?: boolean }) {
   const paragraphs = sectionParagraphs(section);
   // The story's opening section keeps its first letter for the large opening letter, so its head stands above it.
-  const runIn = !!section.heading && !opening;
+  const runIn = !!section.heading && !opening && !typography.sectionHeads;
   return <section className="news-story-section">
-    {opening && section.heading && <h3 className="news-runin news-opening-head">{section.heading}</h3>}
+    {(opening || typography.sectionHeads) && section.heading && <h3 className="news-runin news-opening-head">{section.heading}</h3>}
     {paragraphs.map((paragraph, index) => <p key={index} className="news-dispatch-text">
       {index === 0 && runIn && <><strong className="news-runin">{section.heading}</strong>{' '}</>}
-      <SportsText text={paragraph} stats={stats} teamNames={teamNames} />
+      <SportsText text={paragraph} scores={typography.scores} teamNames={typography.teamNames} />
       {index === paragraphs.length - 1 && <NoteRefs numbers={refs} />}
     </p>)}
-    {!paragraphs.length && section.heading && <p className="news-dispatch-text"><strong className="news-runin">{section.heading}</strong> <NoteRefs numbers={refs} /></p>}
+    {!paragraphs.length && runIn && <p className="news-dispatch-text"><strong className="news-runin">{section.heading}</strong> <NoteRefs numbers={refs} /></p>}
     {after}
   </section>;
 }
@@ -68,10 +68,11 @@ function StorySection({ section, refs, stats, teamNames, after, opening = false 
  * cannot break across columns, and set at the end of the run the balanced columns come out level (set mid-run, a tall
  * picture pushed a whole column down and left a hole beside it). Each caption says what the picture shows.
  */
-function StoryText({ story, refs, stats, teamNames, extraPicture }: { story: Story; refs: number[][]; stats: NewsStat[]; teamNames?: string[]; extraPicture?: NewsSection['image'] }) {
+function StoryText({ story, refs, extraPicture }: { story: Story; refs: number[][]; extraPicture?: NewsSection['image'] }) {
+  const typography = storyTypography(story);
   const pictures = [...(extraPicture ? [extraPicture] : []), ...story.sections.flatMap(section => section.image ? [section.image] : [])];
-  return <div className="news-columns">
-    {story.sections.map((section, index) => <StorySection key={index} opening={index === 0} section={section} refs={refs[index] ?? []} stats={stats} teamNames={teamNames}
+  return <div className={typography.sectionHeads ? "news-columns news-standalone-headings" : "news-columns"}>
+    {story.sections.map((section, index) => <StorySection key={index} opening={index === 0} section={section} refs={refs[index] ?? []} typography={typography}
       after={!isEdition(story) && story.id === 'on-the-private' && index === 0 ? <p className="news-dispatch-text"><a href="/news-scene-books/on-the-private/index.html">Explore the scene book and production stills ↗</a></p> : undefined} />)}
     {!isEdition(story) && story.interpretation && <p className="news-dispatch-take"><strong>{NEWS_NAME}’s take</strong> {story.interpretation}</p>}
     {pictures.map(picture => <Inset key={picture.src} image={picture} />)}
@@ -127,6 +128,8 @@ export function NewsStoryPage({ story, feature, index, competitors = [] }: { sto
   const { notes, refs } = storyNotes(printed);
   const edition = isEdition(story) ? story : undefined;
   const stats = edition ? articleFigureStats(edition) : [];
+  const typography = storyTypography(story);
+  const coverTypography = feature?.image ? storyTypography(feature) : typography;
   const cover = feature?.image ?? story.image;
   const commissioned = printed.find(item => !isEdition(item) && item.commissionedBy) as NewsDispatch | undefined;
   return <div className="news-storypage">
@@ -138,18 +141,18 @@ export function NewsStoryPage({ story, feature, index, competitors = [] }: { sto
             : <><time dateTime={story.publishedAt}>{newsDate(story.publishedAt, true)}</time>{story.generatedBy && <span> · {writerCredit(story.generatedBy)}</span>}</>}</p>
         </div>
         <h1 className="news-article-title"><SportsText text={story.headline} stats={stats} teamNames={edition?.verifiedTeamNames} /></h1>
-        {story.dek && <p className="news-dek"><SportsText text={story.dek} stats={stats} teamNames={edition?.verifiedTeamNames} /></p>}
+        {story.dek && <p className="news-dek"><SportsText text={story.dek} scores={typography.scores} teamNames={typography.teamNames} /></p>}
         {/* Readers get the date of the latest update only; the reason is the newsroom's correction record and never prints. */}
         {!!story.revisions?.length && <div className="news-revisions"><p className="news-muted">Updated <time dateTime={story.revisions[story.revisions.length - 1].at}>{newsDate(story.revisions[story.revisions.length - 1].at)}</time></p></div>}
       </header>
       {cover && <figure className="news-storypage-cover"><a href={cover.src} aria-label="Open the full editorial illustration"><img src={cover.src} alt={cover.alt} loading="eager" /></a>
-        <figcaption><SportsText text={cover.caption} stats={stats} /></figcaption></figure>}
+        <figcaption><SportsText text={cover.caption} scores={coverTypography.scores} teamNames={coverTypography.teamNames} /></figcaption></figure>}
       {feature && <>
         <div id={feature.id}><h2 className="news-storypage-feature">{feature.headline}</h2>
-          <StoryText story={feature} refs={refs[0]} stats={stats} /></div>
+          <StoryText story={feature} refs={refs[0]} /></div>
         {edition && <h2 className="news-storypage-feature">{edition.headline}</h2>}
       </>}
-      <StoryText story={story} refs={refs[feature ? 1 : 0]} stats={stats} teamNames={edition?.verifiedTeamNames}
+      <StoryText story={story} refs={refs[feature ? 1 : 0]}
         extraPicture={edition?.image && edition.image.src !== cover?.src ? edition.image : undefined} />
     </article>
     <aside className="news-storypage-rail" aria-label="The board and the people in this story">
