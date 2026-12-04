@@ -1,3 +1,7 @@
+### Version 9.164.69 · December 4, 2026
+
+- One ARC Prize results story instead of two. Chen’s coronation profile, including its games-method passage, folds into the wrap-up: the throne cover with both final places leads, the Scoring Hall picture sits with the Chen section, and the final-scores picture with the games section. The old coronation address leads to the wrap-up, and the standalone HTML page and its routes are gone. Yi-Chia Chen’s two ARC cards get tall throne pictures, so the front no longer has an empty band in the middle. Claude Opus 5.5 Medium.
+
 ### Version 9.164.68 · December 4, 2026
 
 - The Chen coronation feature carries the GPT 6.2 Sol Ultra byline and a revised profile, with both issued ARC card fronts and the Colosseum and classroom illustrations inside the article. The archive and article metadata carry the same byline. GPT 6.2 Sol Ultra.

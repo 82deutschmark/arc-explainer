@@ -1,7 +1,6 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6 / Codex; Claude Opus 5.5; existing contributors credited below
- * Date: 04-December-2026
- * 04-Dec-2026 (GPT-6 / Codex): open the standalone Chen coronation page from in-app links.
+ * Date: 14-Nov-2026 (Claude Opus 5.5); 03-November-2026; 02-November-2026
  * 14-Nov-2026 (Claude Opus 5.5): /news/wire/:storyId, each wire story's permanent page.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): /news/archive/arc-prize-2026, the stored ARC Prize 2026 season.
  * PURPOSE: Register the Goose tip line alongside the existing newspaper, card and ARC application routes.
@@ -161,7 +160,6 @@ function Router() {
     <Suspense fallback={<RouteLoading />}>
     <Switch>
       <Route path="/feedback"><Redirect to="/feedback" fullPage /></Route>
-      <Route path="/news/chen-takes-the-crown"><Redirect to="/news/chen-takes-the-crown" fullPage /></Route>
       {/* The play surface is deliberately OUTSIDE PageLayout. PageLayout renders
           AppHeader on every route, and the play page has its own minimal bar, so
           routing it inside stacked two nav bars on top of every game. A task should

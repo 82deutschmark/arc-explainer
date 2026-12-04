@@ -128,13 +128,13 @@
     "/news-images/cards/2026/xz-cat-portrait-v1.jpg": "1397b8f0db45bed929ec03b25506b6f1b4cd0133326661bef63065ed17011aaa",
     "/news-images/cards/2026/ydi102143-abstract-v1.webp": "add4c03ad3b9d764cf36585d6135e6922a0a3b0f22ba8061602c0b021dce81e2",
     "/news-images/cards/2026/yeyin-zhu-goose-v1.webp": "5f7b8501ec8d78f9786ca2da17204bf3fa36f3e93440ae77acee37a66292266c",
+    "/news-images/cards/2026/yi-chia-chen-arc-2-throne-card.webp": "ed2ff7ed3bad4bb0250ed253638f05b4ff5ce9a8c0501dea01bac114af9cd2ff",
+    "/news-images/cards/2026/yi-chia-chen-arc-3-throne-card.webp": "fa3f39ea2f7d8d0029967d7062ade336285b14cd6ef45740af131f1ae54f2ca2",
     "/news-images/cards/2026/yuhua-ke-goose-v1.webp": "e4814872326cca9dc827775397375e1f51ed891a6ca991a684b9503420b71a21",
     "/news-images/cards/2026/yuritosci-otter-v1.webp": "73c84bcb9cba1166869955afb4f62c1f5aa8660f6b53206ead5058ced9f162dd",
     "/news-images/cards/2026/yuto0712-whale-v1.webp": "2d0df4aba7ce20dee6a1536b984feb1ad8254b56c3c6ddec5ee3bea489b27f4f",
     "/news-images/cards/2026/zhang-songxin-comic-v1.webp": "0ee14db199e1772d663e4a24aa7669ed04a8ad14c97ce105b717bbc9d3dad8b7",
     "/news-images/cards/2026/zilinlu1106-comic-v1.webp": "1123f7621a670923ae63952e24676619dd82d07db825a969059ea65eefeada6b",
-    "/news-images/chen-takes-the-crown-arcade.webp": "39d3c3b834a23ecc58d5fc46f54164d8477cc41428651c1ebdf130df4cbaa031",
-    "/news-images/chen-takes-the-crown-hall.webp": "b2826168146a40fb29a8c39fa29f1acefe55aca652abba0c2206aaaaa386e491",
     "/news-images/keith-tyser-arcade-card.webp": "c58dacb019489dc3a45b31db7788b126bfcf67f0a21d0187f92c0336dd4579f1",
     "/news-images/keith-tyser-career-arc-gear.webp": "a64c9930ecc8cdf85977bc8a5a9a6bcc8431d716b15d9b152a77019d03fa05d2",
     "/news-images/people/2026-11-01-daniel-franzen-own-portrait-v1.jpg": "4f4e6db184bb350013ff04d2f54cedc9269e4f32523b23fe2d13fb060a27aba7",
@@ -12565,7 +12565,7 @@
       "teamId": "17434745"
     }
   ],
-  "fingerprint": "61a96404d69c54bc2c1881170bf949c9aecda49b3d2a65aa4d9778c7a6feabdf",
+  "fingerprint": "c769bdfbaa48769734a6365880e735523aeaecc43d7f6dedbdab5231c333acfa",
   "people": [
     {
       "accounts": [
@@ -26468,15 +26468,15 @@
       },
       {
         "art": {
-          "alt": "Yi-Chia Chen championship cover — hall option",
-          "artworkId": "asset-b2826168146a40fb29a8",
-          "commissionedAt": "2026-12-04T22:39:22+00:00",
+          "alt": "Yi-Chia Chen on the ARC-AGI-2 throne, card portrait",
+          "artworkId": "asset-ed2ff7ed3bad4bb0250e",
+          "commissionedAt": "2026-12-04T23:31:49+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
-          "src": "/news-images/chen-takes-the-crown-hall.webp"
+          "src": "/news-images/cards/2026/yi-chia-chen-arc-2-throne-card.webp"
         },
         "artFallback": "none",
         "artNotes": [
-          "Approval and scene conditions: wiki/artwork/asset-b2826168146a40fb29a8.md"
+          "Approval and scene conditions: wiki/artwork/asset-ed2ff7ed3bad4bb0250e.md"
         ],
         "description": "Yi-Chia Chen competes on Kaggle as @threerabbits and posts on X as @YiChiaChentw. Her public ARC-AGI-3 thread confirms the connection; the Kaggle profile provides current standings.",
         "entries": [],
@@ -26490,15 +26490,15 @@
       },
       {
         "art": {
-          "alt": "Yi-Chia Chen championship cover — arcade option",
-          "artworkId": "asset-39d3c3b834a23ecc58d5",
-          "commissionedAt": "2026-12-04T22:39:22+00:00",
+          "alt": "Yi-Chia Chen on the ARC-AGI-3 throne, card portrait",
+          "artworkId": "asset-fa3f39ea2f7d8d002996",
+          "commissionedAt": "2026-12-04T23:31:49+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
-          "src": "/news-images/chen-takes-the-crown-arcade.webp"
+          "src": "/news-images/cards/2026/yi-chia-chen-arc-3-throne-card.webp"
         },
         "artFallback": "none",
         "artNotes": [
-          "Approval and scene conditions: wiki/artwork/asset-39d3c3b834a23ecc58d5.md"
+          "Approval and scene conditions: wiki/artwork/asset-fa3f39ea2f7d8d002996.md"
         ],
         "description": "Yi-Chia Chen competes on Kaggle as @threerabbits and posts on X as @YiChiaChentw. Her public ARC-AGI-3 thread confirms the connection; the Kaggle profile provides current standings.",
         "entries": [],
@@ -26519,7 +26519,7 @@
     ],
     "season": "2026",
     "snapshots": [],
-    "updatedAt": "2026-12-04T22:39:22+00:00",
+    "updatedAt": "2026-12-04T23:31:49+00:00",
     "version": 1
   },
   "results": [

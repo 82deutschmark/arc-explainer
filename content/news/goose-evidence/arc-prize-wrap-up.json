@@ -1,42 +1,81 @@
 {
   "package": {
-    "version": 1,
-    "storyId": "arc-prize-wrap-up",
-    "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
+    "artworkRecords": [
+      "artwork/asset-39d3c3b834a23ecc58d5",
+      "artwork/asset-50645f07f164b616272a",
+      "artwork/asset-b3af57aaf7abb62ee0c3"
+    ],
+    "assets": [
+      {
+        "sha256": "39d3c3b834a23ecc58d5fc46f54164d8477cc41428651c1ebdf130df4cbaa031",
+        "source": "client/public/news-images/chen-takes-the-crown-arcade.webp",
+        "target": "client/public/news-images/goose-39d3c3b834a23ecc58d5.webp"
+      },
+      {
+        "sha256": "50645f07f164b616272a7c085f136fd45250f6f99635e2048041e2cf32acbe70",
+        "source": "client/public/news-images/chen-takes-the-crown-panorama.webp",
+        "target": "client/public/news-images/goose-50645f07f164b616272a.webp"
+      },
+      {
+        "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb",
+        "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
+        "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp"
+      }
+    ],
     "canonicalUrl": "https://arc.markbarney.net/news/arc-prize-wrap-up",
     "dispatch": {
-      "id": "arc-prize-wrap-up",
-      "headline": "Chen takes the grids, Tufa takes the games",
-      "dek": "Both public leaders lost the lead on finals day. Yi-Chia Chen won the first ARC-AGI Grand Prize, Tufa Labs won the interactive track, and a team called I have an overfitting problem saved its best work for the hidden test.",
-      "competition": "arc-3",
-      "publishedAt": "2026-12-04T21:08:49+00:00",
       "commissionedBy": "mark-barney",
-      "generatedBy": "gpt-6.2-astra-ultra",
+      "competition": "arc-3",
+      "dek": "Both public leaders lost the lead on finals day. Yi-Chia Chen won the first ARC-AGI Grand Prize, Tufa Labs won the interactive track, and a team called I have an overfitting problem saved its best work for the hidden test.",
       "editorNote": "The Loose Goose sports desk · GPT 6.2 Astra Ultra.",
+      "generatedBy": "gpt-6.2-astra-ultra",
+      "headline": "Chen takes the crown, Tufa takes the games",
+      "id": "arc-prize-wrap-up",
+      "image": {
+        "alt": "Yi-Chia Chen sits on a graphics-card throne in an arcade hall, holding a scepter, with Sanbei, a gray lop rabbit, on the left armrest and Pochi, a brown-and-white rabbit with upright ears, on the right. Plates read ARC-AGI-2 #1, final 91.25%, and ARC-AGI-3 #2, final 71.16%.",
+        "caption": "Yi-Chia Chen won the grids by 1.25 percentage points. Tufa Labs won the games by 1.40 percentage points.",
+        "src": "/news-images/goose-39d3c3b834a23ecc58d5.webp"
+      },
       "personIds": [
         "yi-chia-chen",
         "grigoriy-zatravkin",
         "daniel-franzen",
         "mithil-a-vakde"
       ],
-      "image": {
-        "src": "/news-images/goose-b3af57aaf7abb62ee0c3.webp",
-        "alt": "Chen’s rabbits work a colored grid beside Tufa’s spider playing a handheld game. ARC-AGI-2: Yi-Chia Chen wins with 91.25%, ahead of Tufa Labs at 90.00%. ARC-AGI-3: Tufa Labs wins with 72.56%, ahead of Chen at 71.16%. Both winning scores are embossed.",
-        "caption": "Yi-Chia Chen won the grids by 1.25 percentage points. Tufa Labs won the games by 1.40 percentage points."
-      },
+      "publishedAt": "2026-12-04T21:08:49+00:00",
+      "revisedAt": "2026-12-04T23:38:55+00:00",
       "sections": [
         {
           "heading": "The rematch went both ways",
-          "text": "Yi-Chia Chen sent two solvers after the same grid puzzle and gave a third the job of settling their differences. That little jury helped Chen beat Tufa Labs on the hidden grids and win the first ARC-AGI Grand Prize. Over in the arcade, Tufa’s agent could build a working copy of a game and try a move there before spending it for real. That was the board where Tufa caught Chen.\n\nPull out the Goose’s closing edition from 3 November. It has these same two entries first and second in both contests, the other way round each time. Each beat the only rival that had finished ahead of it in public.",
           "sourceIds": [
             "analysis",
             "closing-bell",
             "chen"
-          ]
+          ],
+          "text": "Yi-Chia Chen sent two solvers after the same grid puzzle and gave a third the job of settling their differences. That little jury helped Chen beat Tufa Labs on the hidden grids and win the first ARC-AGI Grand Prize. Over in the arcade, Tufa’s agent could build a working copy of a game and try a move there before spending it for real. That was the board where Tufa caught Chen.\n\nPull out the Goose’s closing edition from 3 November. It has these same two entries first and second in both contests, the other way round each time. Each beat the only rival that had finished ahead of it in public."
+        },
+        {
+          "heading": "Three rabbits",
+          "image": {
+            "alt": "Yi-Chia Chen sits high on a floating graphics-card throne with Sanbei and Pochi beside her. Competitors and their mascots applaud from the blue-and-gold Scoring Hall.",
+            "caption": "The Goose’s imagined coronation. Sanbei and Pochi have the best seats in the Scoring Hall.",
+            "src": "/news-images/goose-50645f07f164b616272a.webp"
+          },
+          "sourceIds": [
+            "analysis",
+            "profile",
+            "arc3-discussion",
+            "paper",
+            "interview",
+            "playbook",
+            "tufa-roster",
+            "hop",
+            "mlst"
+          ],
+          "text": "Yi-Chia Chen had one request in her winner’s interview. Could they put a rabbit on screen? She’d just won the first ARC-AGI Grand Prize.\n\nOn Kaggle she goes by threerabbits. Chen is the one on the scoresheet. Sanbei is the gray lop, and Pochi is the little brown-and-white rabbit with upright ears. Chen thanked them in her write-up for “keeping me company through these busy months of competition.” She also thanked the Fields Model Initiative and Simon Frieder, who co-wrote the technical report.\n\nFor the grid puzzles, Chen’s system had two agents work out solutions independently and a third compare their answers. In the games, she ran her base model first, then spent the last three hours with a version trained for the stages where her agent tended to get stuck. That version cleared harder stages and used more moves in her tests.\n\nTufa’s Jeroen Cottaar wanted to know how much that switch had bought her. Chen had changed too many things between submissions to put a number on it. She did explain what she trained for: clearing a level from a fresh start or getting out of a rut after the agent had already tried and failed.\n\nWe handed the microphones to Sanbei and Pochi for Hop to the Top! They tell the story of the games entry that led the public board.\n\nWe’re also watching Tim Scarfe’s Machine Learning Street Talk for a Chen interview."
         },
         {
           "heading": "The grids paid out",
-          "text": "A year ago, the winning private score on ARC-AGI-2 was 24.03%. This time four teams cleared the 85% Grand Prize line, solving unfamiliar grids offline within Kaggle’s compute limit. All four released their code. Chen’s grid payout breaks down to $75,000 for first place, the $275,000 Grand Prize and $77,500 from the bonus pool. Tufa, I have an overfitting problem and okiek shared the rest of the bonus.\n\nI have an overfitting problem took third. The Goose had the team down in tenth under its old name, Odd Dice, when submissions closed. It climbed seven places on the hidden test. Its write-up credits Tufa’s Duck and Russell Kirk with an idea it borrowed. The model decides when to reason through a puzzle and when to try it in Python. Tufa had helped a rival onto the podium.\n\nBoth tables show final private scores and US dollars. The grid awards include the Grand Prize and bonuses. The game awards cover final score prizes only. A dash marks a finish outside the score money. ARC Prize placed _hans ahead of nvbanana at the same reported score.\n\nOfficial awards · ARC-AGI-2 · 4 December 2026\nPlace · Team · Score · Award\n#1 Yi-Chia Chen @ Fields Model · 91.25% · $427,500\n#2 Tufa Labs · 90.00% · $77,500\n#3 I have an overfitting problem · 87.22% · $62,500\n#4 okiek · 85.56% · $57,500\n#5 Majkel1337 · 83.61% · $25,000\n#6 _hans · 83.47% · $20,000\n#7 nvbanana · 83.47% · $15,000\n#8 Ravi Teja Chilakala · 83.19% · $15,000\n#9 S & M & N & S & Y · 82.50% · —\n#10 guoqin gu · 82.36% · —",
           "sourceIds": [
             "awards",
             "analysis",
@@ -44,31 +83,30 @@
             "grid-record",
             "closing-bell",
             "bronze"
-          ]
+          ],
+          "text": "A year ago, the winning private score on ARC-AGI-2 was 24.03%. This time four teams cleared the 85% Grand Prize line, solving unfamiliar grids offline within Kaggle’s compute limit. All four released their code. Chen’s grid payout breaks down to $75,000 for first place, the $275,000 Grand Prize and $77,500 from the bonus pool. Tufa, I have an overfitting problem and okiek shared the rest of the bonus.\n\nI have an overfitting problem took third. The Goose had the team down in tenth under its old name, Odd Dice, when submissions closed. It climbed seven places on the hidden test. Its write-up credits Tufa’s Duck and Russell Kirk with an idea it borrowed. The model decides when to reason through a puzzle and when to try it in Python. Tufa had helped a rival onto the podium.\n\nBoth tables show final private scores and US dollars. The grid awards include the Grand Prize and bonuses. The game awards cover final score prizes only. A dash marks a finish outside the score money. ARC Prize placed _hans ahead of nvbanana at the same reported score.\n\nOfficial awards · ARC-AGI-2 · 4 December 2026\nPlace · Team · Score · Award\n#1 Yi-Chia Chen @ Fields Model · 91.25% · $427,500\n#2 Tufa Labs · 90.00% · $77,500\n#3 I have an overfitting problem · 87.22% · $62,500\n#4 okiek · 85.56% · $57,500\n#5 Majkel1337 · 83.61% · $25,000\n#6 _hans · 83.47% · $20,000\n#7 nvbanana · 83.47% · $15,000\n#8 Ravi Teja Chilakala · 83.19% · $15,000\n#9 S & M & N & S & Y · 82.50% · —\n#10 guoqin gu · 82.36% · —"
         },
         {
           "heading": "The games kept their jackpot",
-          "text": "Tufa Labs finished second on the closing ARC-AGI-3 public board. In the final it beat Chen by 1.40 percentage points. The game score measures how efficiently an agent finishes levels against a human benchmark. Tufa took the high-score prize. The $700,000 Grand Prize stayed on the table.\n\nNVARC3 held the third place it had wrestled from xz on the last public day. Grigoriy Zatravkin & co sat sixth when entries closed. In the final they took fifth and the last score check.\n\nOfficial awards · ARC-AGI-3 · 4 December 2026\nPlace · Team · Score · Award\n#1 Tufa Labs · 72.56% · $40,000\n#2 Yi-Chia Chen @ Fields Model · 71.16% · $15,000\n#3 NVARC3 · 59.30% · $10,000\n#4 xz · 56.68% · $5,000\n#5 Grigoriy Zatravkin & co · 55.67% · $5,000\n#6 the last dance 🕺 · 54.27% · —\n#7 Van-Phuc Huynh & Tran M Tien · 53.99% · —\n#8 mtg · 53.22% · —\n#9 All your GPU are belong to us · 53.21% · —\n#10 artificialagencylab.com · 53.01% · —",
+          "image": {
+            "alt": "Chen’s rabbits work a colored grid beside Tufa’s spider playing a handheld game. ARC-AGI-2: Yi-Chia Chen wins with 91.25%, ahead of Tufa Labs at 90.00%. ARC-AGI-3: Tufa Labs wins with 72.56%, ahead of Chen at 71.16%. Both winning scores are embossed.",
+            "caption": "Yi-Chia Chen won the grids by 1.25 percentage points. Tufa Labs won the games by 1.40 percentage points.",
+            "src": "/news-images/goose-b3af57aaf7abb62ee0c3.webp"
+          },
           "sourceIds": [
             "awards",
             "analysis",
             "game-board",
             "game-record",
-            "closing-bell"
-          ]
-        },
-        {
-          "heading": "The Duck had an early payday",
-          "text": "The arcade paid twice before the final. Its open-source milestones rewarded teams for putting working agents into rivals’ hands while there was still a race to run. Tufa’s Duck took the first round. Daniel Franzen took the second, then turned up again among the paper honorees.\n\nJune milestone — Tufa Labs ($25,000), Reki ($7,500), Md Boktiar Mahbub Murad ($5,000).\n\nSeptember milestone — Daniel Franzen ($25,000), Lord Han Solo ($7,500), Lohit Siriki ($5,000).",
-          "sourceIds": [
+            "closing-bell",
             "milestone-one",
             "june-money",
             "sept-money"
-          ]
+          ],
+          "text": "Tufa Labs finished second on the closing ARC-AGI-3 public board. In the final it beat Chen by 1.40 percentage points. The game score measures how efficiently an agent finishes levels against a human benchmark. Tufa took the high-score prize. The $700,000 Grand Prize stayed on the table.\n\nNVARC3 held the third place it had wrestled from xz on the last public day. Grigoriy Zatravkin & co sat sixth when entries closed. In the final they took fifth and the last score check.\n\nOfficial awards · ARC-AGI-3 · 4 December 2026\nPlace · Team · Score · Award\n#1 Tufa Labs · 72.56% · $40,000\n#2 Yi-Chia Chen @ Fields Model · 71.16% · $15,000\n#3 NVARC3 · 59.30% · $10,000\n#4 xz · 56.68% · $5,000\n#5 Grigoriy Zatravkin & co · 55.67% · $5,000\n#6 the last dance 🕺 · 54.27% · —\n#7 Van-Phuc Huynh & Tran M Tien · 53.99% · —\n#8 mtg · 53.22% · —\n#9 All your GPU are belong to us · 53.21% · —\n#10 artificialagencylab.com · 53.01% · —\n\nThe arcade paid twice before the final. Its open-source milestones rewarded teams for putting working agents into rivals’ hands while there was still a race to run. Tufa’s Duck took the first round. Daniel Franzen took the second, then turned up again among the paper honorees.\n\nJune milestone — Tufa Labs ($25,000), Reki ($7,500), Md Boktiar Mahbub Murad ($5,000).\n\nSeptember milestone — Daniel Franzen ($25,000), Lord Han Solo ($7,500), Lohit Siriki ($5,000)."
         },
         {
           "heading": "The paper podium",
-          "text": "Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra won the $50,000 first paper prize for PRO-LONG. Their agent keeps the whole play-by-play. When a familiar obstacle turns up, it can write a search for the move it tried half a game ago and see what happened.\n\nMithil Vakde took second and $20,000 for Looped mdlARC. Vakde’s small model runs the same layers again before it commits to the next cell.\n\nDavid Courtis, Wenhao Li and Scott Sanner took third and $5,000 for OPINE-World. Their agent writes down how it thinks a game works in Python. A move that breaks its prediction gives it a rule to fix.\n\nEight papers earned honorable mentions at $2,500 apiece. Daniel Franzen, Hazem Lashen and Jack Cole each earned one for individual work. Jack Cole competed on ARC Mutants with Loose Goose editor Mark Barney. Ku Onoda, Haruto Kawano, Shota Takashiro and Kohei Hayashi shared one for their study of how often a world model needs to see an example. Nicky Case and Nora Danger earned another for AlexNot, their symbolic puzzle solver.\n\nNull Hypothesis Enthusiasts won a mention for The Idea Gap. The authors are Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey, Anurag Purushottam, Pawan Rajput, Piyush Tripathi and Rakhi Verma. The last two mentions bring us back to the champions. Tufa Labs earned one for General approaches now beat domain-specific tricks. Chen shared one with Simon Frieder for Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3.\n\nThis was the last Kaggle outing for the original grid-puzzle format. ARC Prize is aiming for the first quarter of 2027 with ARC-AGI-4. After a season spent figuring out somebody else’s rules, the organizers want to see what the contenders can invent.",
           "sourceIds": [
             "analysis",
             "awards",
@@ -76,108 +114,156 @@
             "looped",
             "opine",
             "roster"
-          ]
+          ],
+          "text": "Alexis Fox, Junlin Wang, Paul Rosu and Bhuwan Dhingra won the $50,000 first paper prize for PRO-LONG. Their agent keeps the whole play-by-play. When a familiar obstacle turns up, it can write a search for the move it tried half a game ago and see what happened.\n\nMithil Vakde took second and $20,000 for Looped mdlARC. Vakde’s small model runs the same layers again before it commits to the next cell.\n\nDavid Courtis, Wenhao Li and Scott Sanner took third and $5,000 for OPINE-World. Their agent writes down how it thinks a game works in Python. A move that breaks its prediction gives it a rule to fix.\n\nEight papers earned honorable mentions at $2,500 apiece. Daniel Franzen, Hazem Lashen and Jack Cole each earned one for individual work. Jack Cole competed on ARC Mutants with Loose Goose editor Mark Barney. Ku Onoda, Haruto Kawano, Shota Takashiro and Kohei Hayashi shared one for their study of how often a world model needs to see an example. Nicky Case and Nora Danger earned another for AlexNot, their symbolic puzzle solver.\n\nNull Hypothesis Enthusiasts won a mention for The Idea Gap. The authors are Satyam Dwivedi, Nishi Kumari, Diwakar Mishra, Avinash Pandey, Anurag Purushottam, Pawan Rajput, Piyush Tripathi and Rakhi Verma. The last two mentions bring us back to the champions. Tufa Labs earned one for General approaches now beat domain-specific tricks. Chen shared one with Simon Frieder for Engineering Reasoning Agents for ARC-AGI-2 and ARC-AGI-3.\n\nThis was the last Kaggle outing for the original grid-puzzle format. ARC Prize is aiming for the first quarter of 2027 with ARC-AGI-4. After a season spent figuring out somebody else’s rules, the organizers want to see what the contenders can invent."
         }
       ],
       "sources": [
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "awards",
           "title": "ARC Prize’s final awards and track payouts",
-          "url": "https://arcprize.org/competitions/2026",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://arcprize.org/competitions/2026"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "analysis",
           "title": "Mike Knoop on the winners, private scores and next season",
-          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "closing-bell",
           "title": "The Goose’s closing public boards, 3 November 2026 at 00:16 UTC",
-          "url": "https://arc.markbarney.net/news/2026-11-03-closing-bell",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://arc.markbarney.net/news/2026-11-03-closing-bell"
         },
         {
+          "accessedAt": "2026-12-04T21:07:30+00:00",
           "id": "grid-record",
           "title": "The Goose’s dated copy of the final grid top ten",
-          "url": "https://arc.markbarney.net/news/boards/arc-prize-2026-arc-agi-2-2026-12-04T2106Z",
-          "accessedAt": "2026-12-04T21:07:30+00:00"
+          "url": "https://arc.markbarney.net/news/boards/arc-prize-2026-arc-agi-2-2026-12-04T2106Z"
         },
         {
+          "accessedAt": "2026-12-04T21:07:30+00:00",
           "id": "game-record",
           "title": "The Goose’s dated copy of the final game top ten",
-          "url": "https://arc.markbarney.net/news/boards/arc-prize-2026-arc-agi-3-2026-12-04T2106Z",
-          "accessedAt": "2026-12-04T21:07:30+00:00"
+          "url": "https://arc.markbarney.net/news/boards/arc-prize-2026-arc-agi-3-2026-12-04T2106Z"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "grid-board",
           "title": "Kaggle’s final ARC-AGI-2 leaderboard",
-          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "game-board",
           "title": "Kaggle’s final ARC-AGI-3 leaderboard",
-          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "bronze",
           "title": "The grid bronze medalist’s write-up and acknowledgments",
-          "url": "https://github.com/itsuitsuki/arc-prize-2026-arc-agi-2/blob/main/WRITEUP.md",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://github.com/itsuitsuki/arc-prize-2026-arc-agi-2/blob/main/WRITEUP.md"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "chen",
           "title": "Yi-Chia Chen’s two-track solver and final entries",
-          "url": "https://github.com/ycchen-tw/ARC-Forge-2026",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://github.com/ycchen-tw/ARC-Forge-2026"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "milestone-one",
           "title": "ARC Prize on Tufa’s Duck and the first milestone",
-          "url": "https://arcprize.org/blog/arc-prize-2026-milestone-1",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://arcprize.org/blog/arc-prize-2026-milestone-1"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "june-money",
           "title": "ARC Prize announces the first milestone payouts",
-          "url": "https://x.com/arcprize/status/2074557069215313931",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://x.com/arcprize/status/2074557069215313931"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "sept-money",
           "title": "ARC Prize announces the second milestone payouts",
-          "url": "https://x.com/arcprize/status/2105737436450201734",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://x.com/arcprize/status/2105737436450201734"
         },
         {
+          "accessedAt": "2026-12-04T21:06:47+00:00",
           "id": "roster",
           "title": "ARC Mutants roster, 19 October 2026",
-          "url": "https://arc.markbarney.net/reports/arc-daily-gossip/2026-10-19-arc-mutants-public-rosters.json",
-          "accessedAt": "2026-12-04T21:06:47+00:00"
+          "url": "https://arc.markbarney.net/reports/arc-daily-gossip/2026-10-19-arc-mutants-public-rosters.json"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "pro-long",
           "title": "Fox, Wang, Rosu and Dhingra on programmatic memory",
-          "url": "https://arxiv.org/abs/2607.20064",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://arxiv.org/abs/2607.20064"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "looped",
           "title": "Mithil Vakde on Looped mdlARC",
-          "url": "https://mvakde.github.io/blog/looped-mdlarc/",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://mvakde.github.io/blog/looped-mdlarc/"
         },
         {
+          "accessedAt": "2026-12-04T21:04:42+00:00",
           "id": "opine",
           "title": "Courtis, Li and Sanner on OPINE-World",
-          "url": "https://arxiv.org/abs/2607.01531",
-          "accessedAt": "2026-12-04T21:04:42+00:00"
+          "url": "https://arxiv.org/abs/2607.01531"
+        },
+        {
+          "accessedAt": "2026-12-04T22:58:54+00:00",
+          "id": "profile",
+          "title": "Yi-Chia Chen on Kaggle",
+          "url": "https://www.kaggle.com/threerabbits"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "paper",
+          "title": "Chen and Simon Frieder’s technical report",
+          "url": "https://preprints.friederrrr.org/ARC_Prize_2026_Chen_Frieder.pdf"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "arc3-discussion",
+          "title": "Chen’s ARC-AGI-3 write-up and discussion",
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/755795"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "interview",
+          "title": "ARC Prize winner interview with Chen",
+          "url": "https://www.youtube.com/watch?v=AKI9uF1UUsw"
+        },
+        {
+          "accessedAt": "2026-12-04T20:02:57+00:00",
+          "id": "hop",
+          "title": "Watch Hop to the Top! An explanation for every bunny",
+          "url": "https://www.youtube.com/watch?v=lO7KeT25dyg"
+        },
+        {
+          "accessedAt": "2026-12-04T22:58:54+00:00",
+          "id": "mlst",
+          "title": "Follow Machine Learning Street Talk with Tim Scarfe",
+          "url": "https://www.youtube.com/@MachineLearningStreetTalk"
+        },
+        {
+          "accessedAt": "2026-12-04T23:32:25+00:00",
+          "id": "playbook",
+          "title": "The Goose’s coverage of Chen’s games write-up",
+          "url": "https://arc.markbarney.net/news/2026-11-04-chen-opens-the-playbook"
+        },
+        {
+          "accessedAt": "2026-12-04T23:34:24+00:00",
+          "id": "tufa-roster",
+          "title": "Jeroen Cottaar on the Tufa Labs team",
+          "url": "https://tufalabs.ai/lab/"
         }
       ],
-      "revisedAt": "2026-12-04T22:34:26+00:00",
       "verifiedProseNames": [
         "Yi-Chia Chen",
         "Chen",
@@ -218,27 +304,36 @@
         "Pawan Rajput",
         "Piyush Tripathi",
         "Rakhi Verma",
-        "Simon Frieder"
+        "Simon Frieder",
+        "Sanbei",
+        "Pochi",
+        "Three Rabbits",
+        "Fields Model Initiative",
+        "Frieder",
+        "Tim Scarfe",
+        "Machine Learning Street Talk"
       ]
     },
-    "assets": [
-      {
-        "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
-        "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp",
-        "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb"
-      }
-    ],
-    "artworkRecords": [
-      "artwork/asset-b3af57aaf7abb62ee0c3"
-    ]
+    "storyId": "arc-prize-wrap-up",
+    "storySha256": "4ac3dc2fd7c51f1e888e17649e51e08a55cb4d589750aaf203861ee1088d310f",
+    "version": 1
   },
   "review": {
-    "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
     "assets": [
       {
+        "sha256": "39d3c3b834a23ecc58d5fc46f54164d8477cc41428651c1ebdf130df4cbaa031",
+        "source": "client/public/news-images/chen-takes-the-crown-arcade.webp",
+        "target": "client/public/news-images/goose-39d3c3b834a23ecc58d5.webp"
+      },
+      {
+        "sha256": "50645f07f164b616272a7c085f136fd45250f6f99635e2048041e2cf32acbe70",
+        "source": "client/public/news-images/chen-takes-the-crown-panorama.webp",
+        "target": "client/public/news-images/goose-50645f07f164b616272a.webp"
+      },
+      {
+        "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb",
         "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
-        "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp",
-        "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb"
+        "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp"
       }
     ],
     "checks": [
@@ -248,17 +343,13 @@
       "facts",
       "identity-and-roster"
     ],
-    "reviewedBy": "Independent Claude editorial review, read-only CLI",
-    "reviewedAt": "2026-12-04T22:33:59+00:00",
-    "supersedes": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
-    "notes": "Independent Claude review checked the typography identities against the manuscript and organizer record and recommended publish. Paragraph breaks separate the paper podium entries. The board scores, award amounts and cover match the previous review.",
+    "notes": "Editor directed one ARC Prize results story instead of two. Chen’s coronation feature folds into the wrap-up: its rewritten Three Rabbits profile, the games-method passage with Jeroen Cottaar’s question, and the explainer-video copy join the Chen section unchanged; its duplicate race recap and results list are dropped because the wrap-up already carries them with the full top tens. Lead picture is the arcade throne cover; its plates read ARC-AGI-2 #1 final 91.25% and ARC-AGI-3 #2 final 71.16%, matching the organizer record. The Scoring Hall panorama sits with the Chen section and the embossed final-scores card with the games section. Sanbei is the gray lop, Pochi the brown-and-white upright-eared rabbit, as in the character record. Duck milestones join the games section to keep five sections.",
     "previousReview": {
-      "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
       "assets": [
         {
+          "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb",
           "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
-          "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp",
-          "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb"
+          "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp"
         }
       ],
       "checks": [
@@ -268,17 +359,13 @@
         "facts",
         "identity-and-roster"
       ],
-      "reviewedBy": "Independent Claude editorial review, read-only CLI",
-      "reviewedAt": "2026-12-04T22:21:27+00:00",
-      "supersedes": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
-      "notes": "Independent Claude review confirmed the winning scores and column logic. Production visually verified the exact image at 343 pixels, with relief only on 91.25% and 72.56%, and confirmed both tracks and all scores remain legible.",
+      "notes": "Independent Claude review checked the typography identities against the manuscript and organizer record and recommended publish. Paragraph breaks separate the paper podium entries. The board scores, award amounts and cover match the previous review.",
       "previousReview": {
-        "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
         "assets": [
           {
-            "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
-            "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp",
-            "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8"
+            "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb",
+            "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
+            "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp"
           }
         ],
         "checks": [
@@ -288,17 +375,13 @@
           "facts",
           "identity-and-roster"
         ],
-        "reviewedBy": "Independent Claude editorial review, read-only CLI",
-        "reviewedAt": "2026-12-04T21:51:04+00:00",
-        "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
-        "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+        "notes": "Independent Claude review confirmed the winning scores and column logic. Production visually verified the exact image at 343 pixels, with relief only on 91.25% and 72.56%, and confirmed both tracks and all scores remain legible.",
         "previousReview": {
-          "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8",
           "assets": [
             {
-              "source": "client/public/news-images/arc-prize-wrap-up.webp",
-              "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp",
-              "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a"
+              "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8",
+              "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
+              "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp"
             }
           ],
           "checks": [
@@ -308,11 +391,45 @@
             "facts",
             "identity-and-roster"
           ],
+          "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+          "previousReview": {
+            "assets": [
+              {
+                "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a",
+                "source": "client/public/news-images/arc-prize-wrap-up.webp",
+                "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp"
+              }
+            ],
+            "checks": [
+              "art-continuity",
+              "art-reuse",
+              "copy",
+              "facts",
+              "identity-and-roster"
+            ],
+            "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result.",
+            "reviewedAt": "2026-12-04T21:07:19+00:00",
+            "reviewedBy": "Independent Claude editorial review, read-only CLI",
+            "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+          },
+          "reviewedAt": "2026-12-04T21:51:04+00:00",
           "reviewedBy": "Independent Claude editorial review, read-only CLI",
-          "reviewedAt": "2026-12-04T21:07:19+00:00",
-          "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result."
-        }
-      }
-    }
+          "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
+          "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+        },
+        "reviewedAt": "2026-12-04T22:21:27+00:00",
+        "reviewedBy": "Independent Claude editorial review, read-only CLI",
+        "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
+        "supersedes": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500"
+      },
+      "reviewedAt": "2026-12-04T22:33:59+00:00",
+      "reviewedBy": "Independent Claude editorial review, read-only CLI",
+      "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
+      "supersedes": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20"
+    },
+    "reviewedAt": "2026-12-04T23:38:00+00:00",
+    "reviewedBy": "Claude Opus 5.5 Medium, editor-directed merge",
+    "storySha256": "4ac3dc2fd7c51f1e888e17649e51e08a55cb4d589750aaf203861ee1088d310f",
+    "supersedes": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f"
   }
 }

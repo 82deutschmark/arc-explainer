@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 29-Nov-2026
+ * Date: 04-Dec-2026
+ * 04-Dec-2026 (Claude Opus 5.5 Medium): the retired Chen coronation address leads to the merged ARC Prize results story.
  * PURPOSE: The discovery links now include "Can You Spot Slop?" (/elo) and the ARC-AGI-2 hard set, both open to search.
  * SRP/DRY check: Pass - one discovery list.
  */
@@ -39,6 +40,8 @@ export const REDIRECTS: Record<string, string> = {
   '/synthetic': '/arc3/gallery', '/human-cards': '/hall-of-fame', '/compare': '/elo',
   '/arc3/review': '/play', '/arc3/archive': '/arc3', '/arc3/archive/games': '/arc3/games',
   '/snake-arena': '/worm-arena', '/re-arc/leaderboard': '/re-arc', '/index.html': '/',
+  // Chen's coronation feature was folded into the one ARC Prize results story (Boss, 4 December 2026).
+  '/news/chen-takes-the-crown': '/news/arc-prize-wrap-up',
 };
 export function normalizePath(value: string): string {
   return value.split(/[?#]/, 1)[0].replace(/\/+$/, '') || '/';

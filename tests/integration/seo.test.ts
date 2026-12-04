@@ -1,7 +1,6 @@
 /**
- * Author: GPT-6 / Codex; GPT-6.1 Sol / Codex; Claude Opus 5.5
- * Date: 04-December-2026
- * 04-Dec-2026 (GPT-6 / Codex): verify delivery of standalone coronation HTML.
+ * Author: GPT-6.1 Sol / Codex; Claude Opus 5.5
+ * Date: 14-Nov-2026
  * 14-Nov-2026 (Claude Opus 5.5): runs against the source shell and client/public, so no production build is
  *          needed; routes whose metadata the news desk resolves (such as /news/tips) count as covered,
  *          and permanently redirected aliases are not checked as hubs.
@@ -193,27 +192,8 @@ describe('SEO delivery', () => {
       }
     }
   });
-  it('serves the tracked coronation HTML only at its canonical news URL', async () => {
-    const route = '/news/chen-takes-the-crown';
-    const expected = fs.readFileSync('content/news/pages/chen-takes-the-crown.html', 'utf8');
-    const response = await fetch(`${base}${route}`);
-    expect(response.status).toBe(200);
-    expect(response.headers.get('content-type')).toMatch(/^text\/html/);
-    expect(await response.text()).toBe(expected);
-    expect(expected.match(/<link[^>]+rel="canonical"[^>]+>/)?.[0]).toContain(`href="${SITE_ORIGIN}${route}"`);
-    expect(sitemapUrls()).toContain(`${SITE_ORIGIN}${route}`);
-
-    const head = await fetch(`${base}${route}`, { method: 'HEAD' });
-    expect(head.status).toBe(200);
-    expect(await head.text()).toBe('');
-
-    const redirect = await fetch(`${base}${route}/?ref=archive`, { redirect: 'manual' });
-    expect(redirect.status).toBe(308);
-    expect(redirect.headers.get('location')).toBe(`${route}?ref=archive`);
-    expect((await fetch(`${base}${route}.html`)).status).toBe(404);
-  });
   it('normalizes aliases and trailing slashes in one hop while preserving query strings', async () => {
-    for (const [from, to] of [['/synthetic/', '/arc3/gallery'], ['/arc3/archive/games/LS20/', '/arc3/games/ls20'], ['/arc3/games/', '/arc3/games'], ['/examine/007bbfb7', '/puzzle/007bbfb7'], ['/index.html', '/']]) {
+    for (const [from, to] of [['/synthetic/', '/arc3/gallery'], ['/arc3/archive/games/LS20/', '/arc3/games/ls20'], ['/arc3/games/', '/arc3/games'], ['/examine/007bbfb7', '/puzzle/007bbfb7'], ['/index.html', '/'], ['/news/chen-takes-the-crown', '/news/arc-prize-wrap-up']]) {
       const response = await fetch(`${base}${from}?ref=test`, { redirect: 'manual' });
       expect(response.status).toBe(308);
       expect(response.headers.get('location')).toBe(`${to}?ref=test`);
