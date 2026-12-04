@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; GPT-6 Sol / Codex; Claude Opus 5.5 (Bubba); Claude Opus 5.5 Low; Claude Opus 5.5
- * Date: 14-Nov-2026
+ * Date: 04-December-2026
+ * Updated by GPT-6 / Codex (reasoning effort not exposed) to check the exact Sol Ultra edition byline.
  * Special-report permalink regression: GPT-6 / Codex, 2026-11-01.
  * PURPOSE: Verify complete illustrated feature delivery through permanent edition URLs,
  *          public news delivery, search-readable articles, evidence and rejection
@@ -270,7 +271,8 @@ it('serves sourced dispatches and their artwork in the public archive and perman
   expect(dispatch).toBeDefined();
   const html = await (await fetch(`${base}/news/${dispatch.id}`)).text();
   expect(html).toContain(escapeHtml(dispatch.headline));
-  for (const paragraph of dispatch.sections[0].text.split(/\n\n+/)) expect(html.replace(/<span[^>]*>|<\/span>|<strong[^>]*>|<\/strong>/g, '')).toContain(escapeHtml(paragraph));
+  const prose = html.replace(/<\/?(?:span|strong|a)\b[^>]*>/g, '');
+  for (const paragraph of dispatch.sections[0].text.split(/\n\n+/)) expect(prose).toContain(escapeHtml(paragraph));
   expect(html).toContain(dispatch.image!.src);
   for (const source of dispatch.sources) expect(html).toContain(escapeHtml(source.url));
   const sitemap = await (await fetch(`${base}/sitemap.xml`)).text();
@@ -390,6 +392,9 @@ it('serves the market digest and the wire, and holds wire stories to their contr
 it('credits every writer the newsroom tools may publish as (one list in shared/newsWriters.json)', () => {
   for (const id of new Set([...NEWS_EDITION_WRITERS, ...NEWS_WIRE_WRITERS])) expect(WRITER_CREDITS[id], id).toBeTruthy();
   expect(NEWS_EDITION_WRITERS).toContain('claude-sonnet-5-5');
+  expect(NEWS_EDITION_WRITERS).toContain('gpt-6.2-sol-ultra');
+  expect(WRITER_CREDITS['gpt-6.2-sol-ultra']).toBe('GPT 6.2 Sol Ultra');
+  expect(WRITER_CREDITS['gpt-6.2-sol']).toBe('GPT-6.2 Sol / Codex');
   expect(NEWS_WIRE_WRITERS).toContain('claude-sonnet-5-5');
   expect(NEWS_WIRE_WRITERS).toContain('claude-haiku-5-5');
 });

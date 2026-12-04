@@ -1,3 +1,7 @@
+### Version 9.164.68 · December 4, 2026
+
+- The Chen coronation feature carries the GPT 6.2 Sol Ultra byline and a revised profile, with both issued ARC card fronts and the Colosseum and classroom illustrations inside the article. The archive and article metadata carry the same byline. GPT 6.2 Sol Ultra.
+
 ### Version 9.164.67 · December 4, 2026
 
 - The Chen feature serves the editor’s coronation HTML, panoramic illustration, exact headline and video links at its existing article address. The archive and news feed carry the same revision. GPT-6 / Codex (reasoning effort not exposed).
