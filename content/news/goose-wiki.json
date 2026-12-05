@@ -212,7 +212,7 @@
     "/news-images/references/2026-10-29-nvbanana-avatar-v1-base.webp": "d59122a80960c65907dcb60cf0ffcc4c451048652bdaa05170fc8f9af51e52bf",
     "/news-images/references/2026-10-29-xz-kaggle-cat-v1.webp": "75f131d82d2d3f21b54c0d22550c797974eb9cdbd08b29282299b2bac8321d68",
     "/news-images/references/2026-10-29-yktori-avatar-v1-base.webp": "be0ffb53d096b9bbaf92bd769eff0ba238356cc1fd29a1aca9ac11b820eec17f",
-    "/news-images/son-pham-career-arc-gear.webp": "21bf0abba06f11f9c3c90187655da67c021a66e16d2a6184fd4b9d535fa893a5",
+    "/news-images/son-pham-career-arc-gear-v2.webp": "7a73cf03b90c0660392268eec9a15c0897d1a9d066198dd2e53efabb36be6a37",
     "/news-images/tufa-general-approaches-clean-v1.webp": "d77bb41c77e379a250c501559a8208eda6b13167f7d4d9d1a213edd0fc4149d8",
     "/news-images/whale-feature-lab-v1.webp": "654ae6ca1812a89d511755b6c07c08525f1049daf88e2567b5c6ad063da33324"
   },
@@ -12566,7 +12566,7 @@
       "teamId": "17434745"
     }
   ],
-  "fingerprint": "856abf3f6b945b62203cdb2087ee80f0e55cf38268e0d1722f9a05f311078631",
+  "fingerprint": "74b583de77120ae2d8440c8ed71af37779d3df2d8a18162991d700a390cffe08",
   "people": [
     {
       "accounts": [
@@ -26513,15 +26513,15 @@
       },
       {
         "art": {
-          "alt": "Son Pham in an ARC compute hall: career card",
-          "artworkId": "asset-21bf0abba06f11f9c3c9",
-          "commissionedAt": "2026-12-05T05:29:29+00:00",
+          "alt": "Son Pham in an ARC compute hall: career card, boots clear of the name plate",
+          "artworkId": "asset-7a73cf03b90c06603922",
+          "commissionedAt": "2026-12-05T06:20:21+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
-          "src": "/news-images/son-pham-career-arc-gear.webp"
+          "src": "/news-images/son-pham-career-arc-gear-v2.webp"
         },
         "artFallback": "none",
         "artNotes": [
-          "Approval and scene conditions: wiki/artwork/asset-21bf0abba06f11f9c3c9.md"
+          "Approval and scene conditions: wiki/artwork/asset-7a73cf03b90c06603922.md"
         ],
         "description": "Kaggle Competitions Expert — one silver and one bronze competition medal.",
         "entries": [],
@@ -26542,7 +26542,7 @@
     ],
     "season": "2026",
     "snapshots": [],
-    "updatedAt": "2026-12-05T05:29:29+00:00",
+    "updatedAt": "2026-12-05T06:20:21+00:00",
     "version": 1
   },
   "results": [
