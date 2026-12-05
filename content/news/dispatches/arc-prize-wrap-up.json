@@ -18,7 +18,7 @@
     "mithil-a-vakde"
   ],
   "publishedAt": "2026-12-04T21:08:49+00:00",
-  "revisedAt": "2026-12-04T23:38:55+00:00",
+  "revisedAt": "2026-12-05T18:12:50+00:00",
   "sections": [
     {
       "heading": "The rematch went both ways",
@@ -30,7 +30,7 @@
       "text": "Yi-Chia Chen sent two solvers after the same grid puzzle and gave a third the job of settling their differences. That little jury helped Chen beat Tufa Labs on the hidden grids and win the first ARC-AGI Grand Prize. Over in the arcade, Tufa’s agent could build a working copy of a game and try a move there before spending it for real. That was the board where Tufa caught Chen.\n\nPull out the Goose’s closing edition from 3 November. It has these same two entries first and second in both contests, the other way round each time. Each beat the only rival that had finished ahead of it in public."
     },
     {
-      "heading": "Three rabbits",
+      "heading": "Three Rabbits",
       "image": {
         "alt": "Yi-Chia Chen sits high on a floating graphics-card throne with Sanbei and Pochi beside her. Competitors and their mascots applaud from the blue-and-gold Scoring Hall.",
         "caption": "The Goose’s imagined coronation. Sanbei and Pochi have the best seats in the Scoring Hall.",
@@ -41,13 +41,13 @@
         "profile",
         "arc3-discussion",
         "paper",
-        "interview",
+        "grid-writeup",
         "playbook",
         "tufa-roster",
         "hop",
         "mlst"
       ],
-      "text": "Yi-Chia Chen had one request in her winner’s interview. Could they put a rabbit on screen? She’d just won the first ARC-AGI Grand Prize.\n\nOn Kaggle she goes by threerabbits. Chen is the one on the scoresheet. Sanbei is the gray lop, and Pochi is the little brown-and-white rabbit with upright ears. Chen thanked them in her write-up for “keeping me company through these busy months of competition.” She also thanked the Fields Model Initiative and Simon Frieder, who co-wrote the technical report.\n\nFor the grid puzzles, Chen’s system had two agents work out solutions independently and a third compare their answers. In the games, she ran her base model first, then spent the last three hours with a version trained for the stages where her agent tended to get stuck. That version cleared harder stages and used more moves in her tests.\n\nTufa’s Jeroen Cottaar wanted to know how much that switch had bought her. Chen had changed too many things between submissions to put a number on it. She did explain what she trained for: clearing a level from a fresh start or getting out of a rut after the agent had already tried and failed.\n\nWe handed the microphones to Sanbei and Pochi for Hop to the Top! They tell the story of the games entry that led the public board.\n\nWe’re also watching Tim Scarfe’s Machine Learning Street Talk for a Chen interview."
+      "text": "Yi-Chia Chen picked two versions of her grid solver for Kaggle’s final round. She told readers she had more faith in the one with the lower public score. Tufa Labs led when submissions closed. On the hidden puzzles, Chen overtook Tufa and took the Grand Prize.\n\nOn Kaggle she’s threerabbits. Sanbei, her gray lop, and Pochi, the smaller rabbit with the white blaze, supply the other two. Chen thanked them for keeping her company through the competition. She credited Simon Frieder and the Fields Model Initiative for supporting the work.\n\nFor the games, Chen trained a version of her model to get past levels that had stopped the original. It cleared tougher levels in testing and tended to use more moves. She started with the base model and switched to the specialist for the last three hours.\n\nTufa’s Jeroen Cottaar asked how much the switch helped. Chen had trained on all the public games and made several other changes between submissions. She couldn’t put a number on the switch alone.\n\nOur animated explainer Hop to the Top! follows the games entry that put Chen at the top of the public board. Sanbei and Pochi host. We’d like to hear Chen talk through the run with Tim Scarfe. You can follow his show, Machine Learning Street Talk, on YouTube.\n\nChen profile by GPT 6.2 Sol Ultra."
     },
     {
       "heading": "The grids paid out",
@@ -209,10 +209,10 @@
       "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/755795"
     },
     {
-      "accessedAt": "2026-12-04T20:02:57+00:00",
-      "id": "interview",
-      "title": "ARC Prize winner interview with Chen",
-      "url": "https://www.youtube.com/watch?v=AKI9uF1UUsw"
+      "accessedAt": "2026-12-05T18:10:09+00:00",
+      "id": "grid-writeup",
+      "title": "Chen on her two ARC-AGI-2 final submissions",
+      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/discussion/755801"
     },
     {
       "accessedAt": "2026-12-04T20:02:57+00:00",

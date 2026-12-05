@@ -43,7 +43,7 @@
         "mithil-a-vakde"
       ],
       "publishedAt": "2026-12-04T21:08:49+00:00",
-      "revisedAt": "2026-12-04T23:38:55+00:00",
+      "revisedAt": "2026-12-05T18:12:50+00:00",
       "sections": [
         {
           "heading": "The rematch went both ways",
@@ -55,7 +55,7 @@
           "text": "Yi-Chia Chen sent two solvers after the same grid puzzle and gave a third the job of settling their differences. That little jury helped Chen beat Tufa Labs on the hidden grids and win the first ARC-AGI Grand Prize. Over in the arcade, Tufa’s agent could build a working copy of a game and try a move there before spending it for real. That was the board where Tufa caught Chen.\n\nPull out the Goose’s closing edition from 3 November. It has these same two entries first and second in both contests, the other way round each time. Each beat the only rival that had finished ahead of it in public."
         },
         {
-          "heading": "Three rabbits",
+          "heading": "Three Rabbits",
           "image": {
             "alt": "Yi-Chia Chen sits high on a floating graphics-card throne with Sanbei and Pochi beside her. Competitors and their mascots applaud from the blue-and-gold Scoring Hall.",
             "caption": "The Goose’s imagined coronation. Sanbei and Pochi have the best seats in the Scoring Hall.",
@@ -66,13 +66,13 @@
             "profile",
             "arc3-discussion",
             "paper",
-            "interview",
+            "grid-writeup",
             "playbook",
             "tufa-roster",
             "hop",
             "mlst"
           ],
-          "text": "Yi-Chia Chen had one request in her winner’s interview. Could they put a rabbit on screen? She’d just won the first ARC-AGI Grand Prize.\n\nOn Kaggle she goes by threerabbits. Chen is the one on the scoresheet. Sanbei is the gray lop, and Pochi is the little brown-and-white rabbit with upright ears. Chen thanked them in her write-up for “keeping me company through these busy months of competition.” She also thanked the Fields Model Initiative and Simon Frieder, who co-wrote the technical report.\n\nFor the grid puzzles, Chen’s system had two agents work out solutions independently and a third compare their answers. In the games, she ran her base model first, then spent the last three hours with a version trained for the stages where her agent tended to get stuck. That version cleared harder stages and used more moves in her tests.\n\nTufa’s Jeroen Cottaar wanted to know how much that switch had bought her. Chen had changed too many things between submissions to put a number on it. She did explain what she trained for: clearing a level from a fresh start or getting out of a rut after the agent had already tried and failed.\n\nWe handed the microphones to Sanbei and Pochi for Hop to the Top! They tell the story of the games entry that led the public board.\n\nWe’re also watching Tim Scarfe’s Machine Learning Street Talk for a Chen interview."
+          "text": "Yi-Chia Chen picked two versions of her grid solver for Kaggle’s final round. She told readers she had more faith in the one with the lower public score. Tufa Labs led when submissions closed. On the hidden puzzles, Chen overtook Tufa and took the Grand Prize.\n\nOn Kaggle she’s threerabbits. Sanbei, her gray lop, and Pochi, the smaller rabbit with the white blaze, supply the other two. Chen thanked them for keeping her company through the competition. She credited Simon Frieder and the Fields Model Initiative for supporting the work.\n\nFor the games, Chen trained a version of her model to get past levels that had stopped the original. It cleared tougher levels in testing and tended to use more moves. She started with the base model and switched to the specialist for the last three hours.\n\nTufa’s Jeroen Cottaar asked how much the switch helped. Chen had trained on all the public games and made several other changes between submissions. She couldn’t put a number on the switch alone.\n\nOur animated explainer Hop to the Top! follows the games entry that put Chen at the top of the public board. Sanbei and Pochi host. We’d like to hear Chen talk through the run with Tim Scarfe. You can follow his show, Machine Learning Street Talk, on YouTube.\n\nChen profile by GPT 6.2 Sol Ultra."
         },
         {
           "heading": "The grids paid out",
@@ -234,10 +234,10 @@
           "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/755795"
         },
         {
-          "accessedAt": "2026-12-04T20:02:57+00:00",
-          "id": "interview",
-          "title": "ARC Prize winner interview with Chen",
-          "url": "https://www.youtube.com/watch?v=AKI9uF1UUsw"
+          "accessedAt": "2026-12-05T18:10:09+00:00",
+          "id": "grid-writeup",
+          "title": "Chen on her two ARC-AGI-2 final submissions",
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/discussion/755801"
         },
         {
           "accessedAt": "2026-12-04T20:02:57+00:00",
@@ -315,7 +315,7 @@
       ]
     },
     "storyId": "arc-prize-wrap-up",
-    "storySha256": "4ac3dc2fd7c51f1e888e17649e51e08a55cb4d589750aaf203861ee1088d310f",
+    "storySha256": "c183b6be9ad8233eba8ba5d7cc10ae8771e14328a1ae582a990ddf99ea03cb5e",
     "version": 1
   },
   "review": {
@@ -343,9 +343,19 @@
       "facts",
       "identity-and-roster"
     ],
-    "notes": "Editor directed one ARC Prize results story instead of two. Chen’s coronation feature folds into the wrap-up: its rewritten Three Rabbits profile, the games-method passage with Jeroen Cottaar’s question, and the explainer-video copy join the Chen section unchanged; its duplicate race recap and results list are dropped because the wrap-up already carries them with the full top tens. Lead picture is the arcade throne cover; its plates read ARC-AGI-2 #1 final 91.25% and ARC-AGI-3 #2 final 71.16%, matching the organizer record. The Scoring Hall panorama sits with the Chen section and the embossed final-scores card with the games section. Sanbei is the gray lop, Pochi the brown-and-white upright-eared rabbit, as in the character record. Duck milestones join the games section to keep five sections.",
+    "notes": "The editor requested a new opening for the Chen profile. The independent review checked Chen’s public and private results, her two final grid entries, the games switch, the rabbit identities and the video links. The revision addresses the reviewer’s source and wording findings and the response to Cottaar, credits the Chen profile, and retains the artwork and results in the approved wrap-up.",
     "previousReview": {
       "assets": [
+        {
+          "sha256": "39d3c3b834a23ecc58d5fc46f54164d8477cc41428651c1ebdf130df4cbaa031",
+          "source": "client/public/news-images/chen-takes-the-crown-arcade.webp",
+          "target": "client/public/news-images/goose-39d3c3b834a23ecc58d5.webp"
+        },
+        {
+          "sha256": "50645f07f164b616272a7c085f136fd45250f6f99635e2048041e2cf32acbe70",
+          "source": "client/public/news-images/chen-takes-the-crown-panorama.webp",
+          "target": "client/public/news-images/goose-50645f07f164b616272a.webp"
+        },
         {
           "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb",
           "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
@@ -359,7 +369,7 @@
         "facts",
         "identity-and-roster"
       ],
-      "notes": "Independent Claude review checked the typography identities against the manuscript and organizer record and recommended publish. Paragraph breaks separate the paper podium entries. The board scores, award amounts and cover match the previous review.",
+      "notes": "Editor directed one ARC Prize results story instead of two. Chen’s coronation feature folds into the wrap-up: its rewritten Three Rabbits profile, the games-method passage with Jeroen Cottaar’s question, and the explainer-video copy join the Chen section unchanged; its duplicate race recap and results list are dropped because the wrap-up already carries them with the full top tens. Lead picture is the arcade throne cover; its plates read ARC-AGI-2 #1 final 91.25% and ARC-AGI-3 #2 final 71.16%, matching the organizer record. The Scoring Hall panorama sits with the Chen section and the embossed final-scores card with the games section. Sanbei is the gray lop, Pochi the brown-and-white upright-eared rabbit, as in the character record. Duck milestones join the games section to keep five sections.",
       "previousReview": {
         "assets": [
           {
@@ -375,13 +385,13 @@
           "facts",
           "identity-and-roster"
         ],
-        "notes": "Independent Claude review confirmed the winning scores and column logic. Production visually verified the exact image at 343 pixels, with relief only on 91.25% and 72.56%, and confirmed both tracks and all scores remain legible.",
+        "notes": "Independent Claude review checked the typography identities against the manuscript and organizer record and recommended publish. Paragraph breaks separate the paper podium entries. The board scores, award amounts and cover match the previous review.",
         "previousReview": {
           "assets": [
             {
-              "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8",
-              "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
-              "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp"
+              "sha256": "b3af57aaf7abb62ee0c3a3027472c6e46a9ab9887d94157dfe772d4a5f035cfb",
+              "source": "client/public/news-images/arc-prize-wrap-up-embossed.webp",
+              "target": "client/public/news-images/goose-b3af57aaf7abb62ee0c3.webp"
             }
           ],
           "checks": [
@@ -391,13 +401,13 @@
             "facts",
             "identity-and-roster"
           ],
-          "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+          "notes": "Independent Claude review confirmed the winning scores and column logic. Production visually verified the exact image at 343 pixels, with relief only on 91.25% and 72.56%, and confirmed both tracks and all scores remain legible.",
           "previousReview": {
             "assets": [
               {
-                "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a",
-                "source": "client/public/news-images/arc-prize-wrap-up.webp",
-                "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp"
+                "sha256": "e2da15a6c6ddafe46558519cb26a352e69339385f2b46a786fc805f4da6070c8",
+                "source": "client/public/news-images/arc-prize-wrap-up-finals.webp",
+                "target": "client/public/news-images/goose-e2da15a6c6ddafe46558.webp"
               }
             ],
             "checks": [
@@ -407,29 +417,50 @@
               "facts",
               "identity-and-roster"
             ],
-            "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result.",
-            "reviewedAt": "2026-12-04T21:07:19+00:00",
+            "notes": "Editor-requested correction to the byline and cover. The independent reviewer read the revised article and inspected the exact cover at 1024 and 343 pixels. All four percentages and both winning margins match the official ARC Prize results analysis. The revised writer ID and printed credit agree. The names, headings and all scores fit above the lower edge of the image and clear the rabbits, spider and handheld controls. The caption and alt text give the final results. Verdict: publish.",
+            "previousReview": {
+              "assets": [
+                {
+                  "sha256": "a3da3b8f77121b3b218ee9d49504b0ad09157fe2e6041d107d73311473cfbc5a",
+                  "source": "client/public/news-images/arc-prize-wrap-up.webp",
+                  "target": "client/public/news-images/goose-a3da3b8f77121b3b218e.webp"
+                }
+              ],
+              "checks": [
+                "art-continuity",
+                "art-reuse",
+                "copy",
+                "facts",
+                "identity-and-roster"
+              ],
+              "notes": "Claude checked the revised story against the Foundation’s awards and analysis, both Kaggle finals, the 3 November closing tables, milestone announcements and the grid third-place write-up. Its final recommendation was to publish after checking the rabbits’ names. The checked owner photograph, reporter’s public Kaggle thread and art-desk record establish Sanbei and Pochi. The revised text explains the unequal bonus and excludes prior milestone money from the game table, identifies the papers by title, uses the actual closing game places, and credits the bronze entry’s design influences. The organizer’s award order controls the two equally displayed scores. Jack Cole’s ARC Mutants connection to editor Mark Barney is disclosed. The independent results desk matched all twenty rows and the named paper authors. The new mascot cover was checked against the approved rabbit and spider references at full size and phone width. It depicts no human or Grandmaster regalia. Its plate uses Tufa’s dated public rank; the caption gives the final result.",
+              "reviewedAt": "2026-12-04T21:07:19+00:00",
+              "reviewedBy": "Independent Claude editorial review, read-only CLI",
+              "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+            },
+            "reviewedAt": "2026-12-04T21:51:04+00:00",
             "reviewedBy": "Independent Claude editorial review, read-only CLI",
-            "storySha256": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+            "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
+            "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
           },
-          "reviewedAt": "2026-12-04T21:51:04+00:00",
+          "reviewedAt": "2026-12-04T22:21:27+00:00",
           "reviewedBy": "Independent Claude editorial review, read-only CLI",
-          "storySha256": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500",
-          "supersedes": "0cddcc4c72526914c4b8371251036bcc43dd432653cbc3368acd30d4280ba1d8"
+          "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
+          "supersedes": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500"
         },
-        "reviewedAt": "2026-12-04T22:21:27+00:00",
+        "reviewedAt": "2026-12-04T22:33:59+00:00",
         "reviewedBy": "Independent Claude editorial review, read-only CLI",
-        "storySha256": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20",
-        "supersedes": "8dd78a57709f22fcb550622a4d180791740d7776151742873ae3793f260ad500"
+        "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
+        "supersedes": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20"
       },
-      "reviewedAt": "2026-12-04T22:33:59+00:00",
-      "reviewedBy": "Independent Claude editorial review, read-only CLI",
-      "storySha256": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f",
-      "supersedes": "106e1e674a0e69119be1c67d2cce080777d63e52c3d13f638ad2d0a4806dfe20"
+      "reviewedAt": "2026-12-04T23:38:00+00:00",
+      "reviewedBy": "Claude Opus 5.5 Medium, editor-directed merge",
+      "storySha256": "4ac3dc2fd7c51f1e888e17649e51e08a55cb4d589750aaf203861ee1088d310f",
+      "supersedes": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f"
     },
-    "reviewedAt": "2026-12-04T23:38:00+00:00",
-    "reviewedBy": "Claude Opus 5.5 Medium, editor-directed merge",
-    "storySha256": "4ac3dc2fd7c51f1e888e17649e51e08a55cb4d589750aaf203861ee1088d310f",
-    "supersedes": "55a91650ba9b750d81c907fbdf5dbb1ef73625cc4f6939d5621bc39915b4b47f"
+    "reviewedAt": "2026-12-05T18:12:49+00:00",
+    "reviewedBy": "Independent Claude Sonnet editorial review (read-only CLI)",
+    "storySha256": "c183b6be9ad8233eba8ba5d7cc10ae8771e14328a1ae582a990ddf99ea03cb5e",
+    "supersedes": "4ac3dc2fd7c51f1e888e17649e51e08a55cb4d589750aaf203861ee1088d310f"
   }
 }
