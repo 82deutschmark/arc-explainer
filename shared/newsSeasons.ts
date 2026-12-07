@@ -4,6 +4,7 @@
  * Updated by GPT-6 / Codex (reasoning effort not exposed) to link the season’s published award tables.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. ARC Prize 2026 closed on 2 November 2026 and goes into storage until
  *          next year; Generalist Gaming is the contest the paper follows now.
+ * 07-Dec-2026 (GPT-6 / Codex): the newest story can lead even when its contest has closed.
  * PURPOSE: Which contests the newspaper puts in front and which it keeps in storage. One place answers both, so the
  *          front page's ticker, board and movers, the Inside box, the masthead countdown, the cards page order and
  *          the ARC Prize 2026 archive page (browser and server HTML alike) agree:
@@ -76,14 +77,13 @@ export const arc2026Stories = (articles: NewsArticle[], dispatches: NewsDispatch
 export const contestStories = (articles: NewsArticle[], dispatches: NewsDispatch[] = [], competition: NewsCompetition = NEWS_LEAD_COMPETITION) =>
   publishedStories(articles, dispatches).filter(story => ('edition' in story ? articleCompetitions(story) : [story.competition]).includes(competition));
 
-/** The contests whose stories lead the front page: the current contests first, then any other covered contest.
- *  A stored contest never takes a desk while anything else has been published (its stories live on the archive page
- *  and in the story archive); only a paper with nothing but stored coverage falls back to it, newest first. */
+/** The newest story leads, including fresh coverage of a closed contest. Other archived desks stay in the archive. */
 export function frontPageCompetitions(articles: NewsArticle[], dispatches: NewsDispatch[] = []): NewsCompetition[] {
   const published = publishedCompetitionOrder(articles, dispatches);
+  const [lead] = published;
   const covered = published.filter(key => !ARC_2026_ARCHIVE.competitions.includes(key));
   if (!covered.length) return published;
-  return [...NEWS_CURRENT_COMPETITIONS.filter(key => covered.includes(key)), ...covered.filter(key => !NEWS_CURRENT_COMPETITIONS.includes(key))];
+  return [...new Set([lead, ...NEWS_CURRENT_COMPETITIONS.filter(key => covered.includes(key)), ...covered])];
 }
 
 /** The front page's Inside box: the lead contest's board, cards and stories, then the paper's own sections, then the ARC archive. */

@@ -311,12 +311,15 @@ export function competitionStories(articles: NewsArticle[], dispatches: NewsDisp
   return [
     ...articles.filter(article => articleCompetitions(article).includes(competition)).map(article => ({ publishedAt: article.publishedAt, id: article.id, article })),
     ...dispatches.filter(dispatch => dispatch.competition === competition).map(dispatch => ({ publishedAt: dispatch.publishedAt, id: dispatch.id, dispatch })),
-  ].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id));
+  ].sort(newestDeskStoryFirst);
+}
+
+function newestDeskStoryFirst(a: { publishedAt: string; id: string }, b: { publishedAt: string; id: string }) {
+  return Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || b.id.localeCompare(a.id);
 }
 
 export function publishedCompetitionOrder(articles: NewsArticle[], dispatches: NewsDispatch[] = []): NewsCompetition[] {
-  return [...new Set([...articles, ...dispatches].sort((a, b) =>
-    b.publishedAt.localeCompare(a.publishedAt) || b.id.localeCompare(a.id)).map(story => story.competition))];
+  return [...new Set([...articles, ...dispatches].sort(newestDeskStoryFirst).map(story => story.competition))];
 }
 export const personPath = (id: string) => `/news/people/${id}`;
 /** Current roster cards use exact verified account handles, never fuzzy name matches. */

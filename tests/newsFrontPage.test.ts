@@ -179,6 +179,24 @@ test('a newer ARC2 special leads with its full reserved feature and illustration
   expect(readable(lead)).toContain(readable(feature.sections.at(-1).text));
 });
 
+test('a fresh archived-contest story leads while the live contest stays on the page', () => {
+  vi.stubGlobal('React', React);
+  const index = getNewsIndex();
+  const [sample] = index.dispatches ?? [];
+  const dispatches = [
+    { ...sample, id: 'arc-winner', competition: 'arc-3' as const, headline: 'The ARC winner', publishedAt: '2026-11-27T02:00:00Z' },
+    { ...sample, id: 'arcade-lead', competition: NEWS_LEAD_COMPETITION, headline: 'The arcade lead', publishedAt: '2026-11-27T02:30:00+01:00' },
+    { ...sample, id: 'archive-only', competition: 'arc-2' as const, headline: 'An older ARC story', publishedAt: '2026-11-25T01:00:00Z' },
+  ];
+  const input = { ...index, articles: [], dispatches };
+  const html = render(() => createElement(NewsFrontPage, { index: input }), '/news', input);
+  const leads = html.split('aria-label="Lead stories"')[1];
+  expect(leads).toContain('The ARC winner');
+  expect(leads).toContain('The arcade lead');
+  expect(leads.indexOf('The ARC winner')).toBeLessThan(leads.indexOf('The arcade lead'));
+  expect(leads).not.toContain('An older ARC story');
+});
+
 test('equally timed routine editions keep ARC3 first', () => {
   vi.stubGlobal('React', React);
   const index = getNewsIndex();

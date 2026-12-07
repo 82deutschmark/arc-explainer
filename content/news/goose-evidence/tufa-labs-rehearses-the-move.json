@@ -1,0 +1,100 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-5aae7f9bd6ad1cf5735d"
+    ],
+    "assets": [
+      {
+        "sha256": "5aae7f9bd6ad1cf5735d6bb02098f82a659b6536756d1224fc7e29ed308601a3",
+        "source": "client/public/news-images/tufa-labs-rehearses-the-move.webp",
+        "target": "client/public/news-images/goose-5aae7f9bd6ad1cf5735d.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/tufa-labs-rehearses-the-move",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "arc-3",
+      "dek": "Tufa’s game agent scored better in the team’s tests when it could choose whether to build a simulator.",
+      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex (reasoning effort not exposed).",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Tufa Labs rehearses the move",
+      "id": "tufa-labs-rehearses-the-move",
+      "image": {
+        "alt": "A black Tufa spider with a rack of cooling fans grabs a stop lever beside two grids whose amber tiles sit in different cells.",
+        "caption": "The Tufa spider pulls the brake when the practice board and the game disagree.",
+        "src": "/news-images/goose-5aae7f9bd6ad1cf5735d.webp"
+      },
+      "personIds": [],
+      "publishedAt": "2026-12-07T23:55:49.963971+00:00",
+      "sections": [
+        {
+          "heading": "Pull the brake",
+          "sourceIds": [
+            "award",
+            "writeup"
+          ],
+          "text": "Tufa Labs gave its game agent a brake pedal. It could line up a run of moves on a practice board, play them on the real one and stop the sequence the instant a predicted board came back wrong. **Tufa Labs** won the ARC-AGI-3 top-score prize with a private score of 72.56%. The smart play was knowing when to quit following the plan."
+        },
+        {
+          "heading": "The practice board",
+          "sourceIds": [
+            "writeup",
+            "code"
+          ],
+          "text": "The agent starts with game screens and its own moves. It can write a little program that predicts what the board will look like after an action, then check those predictions against moves it already played. When the program works, the harness searches it for a route to a winning state or a move the program can’t predict. The first route gives it a plan. The second gives it a rule to investigate.\n\nA bad prediction still costs the move that exposed it. The brake saves the moves queued behind it. And the agent could leave the practice board alone altogether. In Tufa’s tests, making it mandatory scored worse than letting the agent decide when it was worth building."
+        },
+        {
+          "heading": "What survives the next game?",
+          "sourceIds": [
+            "award",
+            "writeup"
+          ],
+          "text": "The prize went to the whole entry, so the private score can’t tell us how much of the win belonged to the brake.\n\nThe next game will test how quickly the agent can drop a broken plan and find a better one."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-06T18:03:27.584833+00:00",
+          "id": "award",
+          "title": "ARC Prize official results and analysis",
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+        },
+        {
+          "accessedAt": "2026-12-06T18:03:27.584833+00:00",
+          "id": "writeup",
+          "title": "Tufa Labs’ ARC-AGI-3 solution write-up",
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/general-approaches-now-beat-domain-specific-tricks"
+        },
+        {
+          "accessedAt": "2026-12-06T18:03:27.584833+00:00",
+          "id": "code",
+          "title": "Tufa Labs’ released ARC Prize source",
+          "url": "https://github.com/Tufalabs/arc-prize-2026"
+        }
+      ]
+    },
+    "storyId": "tufa-labs-rehearses-the-move",
+    "storySha256": "d7975cc24e81f23c25a825482c7236fd45408df27274cc60c62209be48cac0f3",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "5aae7f9bd6ad1cf5735d6bb02098f82a659b6536756d1224fc7e29ed308601a3",
+        "source": "client/public/news-images/tufa-labs-rehearses-the-move.webp",
+        "target": "client/public/news-images/goose-5aae7f9bd6ad1cf5735d.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Verified the official private score and top-score prize, and traced the move-search and mismatch stop rule to the team’s public write-up and source. The standfirst describes the team’s optional-versus-required simulator test. No named individual or regalia appears. The original cover and phone proof show the Tufa mascot, paired grids and the stop lever.",
+    "reviewedAt": "2026-12-07T23:55:49.963834+00:00",
+    "reviewedBy": "GPT-6 / Codex",
+    "storySha256": "d7975cc24e81f23c25a825482c7236fd45408df27274cc60c62209be48cac0f3"
+  }
+}

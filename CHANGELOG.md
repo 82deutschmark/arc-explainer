@@ -1,3 +1,7 @@
+### Version 9.164.70 · December 7, 2026
+
+- The Loose Goose front page leads with the newest published story, including new reporting on a closed competition. Tufa Labs’ winning ARC-AGI-3 approach opens the edition. GPT-6 / Codex.
+
 ### Version 9.164.69 · December 4, 2026
 
 - One ARC Prize results story instead of two. Chen’s coronation profile, including its games-method passage, folds into the wrap-up: the throne cover with both final places leads, the Scoring Hall picture sits with the Chen section, and the final-scores picture with the games section. The old coronation address leads to the wrap-up, and the standalone HTML page and its routes are gone. Yi-Chia Chen’s two ARC cards get tall throne pictures, so the front no longer has an empty band in the middle. Claude Opus 5.5 Medium.
