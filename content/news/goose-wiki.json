@@ -86,6 +86,8 @@
     "/news-images/cards/2026/mutian-hong-explorer-v1.webp": "da13c40f186f3ee468f06ce87f03c34c0560c9f6b035decb0d91e8e695c3b294",
     "/news-images/cards/2026/mykyta-ielanskyi-grid-dancer.png": "960656bcd1efaaff8a3c94857966f8733a126841abf72078f3b61bd3ad2b2614",
     "/news-images/cards/2026/name-x-team-v1.webp": "7cd383e50249752b99495ebae3b159130dd70eea22af553f5276f5e431d0195d",
+    "/news-images/cards/2026/naoism-arcade-portrait.webp": "f07a22396b8c578c187e7ddebe25a6b4f93912d96b8e46902579ac835e766beb",
+    "/news-images/cards/2026/naoism-arcade-team-front-v2.webp": "fc922b56330f12014ff5b6be1626f2184f986acdbde56a1950216bf13a5ce22d",
     "/news-images/cards/2026/natalia-turtle-v1.webp": "30a0af78edce4c82a1fa80e26cc01cdf93b5593736a8aea56ef099f65ced6207",
     "/news-images/cards/2026/nguyennguyen599-cats-v1.webp": "199ea8280aacc1ba89db10b3ff93b2ef477df895cfcfaa93e4d2813fa0243fda",
     "/news-images/cards/2026/nguynhphan-comic-v1.webp": "64403d1b06f73134e445a2e3f0f82f99ecd3ff63a22e0303fa6a90984882527b",
@@ -12564,9 +12566,23 @@
       ],
       "name": "Ahmed Berat Özer",
       "teamId": "17434745"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Generalist Gaming Agent entry with naoism as its only listed account in the dated published board.",
+      "competition": "generalist-gaming-agent",
+      "facts": [],
+      "firstObservedAt": "2026-12-07T17:30:07Z",
+      "id": "generalist-gaming-agent-17523007",
+      "lastObservedAt": "2026-12-07T18:00:04Z",
+      "members": [
+        "naoism"
+      ],
+      "name": "Naoism",
+      "teamId": "17523007"
     }
   ],
-  "fingerprint": "74b583de77120ae2d8440c8ed71af37779d3df2d8a18162991d700a390cffe08",
+  "fingerprint": "1cf6664fb47c89a2b42327377e00706efc3b9acfcfe509485a401232c60e5542",
   "people": [
     {
       "accounts": [
@@ -21485,6 +21501,44 @@
         }
       ],
       "name": "Zilin Lu"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-07T18:00:04Z",
+          "handle": "naoism",
+          "platform": "kaggle",
+          "sourceTitle": "Official Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/naoism",
+          "url": "https://www.kaggle.com/naoism"
+        }
+      ],
+      "briefing": "Naoism competes on Kaggle as naoism and is the only listed account on the Generalist Gaming Agent entry of the same name in the dated board read.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-07T18:00:04Z",
+          "sourceTitle": "Official Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/naoism",
+          "text": "The official profile links a cartoon avatar with a black swept fringe, narrow eyes and a small smile. The avatar is the Arcade character reference."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "naoism",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-07T17:30:07Z",
+          "lastObservedAt": "2026-12-07T18:00:04Z",
+          "memberHandle": "naoism",
+          "season": "2026",
+          "sourceTitle": "Autoresearch Arena’s published Generalist Gaming board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17523007",
+          "teamName": "Naoism"
+        }
+      ],
+      "name": "Naoism"
     }
   ],
   "registry": {
@@ -26532,6 +26586,55 @@
         "personId": "son-pham",
         "season": "2026",
         "setId": "kaggleverse-2026"
+      },
+      {
+        "art": {
+          "alt": "Naoism in amber glasses and a dual-fan GPU jacket",
+          "artworkId": "asset-f07a22396b8c578c187e",
+          "commissionedAt": "2026-12-07T18:03:40+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/naoism-arcade-portrait.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-f07a22396b8c578c187e.md"
+        ],
+        "description": "Naoism competes on Kaggle as naoism and is the only listed account on the Generalist Gaming Agent entry of the same name in the dated board read.",
+        "entries": [],
+        "id": "person-naoism-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-07T18:03:12+00:00",
+        "kind": "person",
+        "name": "Naoism",
+        "personId": "naoism",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Naoism’s reframed Arcade team portrait",
+          "artworkId": "asset-fc922b56330f12014ff5",
+          "commissionedAt": "2026-12-07T23:54:25+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/naoism-arcade-team-front-v2.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-fc922b56330f12014ff5.md"
+        ],
+        "description": "The Generalist Gaming Agent entry with naoism as its only listed account in the dated published board.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17523007"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17523007-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-07T18:03:12+00:00",
+        "kind": "team",
+        "name": "Naoism",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -26542,7 +26645,7 @@
     ],
     "season": "2026",
     "snapshots": [],
-    "updatedAt": "2026-12-05T06:20:21+00:00",
+    "updatedAt": "2026-12-07T23:54:25+00:00",
     "version": 1
   },
   "results": [

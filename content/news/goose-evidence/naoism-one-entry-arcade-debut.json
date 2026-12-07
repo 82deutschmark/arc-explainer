@@ -1,0 +1,125 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-a0ca5d8d667413323c48"
+    ],
+    "assets": [
+      {
+        "sha256": "a0ca5d8d667413323c48b4c85cf72b92296dcefed40b4f79605ef18db6a6d7d3",
+        "source": "client/public/news-images/naoism-one-entry-arcade-debut.webp",
+        "target": "client/public/news-images/goose-a0ca5d8d667413323c48.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/naoism-one-entry-arcade-debut",
+    "dispatch": {
+      "cardFaces": [
+        {
+          "cardId": "person-naoism-generalist-gaming-agent-2026",
+          "label": "Naoism · Arcade",
+          "side": "front"
+        }
+      ],
+      "commissionedBy": "mark-barney",
+      "competition": "generalist-gaming-agent",
+      "dek": "One listed entry put Naoism in the Arcade’s public top ten. Even after Dries moved ahead, that one entry kept its seat.",
+      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex (reasoning effort not exposed).",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Naoism gets in on one credit",
+      "id": "naoism-one-entry-arcade-debut",
+      "image": {
+        "alt": "Naoism’s comic character in amber glasses and a yellow dual-fan GPU jacket feeds a brass token into an arcade cabinet while a small robot holds the joystick. The plate reads Naoism, Team, public leaderboard #9.",
+        "caption": "Naoism feeds the Arcade a single credit. The plate marks the 18:00 UTC public place on 7 December.",
+        "src": "/news-images/goose-a0ca5d8d667413323c48.webp"
+      },
+      "personIds": [
+        "naoism"
+      ],
+      "publishedAt": "2026-12-07T23:53:52+00:00",
+      "sections": [
+        {
+          "sourceIds": [
+            "board",
+            "profile"
+          ],
+          "text": "Naoism slipped a single entry into the Generalist Gaming arcade and landed at #9 on the 18:00 UTC public board. By 23:00 UTC, Dries had moved ahead and Naoism sat at #10 with the same score and the same lone entry. Every team ahead had submitted more than once. One credit still bought a seat in the front row."
+        },
+        {
+          "heading": "The squeeze at the cabinet",
+          "sourceIds": [
+            "board",
+            "earlier",
+            "faq"
+          ],
+          "text": "The board put Dries and Naoism on the same displayed score, with Dries one place higher. Emre Cirak still had the edge over both. Behind Naoism, Lebxgue. had logged dozens of entries and Kagozi Alex had climbed from outside the top two hundred since the previous day’s reading. The Arcade asks agents to play unfamiliar games in real time and carry memories from one game to the next.\n\nThe Autoresearch Arena public board at 23:00 UTC on 7 December 2026. Higher scores are better.\n\nPlace · Team · Score · Entries · Last entry\n#8 Emre Cirak · Score 0.446 · 51 entries · Last entry 7 Dec 15:56 UTC\n#9 Dries · Score 0.444 · 47 entries · Last entry 7 Dec 16:14 UTC\n#10 Naoism · Score 0.444 · 1 entry · Last entry 6 Dec 22:40 UTC\n#11 Lebxgue. · Score 0.441 · 58 entries · Last entry 6 Dec 14:12 UTC\n#12 Kagozi Alex · Score 0.439 · 7 entries · Last entry 6 Dec 23:24 UTC"
+        },
+        {
+          "heading": "The next credit",
+          "sourceIds": [
+            "board",
+            "faq"
+          ],
+          "text": "The private games get the last word on who keeps a seat.\n\nCan Naoism get back past Dries before the chase pack closes in?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-07T23:53:52+00:00",
+          "id": "board",
+          "title": "Autoresearch Arena’s Generalist Gaming public board",
+          "url": "https://garc.logarb.com/api/v1/board"
+        },
+        {
+          "accessedAt": "2026-12-07T23:53:52+00:00",
+          "id": "earlier",
+          "title": "Autoresearch Arena’s board mirror and dated history",
+          "url": "https://autoresearch-arena.github.io/contests/garc/data/board.json"
+        },
+        {
+          "accessedAt": "2026-12-07T23:53:52+00:00",
+          "id": "profile",
+          "title": "Naoism’s Kaggle profile",
+          "url": "https://www.kaggle.com/naoism"
+        },
+        {
+          "accessedAt": "2026-12-07T23:53:52+00:00",
+          "id": "faq",
+          "title": "Generalist Gaming Agents organizers’ FAQ",
+          "url": "https://generalistgaming.org/faq/"
+        }
+      ]
+    },
+    "storyId": "naoism-one-entry-arcade-debut",
+    "storySha256": "248d120c77acf1862ef6ac6d58235f8543da52b8eb2d5dd90d184135f80416ee",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "a0ca5d8d667413323c48b4c85cf72b92296dcefed40b4f79605ef18db6a6d7d3",
+        "source": "client/public/news-images/naoism-one-entry-arcade-debut.webp",
+        "target": "client/public/news-images/goose-a0ca5d8d667413323c48.webp"
+      }
+    ],
+    "checks": [
+      "art-continuity",
+      "art-reuse",
+      "copy",
+      "facts",
+      "identity-and-roster"
+    ],
+    "featuredCardAssets": [
+      {
+        "cardId": "person-naoism-generalist-gaming-agent-2026",
+        "sha256": "f07a22396b8c578c187e7ddebe25a6b4f93912d96b8e46902579ac835e766beb"
+      },
+      {
+        "cardId": "team-generalist-gaming-agent--17523007-generalist-gaming-agent-2026",
+        "sha256": "fc922b56330f12014ff5b6be1626f2184f986acdbde56a1950216bf13a5ce22d"
+      }
+    ],
+    "notes": "Checked the 18:00 and 23:00 UTC board observations, matching displayed scores and the verified solo account. The 23:30 board confirmed the evening order. Checked the organizer rules, ordered cast, exact copy and the dated cover caption. The reframed team portrait preserves the established face, glasses, arcade hardware and costume with both GPU fans above the lower name band.",
+    "reviewedAt": "2026-12-07T23:56:26+00:00",
+    "reviewedBy": "GPT-6 / Codex",
+    "storySha256": "248d120c77acf1862ef6ac6d58235f8543da52b8eb2d5dd90d184135f80416ee"
+  }
+}
