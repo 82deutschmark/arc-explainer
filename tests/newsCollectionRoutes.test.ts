@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6 / Codex; Claude Opus 5.5; Claude Opus 5.5 Medium
- * Date: 27-Nov-2026
+ * Date: 07-Dec-2026
+ * 07-Dec-2026 (GPT-6 / Codex): check the production newspaper's analytics beacon scope.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): tier wording changed by design (Boss, 27-Nov-2026): cards and card pages say "Grandmaster",
  *          "Expert", "Competitor" with no "Kaggle" in front, so the expected strings drop it.
  * 14-Nov-2026 (Claude Opus 5.5): pages are served from the source shell, so the suite runs without a production build.
@@ -33,6 +34,32 @@ beforeAll(async () => {
   origin = `http://127.0.0.1:${address.port}`;
 });
 afterAll(async () => { await new Promise<void>(resolve => server.close(() => resolve())); });
+
+it('includes one analytics beacon on public Goose pages on the canonical host', async () => {
+  const canonicalHost = new URL(SITE_ORIGIN).hostname;
+  const beacon = 'https://static.cloudflareinsights.com/beacon.min.js';
+  const cases = [
+    { host: canonicalHost, path: '/news', status: 200, count: 1 },
+    { host: canonicalHost, path: '/news/zero-arcade-surge', status: 200, count: 1 },
+    { host: canonicalHost, path: '/news/archive/arc-prize-2026', status: 200, count: 1 },
+    { host: canonicalHost, path: '/news/does-not-exist', status: 404, count: 0 },
+    { host: canonicalHost, path: '/home', status: 200, count: 0 },
+    { host: 'arc-explainer-staging.up.railway.app', path: '/news', status: 200, count: 0 },
+  ];
+  await Promise.all(cases.map(async ({ host, path, status, count }) => {
+    const page = await new Promise<{ status?: number; html: string }>((resolve, reject) => {
+      httpGet(`${origin}${path}`, { headers: { Host: host } }, response => {
+        response.setEncoding('utf8');
+        let html = '';
+        response.on('data', chunk => { html += chunk; });
+        response.on('end', () => resolve({ status: response.statusCode, html }));
+        response.on('error', reject);
+      }).on('error', reject);
+    });
+    expect(page.status, `${host}${path}`).toBe(status);
+    expect(page.html.split(beacon).length - 1, `${host}${path}`).toBe(count);
+  }));
+});
 it('serves individual and contest team cards independently of held article publication', async () => {
   const response = await fetch(`${origin}/api/news/cards`);
   expect(response.status).toBe(200);

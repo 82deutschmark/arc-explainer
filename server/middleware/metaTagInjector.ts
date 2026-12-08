@@ -1,8 +1,8 @@
 /**
- * Author: GPT-6.1 Sol / Codex; existing contributors credited below
- * Date: 2026-10-27
- * PURPOSE: Serve the research-focused sitemap without fetching or advertising individual approved-game URLs.
- * SRP/DRY check: Pass — reuses the shared approval feed, mirror/player, content and metadata policy.
+ * Author: GPT-6 / Codex; GPT-6.1 Sol / Codex; existing contributors credited below
+ * Date: 07-Dec-2026
+ * PURPOSE: Serve the canonical page HTML and install Cloudflare Web Analytics on the public newspaper.
+ * SRP/DRY check: Pass — reuses the server page shell and shared newspaper path check.
  */
 /**
  * Author: GPT-6.1 Sol / Codex; Claude Opus 5.5
@@ -21,11 +21,14 @@ import type { Request, Response, NextFunction } from 'express';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import type { RouteMetaTags } from '../../shared/routes';
-import { breadcrumbsHtml, completeMeta, discoveryHtml, escapeHtml as esc, INDEX_ROBOTS, normalizePath, redirectPath, socialMetaEntries, structuredData } from '../../shared/seo';
+import { breadcrumbsHtml, completeMeta, discoveryHtml, escapeHtml as esc, INDEX_ROBOTS, isNewsPath, normalizePath, redirectPath, SITE_ORIGIN, socialMetaEntries, structuredData } from '../../shared/seo';
 import { generateSitemap, resolvePageMeta } from '../services/seo/pageContent';
 import { resolvePublicPageMeta } from '../services/seo/trainableSeo';
-import { SITE_ORIGIN } from '../../shared/seo';
 import { leaderboardLastmods, withLiveStandings } from '../services/seo/leaderboardSeo';
+
+const canonicalHost = new URL(SITE_ORIGIN).hostname;
+// Cloudflare's browser-visible site token. The canonical hostname uses DNS-only service.
+const newsAnalytics = `<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"31afd87b38a44d97853a323d278d795c"}'></script>`;
 
 /** Consolidate public aliases; staging remains fetchable but cannot enter search indexes. */
 export function seoHostPolicy(req: Request, res: Response, next: NextFunction): void {
@@ -104,21 +107,27 @@ export const metaTagInjector = createMetaTagInjector();
 async function injectPage(req: Request, res: Response, next: NextFunction, indexHtmlPath: () => string): Promise<void> {
   if (!['GET', 'HEAD'].includes(req.method) || req.path === '/api' || req.path.startsWith('/api/')) return next();
   try {
-  const resolved = await resolvePublicPageMeta(normalizePath(req.path));
-  const { status } = resolved;
-  // Match registered routes first: session/game identifiers may legitimately contain dots.
-  // Missing scripts/images must never be answered with a successful HTML shell.
-  if (status === 404 && /\.[a-z0-9]+$/i.test(req.path)) {
-    res.status(404).set('X-Robots-Tag', 'noindex').type('text').send('Resource not found');
-    return;
-  }
+    const route = normalizePath(req.path);
+    const resolved = await resolvePublicPageMeta(route);
+    const { status } = resolved;
+    // Match registered routes first: session/game identifiers may legitimately contain dots.
+    // Missing scripts/images must never be answered with a successful HTML shell.
+    if (status === 404 && /\.[a-z0-9]+$/i.test(req.path)) {
+      res.status(404).set('X-Robots-Tag', 'noindex').type('text').send('Resource not found');
+      return;
+    }
     // Leaderboard pages carry the current top of their boards, so crawlers see fresh content.
-    const tags = await withLiveStandings(normalizePath(req.path), resolved.tags);
-    if ((req.get('host') || '').split(':')[0] === 'arc-explainer-staging.up.railway.app') tags.noindex = true;
+    const tags = await withLiveStandings(route, resolved.tags);
+    const host = (req.get('host') || '').split(':')[0].toLowerCase();
+    if (host === 'arc-explainer-staging.up.railway.app') tags.noindex = true;
     const html = await fs.readFile(indexHtmlPath(), 'utf8');
+    let page = injectPageHtml(html, tags);
+    if (host === canonicalHost && status === 200 && isNewsPath(route)) {
+      page = page.replace('</body>', `${newsAnalytics}\n</body>`);
+    }
     res.status(status).set('Cache-Control', 'no-cache');
     if (tags.noindex) res.set('X-Robots-Tag', 'noindex, follow');
-    res.type('html').send(injectPageHtml(html, tags));
+    res.type('html').send(page);
   } catch (error) {
     // A broken build is a server error, not a generic successful page.
     next(error);

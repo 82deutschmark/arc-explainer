@@ -1,6 +1,7 @@
 /**
- * Author: Claude Opus 5.5 Medium
- * Date: 04-Dec-2026
+ * Author: GPT-6 / Codex; Claude Opus 5.5 Medium
+ * Date: 07-Dec-2026
+ * 07-Dec-2026 (GPT-6 / Codex): share the newspaper path check with Web Analytics.
  * 04-Dec-2026 (Claude Opus 5.5 Medium): the retired Chen coronation address leads to the merged ARC Prize results story.
  * PURPOSE: The discovery links now include "Can You Spot Slop?" (/elo) and the ARC-AGI-2 hard set, both open to search.
  * SRP/DRY check: Pass - one discovery list.
@@ -45,6 +46,9 @@ export const REDIRECTS: Record<string, string> = {
 };
 export function normalizePath(value: string): string {
   return value.split(/[?#]/, 1)[0].replace(/\/+$/, '') || '/';
+}
+export function isNewsPath(pathname: string): boolean {
+  return pathname === '/news' || pathname.startsWith('/news/');
 }
 export function redirectPath(value: string): string | undefined {
   const route = normalizePath(value);
@@ -119,7 +123,7 @@ export function completeMeta(tags: RouteMetaTags): RouteMetaTags {
 export function socialMetaEntries(input: RouteMetaTags): ['property' | 'name', string, string][] {
   const tags = completeMeta(input);
   const article = tags.type === 'article';
-  const news = /^\/news(?:\/|$)/.test(new URL(tags.url).pathname);
+  const news = isNewsPath(new URL(tags.url).pathname);
   const entries: ['property' | 'name', string, string | undefined][] = [
     ['property', 'og:site_name', news ? NEWS_NAME : 'ARC Explainer'], ['property', 'og:locale', 'en_US'],
     ['property', 'og:type', tags.type || 'website'], ['property', 'og:url', tags.url],

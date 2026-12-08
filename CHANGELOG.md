@@ -1,3 +1,7 @@
+### Version 9.164.71 · December 7, 2026
+
+- The Loose Goose uses free Cloudflare Web Analytics for page views and referrers on the front page, stories, and archive. In-paper navigation counts article views through the same beacon. GPT-6 / Codex.
+
 ### Version 9.164.70 · December 7, 2026
 
 - The Loose Goose front page leads with the newest published story, including new reporting on a closed competition. Tufa Labs’ winning ARC-AGI-3 approach opens the edition. GPT-6 / Codex.

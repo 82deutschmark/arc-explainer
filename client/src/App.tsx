@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6 / Codex; Claude Opus 5.5; existing contributors credited below
- * Date: 14-Nov-2026 (Claude Opus 5.5); 03-November-2026; 02-November-2026
+ * Date: 07-Dec-2026
+ * 07-Dec-2026 (GPT-6 / Codex): mount and retire the Web Analytics beacon at the newspaper boundary.
  * 14-Nov-2026 (Claude Opus 5.5): /news/wire/:storyId, each wire story's permanent page.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): /news/archive/arc-prize-2026, the stored ARC Prize 2026 season.
  * PURPOSE: Register the Goose tip line alongside the existing newspaper, card and ARC application routes.
@@ -36,7 +37,9 @@ SRP/DRY check: Pass - kept as a routing table only; reuses the existing wouter R
 */
 
 import { lazy, Suspense } from "react";
-import { Switch, Route, useParams } from "wouter";
+import { Switch, Route, Router, useParams } from "wouter";
+import { navigate, usePathname, type BrowserLocationHook } from "wouter/use-browser-location";
+import { isNewsPath, SITE_ORIGIN } from "@shared/seo";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -155,7 +158,23 @@ function LegacyArc3GameRedirect() {
   return <Redirect to={`/arc3/games/${gameId}`} />;
 }
 
-function Router() {
+const usePublicationLocation: BrowserLocationHook = (options) => [
+  usePathname(options),
+  (to, navigation) => {
+    if (window.location.origin === SITE_ORIGIN) {
+      const destination = new URL(to, window.location.href);
+      if (destination.origin === SITE_ORIGIN && isNewsPath(destination.pathname) !== isNewsPath(window.location.pathname)) {
+        // Start a new document to enable or retire the beacon. Story links within the paper stay in the SPA.
+        if (navigation?.replace) window.location.replace(destination.href);
+        else window.location.assign(destination.href);
+        return;
+      }
+    }
+    navigate(to, navigation);
+  },
+];
+
+function AppRoutes() {
   return (
     <Suspense fallback={<RouteLoading />}>
     <Switch>
@@ -329,9 +348,11 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        <DynamicFavicon randomize={true} />
-        <RouteMetadata />
-        <RouteLoadBoundary><Router /></RouteLoadBoundary>
+        <Router hook={usePublicationLocation}>
+          <DynamicFavicon randomize={true} />
+          <RouteMetadata />
+          <RouteLoadBoundary><AppRoutes /></RouteLoadBoundary>
+        </Router>
       </TooltipProvider>
     </QueryClientProvider>
   );
