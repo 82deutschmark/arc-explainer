@@ -1,0 +1,156 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-4cc183a4e1ee6bedd3e2"
+    ],
+    "assets": [
+      {
+        "sha256": "4cc183a4e1ee6bedd3e2c91f6ec9d28b84b0836f1c424c0aa110d0525de5b8ac",
+        "source": "client/public/news-images/salah-ibrahiemu-arcade-top-ten-chase.webp",
+        "target": "client/public/news-images/goose-4cc183a4e1ee6bedd3e2.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/salah-ibrahiemu-arcade-top-ten-chase",
+    "dispatch": {
+      "cardFaces": [
+        {
+          "cardId": "person-salah-ibrahiemu-generalist-gaming-agent-2026",
+          "label": "Salah Ibrahiemu · Arcade",
+          "side": "front"
+        }
+      ],
+      "commissionedBy": "mark-barney",
+      "competition": "generalist-gaming-agent",
+      "dek": "Ibrahiemu climbed 41 places in a day before Samet Coşkun grabbed tenth in the Generalist Gaming Agent race.",
+      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Salah Ibrahiemu crowds the cutoff",
+      "id": "salah-ibrahiemu-arcade-top-ten-chase",
+      "image": {
+        "alt": "A goose in a purple circuit-board jacket leans into an arcade joystick beside a screen showing two cars neck and neck.",
+        "caption": "Ibrahiemu’s arcade goose takes the inside line. The place on the cover is from the 18:00 UTC board.",
+        "src": "/news-images/goose-4cc183a4e1ee6bedd3e2.webp"
+      },
+      "personIds": [
+        "salah-ibrahiemu"
+      ],
+      "publishedAt": "2026-12-11T23:03:50+00:00",
+      "sections": [
+        {
+          "sourceIds": [
+            "current",
+            "feed",
+            "profile"
+          ],
+          "text": "Salah Ibrahiemu charges out of the arcade pack and pulls up on Emre Cirak’s bumper. At 18:00 UTC, Ibrahiemu reached #11 on the Generalist Gaming Agent public board, with roughly half as many entries on the board as the player in tenth. That is a comeback with teeth."
+        },
+        {
+          "heading": "Back in the hunt",
+          "sourceIds": [
+            "opening-week",
+            "previous",
+            "current"
+          ],
+          "text": "Ibrahiemu has had a view from the front before. On 25 November the entry sat second when the Goose counted the opening-week field. By Thursday’s read it was deep in the pack. Friday brought a higher score and a place just outside the front row. Ahead, hwlee barged into ninth and Cirak slipped a place on the same score. Behind, amashigure showed the same score as Ibrahiemu and sat one place lower."
+        },
+        {
+          "heading": "At the cutoff",
+          "sourceIds": [
+            "previous",
+            "current"
+          ],
+          "text": "Generalist Gaming Agent public board · 10 and 11 December 2026, both at 18:00 UTC. Higher scores are better.\n\n10 December · Salah Ibrahiemu · Place #52 · Score 0.418 · Entries 30 · Last submission 11:19 UTC.\n\n11 December · Emre Cirak · Place #10 · Score 0.446 · Entries 69 · Last submission 10:15 UTC.\n\n11 December · Salah Ibrahiemu · Place #11 · Score 0.445 · Entries 34 · Last submission 08:28 UTC.\n\n11 December · amashigure · Place #12 · Score 0.445 · Entries 31 · Last submission 06:31 UTC."
+        },
+        {
+          "heading": "Coşkun takes the seat",
+          "sourceIds": [
+            "current",
+            "evening"
+          ],
+          "text": "Samet Coşkun drove into tenth by the 23:00 UTC read. Ibrahiemu slid to twelfth on the same score, with Cirak between the two.\n\n11 December · Samet Coşkun · Place #10 · Score 0.453 · Entries 54 · Last submission 12:15 UTC.\n\n11 December · Emre Cirak · Place #11 · Score 0.446 · Entries 69 · Last submission 10:15 UTC.\n\n11 December · Salah Ibrahiemu · Place #12 · Score 0.445 · Entries 35 · Last submission 14:12 UTC.\n\n11 December · amashigure · Place #13 · Score 0.445 · Entries 32 · Last submission 12:41 UTC."
+        },
+        {
+          "sourceIds": [
+            "evening",
+            "faq"
+          ],
+          "text": "The private board gets the last word when the contest closes.\n\nCoşkun holds the seat now. The next climb has to clear his mark."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-11T18:03:46+00:00",
+          "id": "previous",
+          "title": "Generalist Gaming Agent public board, 10 December 2026, 18:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-10T1800Z"
+        },
+        {
+          "accessedAt": "2026-12-11T18:03:46+00:00",
+          "id": "current",
+          "title": "Generalist Gaming Agent public board, 11 December 2026, 18:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-11T1800Z"
+        },
+        {
+          "accessedAt": "2026-12-11T18:03:46+00:00",
+          "id": "feed",
+          "title": "Generalist Gaming Agent team-published public board",
+          "url": "https://garc.logarb.com/api/v1/board"
+        },
+        {
+          "accessedAt": "2026-12-11T18:03:46+00:00",
+          "id": "opening-week",
+          "title": "The arcade fills up, 25 November 2026",
+          "url": "https://arc.markbarney.net/news/generalist-gaming-opening-board"
+        },
+        {
+          "accessedAt": "2026-12-11T18:03:46+00:00",
+          "id": "profile",
+          "title": "Salah Ibrahiemu’s Kaggle profile",
+          "url": "https://www.kaggle.com/salahibrahiemu"
+        },
+        {
+          "accessedAt": "2026-12-11T18:03:46+00:00",
+          "id": "faq",
+          "title": "Generalist Gaming Agents organizer FAQ",
+          "url": "https://generalistgaming.org/faq/"
+        },
+        {
+          "accessedAt": "2026-12-11T23:03:35+00:00",
+          "id": "evening",
+          "title": "Generalist Gaming Agent public board, 11 December 2026, 23:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-11T2300Z"
+        }
+      ],
+      "verifiedProseNames": [
+        "Salah Ibrahiemu",
+        "Emre Cirak",
+        "amashigure",
+        "hwlee",
+        "Samet Coşkun"
+      ]
+    },
+    "storyId": "salah-ibrahiemu-arcade-top-ten-chase",
+    "storySha256": "1c8a3aa2d3ce59488cba61deba03ad07a94dba324934a636383b911afdb826ba",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "4cc183a4e1ee6bedd3e2c91f6ec9d28b84b0836f1c424c0aa110d0525de5b8ac",
+        "source": "client/public/news-images/salah-ibrahiemu-arcade-top-ten-chase.webp",
+        "target": "client/public/news-images/goose-4cc183a4e1ee6bedd3e2.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Verified dates and matching team IDs on both published board reads, the 41-place climb and one-thousandth displayed margin, entry counts, opening-week second place and the roster and profile for the solo account. The copy carries one private-board caveat and looks ahead. The documented default-goose mascot, Western print styling, specific purple and mint gear and two-fan GPU carry across the inspected phone cover and both rendered fronts. The reframed person front clears the badge after the first render hid the eye. The exact host proof shows the cast after the opening and both exact card IDs in the catalog. The evening package dates the original place and cover, adds the four 23:00 UTC rows matched by team ID, and reports Coşkun taking tenth while Cirak and Ibrahiemu fall one place. The cover and featured subjects are identical to the inspected afternoon proof.",
+    "reviewedAt": "2026-12-11T23:03:35+00:00",
+    "reviewedBy": "GPT-6 / Codex",
+    "storySha256": "1c8a3aa2d3ce59488cba61deba03ad07a94dba324934a636383b911afdb826ba"
+  }
+}

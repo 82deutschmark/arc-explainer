@@ -109,6 +109,8 @@
     "/news-images/cards/2026/rohanajwani-comic-v1.webp": "d505bd05485bd2d29197f79ba40840963bd98596ef50f75d15a4f16cc56c98a3",
     "/news-images/cards/2026/romainfabre-comic-v1.webp": "a49a41bd22814550f0659bd3b156f4e694760e4e660b548b26cc102911607c33",
     "/news-images/cards/2026/ronen-herminator-v1.webp": "6c2f00ee94d05ff8cbbc913e2692653ce42c24249f8e86bf439e867b57d4e84e",
+    "/news-images/cards/2026/salah-ibrahiemu-arcade-person.webp": "0364a7e2b05ad2cc44a01a328fed9ff9227acfa2b0a2ac0de7fe9abc8cd8aa3f",
+    "/news-images/cards/2026/salah-ibrahiemu-arcade.webp": "175352406704b42673a51bd11839575337c0e39d269a5e8ce0b8da1b503ae33f",
     "/news-images/cards/2026/sebastian-brodehl-mouse-v1.webp": "d9478aa5ff1183f5bddc08953e28a13c78d8e2c9aa7292b351ebf5dddb493521",
     "/news-images/cards/2026/sergey-bryansky-comic-v1.webp": "7502767397277919ee41a0f06bfda06d44ae3b5d63a514de5d9162696180cafb",
     "/news-images/cards/2026/shiiin9-goose-v1.webp": "2a694c064f2fc9fd69e99c6d0b407104eb567f8cc4edffa24b9e2b2f8b73f120",
@@ -12580,9 +12582,23 @@
       ],
       "name": "Naoism",
       "teamId": "17523007"
+    },
+    {
+      "aliases": [],
+      "briefing": "Salah Ibrahiemu’s solo-account entry in Generalist Gaming Agent.",
+      "competition": "generalist-gaming-agent",
+      "facts": [],
+      "firstObservedAt": "2026-12-11T18:00:05Z",
+      "id": "generalist-gaming-agent-17430811",
+      "lastObservedAt": "2026-12-11T18:00:05Z",
+      "members": [
+        "salahibrahiemu"
+      ],
+      "name": "Salah Ibrahiemu",
+      "teamId": "17430811"
     }
   ],
-  "fingerprint": "1cf6664fb47c89a2b42327377e00706efc3b9acfcfe509485a401232c60e5542",
+  "fingerprint": "f77dde0ca1d546c2ecd259cd825a861c0db271da5a30e84b1660b161778eb42e",
   "people": [
     {
       "accounts": [
@@ -21539,6 +21555,37 @@
         }
       ],
       "name": "Naoism"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-11T18:03:46+00:00",
+          "handle": "salahibrahiemu",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/salahibrahiemu",
+          "url": "https://www.kaggle.com/salahibrahiemu"
+        }
+      ],
+      "briefing": "Generalist Gaming Agent competitor.",
+      "facts": [],
+      "hallOfFame": [],
+      "id": "salah-ibrahiemu",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-11T18:00:05Z",
+          "lastObservedAt": "2026-12-11T18:00:05Z",
+          "memberHandle": "salahibrahiemu",
+          "season": "2026",
+          "sourceTitle": "Team-published Generalist Gaming public board roster",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17430811",
+          "teamName": "Salah Ibrahiemu"
+        }
+      ],
+      "name": "Salah Ibrahiemu"
     }
   ],
   "registry": {
@@ -26633,6 +26680,55 @@
         "issuedAt": "2026-12-07T18:03:12+00:00",
         "kind": "team",
         "name": "Naoism",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Salah Ibrahiemu individual arcade card art",
+          "artworkId": "asset-0364a7e2b05ad2cc44a0",
+          "commissionedAt": "2026-12-11T18:09:31+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/salah-ibrahiemu-arcade-person.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-0364a7e2b05ad2cc44a0.md"
+        ],
+        "description": "Generalist Gaming Agent competitor.",
+        "entries": [],
+        "id": "person-salah-ibrahiemu-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-11T18:04:12+00:00",
+        "kind": "person",
+        "name": "Salah Ibrahiemu",
+        "personId": "salah-ibrahiemu",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Salah Ibrahiemu arcade goose card",
+          "artworkId": "asset-175352406704b42673a5",
+          "commissionedAt": "2026-12-11T18:05:44+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/salah-ibrahiemu-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-175352406704b42673a5.md"
+        ],
+        "description": "Salah Ibrahiemu’s solo-account entry in Generalist Gaming Agent.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17430811"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17430811-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-11T18:04:13+00:00",
+        "kind": "team",
+        "name": "Salah Ibrahiemu",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
       }

@@ -1,0 +1,55 @@
+{
+  "id": "generalist-gaming-agent-2026-12-10T1800Z",
+  "competition": "generalist-gaming-agent",
+  "board": "public",
+  "observedAt": "2026-12-10T18:00:05Z",
+  "savedAt": "2026-12-11T18:03:46+00:00",
+  "source": "https://garc.logarb.com/api/v1/board",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/garc-race/20261210T180005Z.json",
+    "sha256": "f0925bdf64018984cd0ab2c4298bc82ef677a01ce95ed1d8157054a01215eb07"
+  },
+  "covers": "Four entries in the race for the public top ten.",
+  "doesNotCover": "The remaining teams and the private leaderboard.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "lastSubmission"
+  ],
+  "rows": [
+    {
+      "place": 9,
+      "team": "Emre Cirak",
+      "teamId": "17430219",
+      "score": "0.446",
+      "entries": 64,
+      "lastSubmission": "2026-12-10T08:52:47Z"
+    },
+    {
+      "place": 10,
+      "team": "amashigure",
+      "teamId": "17523811",
+      "score": "0.445",
+      "entries": 26,
+      "lastSubmission": "2026-12-10T06:24:18Z"
+    },
+    {
+      "place": 22,
+      "team": "hwlee",
+      "teamId": "17469135",
+      "score": "0.431",
+      "entries": 27,
+      "lastSubmission": "2026-12-10T06:18:45Z"
+    },
+    {
+      "place": 52,
+      "team": "Salah Ibrahiemu",
+      "teamId": "17430811",
+      "score": "0.418",
+      "entries": 30,
+      "lastSubmission": "2026-12-10T11:19:33Z"
+    }
+  ]
+}
