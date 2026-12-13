@@ -1,0 +1,47 @@
+{
+  "id": "enveda-casmi26-molecule-id-mass-spectra-2026-12-13T1806Z",
+  "competition": "enveda-casmi26-molecule-id-mass-spectra",
+  "board": "public",
+  "observedAt": "2026-12-13T18:06:57Z",
+  "savedAt": "2026-12-13T18:07:45+00:00",
+  "source": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/records/shehab-alshehabi-enveda-closing-chase/enveda-casmi26-molecule-id-mass-spectra.zip",
+    "sha256": "b60f5e63b7232f79e7e91a3dd530d572f2dbb8e20d8ed82c2dca1d38bdb85021"
+  },
+  "covers": "The top three Enveda entries at this public-board read.",
+  "doesNotCover": "The rest of the field and Kaggle’s private standings.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "lastSubmission"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "Aneesh & Yash & Vamshi",
+      "teamId": "17262395",
+      "score": "0.591",
+      "entries": 191,
+      "lastSubmission": "2026-12-13T08:33:16Z"
+    },
+    {
+      "place": 2,
+      "team": "Shehab Alshehabi",
+      "teamId": "16926646",
+      "score": "0.587",
+      "entries": 404,
+      "lastSubmission": "2026-12-13T08:48:19Z"
+    },
+    {
+      "place": 3,
+      "team": "Terry and democat",
+      "teamId": "17014640",
+      "score": "0.582",
+      "entries": 371,
+      "lastSubmission": "2026-12-13T12:37:41Z"
+    }
+  ]
+}

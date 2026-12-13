@@ -1,0 +1,99 @@
+{
+  "cardFaces": [
+    {
+      "cardId": "person-shehab-alshehabi-enveda-casmi26-molecule-id-mass-spectra-2026",
+      "label": "Shehab Alshehabi · Enveda CASMI",
+      "side": "front"
+    }
+  ],
+  "commissionedBy": "mark-barney",
+  "competition": "enveda-casmi26-molecule-id-mass-spectra",
+  "dek": "Enveda’s $50,000 contest closes Monday, with four thousandths between the top two on the public board.",
+  "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
+  "generatedBy": "gpt-6-codex",
+  "headline": "Alshehabi rattles the lab bench",
+  "id": "shehab-alshehabi-enveda-closing-chase",
+  "image": {
+    "alt": "A gray goose in an amber visor reaches over a lab console to place a molecule beside two nearly aligned spectra.",
+    "caption": "Alshehabi’s Molecules-set goose reaches for the lead. The place on the cover is from the 18:06 UTC board.",
+    "src": "/news-images/goose-0365f0b6ff56eb4975d5.webp"
+  },
+  "personIds": [
+    "shehab-alshehabi"
+  ],
+  "publishedAt": "2026-12-13T23:00:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "saturday",
+        "sunday",
+        "entry"
+      ],
+      "text": "Shehab Alshehabi squeezes past Terry and democat and bears down on the leaders. On Saturday night, Aneesh & Yash & Vamshi had daylight behind them. By Sunday afternoon, Alshehabi’s entry sat second and had eaten through most of that gap. Enveda has a finish worth staying up for."
+    },
+    {
+      "heading": "The right molecule, right up front",
+      "sourceIds": [
+        "overview"
+      ],
+      "text": "Enveda hands competitors mass spectra from natural products and asks them to name the molecular structures. The entrants file ranked lists of guesses. Put the right molecule first and it earns full credit. Put it second and it earns half. A deep list gives a team more chances to hit, but the front of the list does the heavy lifting."
+    },
+    {
+      "heading": "Sunday at the bench",
+      "sourceIds": [
+        "saturday",
+        "sunday",
+        "entry",
+        "profile"
+      ],
+      "text": "Enveda CASMI 2026 public board · higher scores are better.\n\n12 December 2026 · 23:04 UTC\n\nAneesh & Yash & Vamshi · Place #1 · Score 0.591.\n\nTerry and democat · Place #2 · Score 0.580.\n\nShehab Alshehabi · Place #3 · Score 0.578.\n\n13 December 2026 · 18:06 UTC\n\nAneesh & Yash & Vamshi · Place #1 · Score 0.591.\n\nShehab Alshehabi · Place #2 · Score 0.587.\n\nTerry and democat · Place #3 · Score 0.582.\n\nTerry and democat improved and still lost a place. Ahead of them, the leading trio’s score held while Alshehabi made the biggest gain among the front three. The official board lists one account on Alshehabi’s entry."
+    },
+    {
+      "heading": "Last call",
+      "sourceIds": [
+        "overview",
+        "rules",
+        "sunday"
+      ],
+      "text": "Kaggle’s private board still has the last word on the prize money.\n\nThe submission window shuts on 14 December at 23:59 UTC. Until then, Aneesh & Yash & Vamshi have a lead to defend and Alshehabi has a front-runner within reach."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-13T18:10:15+00:00",
+      "id": "overview",
+      "title": "Official Enveda CASMI overview, scoring and timeline",
+      "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/overview"
+    },
+    {
+      "accessedAt": "2026-12-13T18:10:15+00:00",
+      "id": "rules",
+      "title": "Official Enveda CASMI rules",
+      "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/rules"
+    },
+    {
+      "accessedAt": "2026-12-13T18:10:15+00:00",
+      "id": "entry",
+      "title": "Official public leaderboard and Alshehabi entry",
+      "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/leaderboard?teamId=16926646"
+    },
+    {
+      "accessedAt": "2026-12-13T18:10:15+00:00",
+      "id": "profile",
+      "title": "Shehab Alshehabi’s Kaggle profile",
+      "url": "https://www.kaggle.com/shehabalshehabi"
+    },
+    {
+      "accessedAt": "2026-12-13T18:10:15+00:00",
+      "id": "saturday",
+      "title": "Enveda CASMI public board, 12 December 2026, 23:04 UTC",
+      "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-12T2304Z"
+    },
+    {
+      "accessedAt": "2026-12-13T18:10:15+00:00",
+      "id": "sunday",
+      "title": "Enveda CASMI public board, 13 December 2026, 18:06 UTC",
+      "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-13T1806Z"
+    }
+  ]
+}

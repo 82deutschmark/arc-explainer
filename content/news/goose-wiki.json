@@ -113,6 +113,8 @@
     "/news-images/cards/2026/salah-ibrahiemu-arcade.webp": "175352406704b42673a51bd11839575337c0e39d269a5e8ce0b8da1b503ae33f",
     "/news-images/cards/2026/sebastian-brodehl-mouse-v1.webp": "d9478aa5ff1183f5bddc08953e28a13c78d8e2c9aa7292b351ebf5dddb493521",
     "/news-images/cards/2026/sergey-bryansky-comic-v1.webp": "7502767397277919ee41a0f06bfda06d44ae3b5d63a514de5d9162696180cafb",
+    "/news-images/cards/2026/shehab-alshehabi-enveda-person.webp": "058f170dd634ff24931884ac378093c7bb60d55b692ed0919658d9dec8c2b239",
+    "/news-images/cards/2026/shehab-alshehabi-enveda-team-v2.webp": "a429e6e1faf1257f9e7914be6bbdd8701698f174d4efd254896e43cdd591cda7",
     "/news-images/cards/2026/shiiin9-goose-v1.webp": "2a694c064f2fc9fd69e99c6d0b407104eb567f8cc4edffa24b9e2b2f8b73f120",
     "/news-images/cards/2026/smnsy-team-v1.webp": "b7f2a4ace223145ea3ba0a80ec80f7f8f611c53153d0231b8e97923806deebc9",
     "/news-images/cards/2026/stefano-viel-tufa-card-v1.webp": "f461655e7fd454af0dddeb39bb1f09be818f550dc2edeb3e4a12d2aaa4bc2947",
@@ -12596,9 +12598,23 @@
       ],
       "name": "Salah Ibrahiemu",
       "teamId": "17430811"
+    },
+    {
+      "aliases": [],
+      "briefing": "The entry lists Shehab Alshehabi’s account in Enveda CASMI 2026.",
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "facts": [],
+      "firstObservedAt": "2026-12-13T18:06:57Z",
+      "id": "enveda-casmi26-molecule-id-mass-spectra-16926646",
+      "lastObservedAt": "2026-12-13T18:06:57Z",
+      "members": [
+        "shehabalshehabi"
+      ],
+      "name": "Shehab Alshehabi",
+      "teamId": "16926646"
     }
   ],
-  "fingerprint": "f77dde0ca1d546c2ecd259cd825a861c0db271da5a30e84b1660b161778eb42e",
+  "fingerprint": "bb20b826ea75085706a50088c6839f6515278a9b9f83375c9d037944b60cb877",
   "people": [
     {
       "accounts": [
@@ -21586,6 +21602,37 @@
         }
       ],
       "name": "Salah Ibrahiemu"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-13T18:07:45+00:00",
+          "handle": "shehabalshehabi",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/shehabalshehabi",
+          "url": "https://www.kaggle.com/shehabalshehabi"
+        }
+      ],
+      "briefing": "Enveda CASMI 2026 competitor.",
+      "facts": [],
+      "hallOfFame": [],
+      "id": "shehab-alshehabi",
+      "memberships": [
+        {
+          "competition": "enveda-casmi26-molecule-id-mass-spectra",
+          "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+          "firstObservedAt": "2026-12-13T18:06:57Z",
+          "lastObservedAt": "2026-12-13T18:06:57Z",
+          "memberHandle": "shehabalshehabi",
+          "season": "2026",
+          "sourceTitle": "Official Kaggle public leaderboard export and roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/leaderboard?teamId=16926646",
+          "teamId": "16926646",
+          "teamName": "Shehab Alshehabi"
+        }
+      ],
+      "name": "Shehab Alshehabi"
     }
   ],
   "registry": {
@@ -26731,6 +26778,55 @@
         "name": "Salah Ibrahiemu",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Shehab Alshehabi’s Molecules character",
+          "artworkId": "asset-058f170dd634ff249318",
+          "commissionedAt": "2026-12-13T18:09:10+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/shehab-alshehabi-enveda-person.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-058f170dd634ff249318.md"
+        ],
+        "description": "Enveda CASMI 2026 competitor.",
+        "entries": [],
+        "id": "person-shehab-alshehabi-enveda-casmi26-molecule-id-mass-spectra-2026",
+        "issuedAt": "2026-12-13T18:07:47+00:00",
+        "kind": "person",
+        "name": "Shehab Alshehabi",
+        "personId": "shehab-alshehabi",
+        "season": "2026",
+        "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
+      },
+      {
+        "art": {
+          "alt": "Enveda entry at the spectrum console",
+          "artworkId": "asset-a429e6e1faf1257f9e79",
+          "commissionedAt": "2026-12-13T18:12:55+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/shehab-alshehabi-enveda-team-v2.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-a429e6e1faf1257f9e79.md"
+        ],
+        "description": "The entry lists Shehab Alshehabi’s account in Enveda CASMI 2026.",
+        "entries": [
+          {
+            "competition": "enveda-casmi26-molecule-id-mass-spectra",
+            "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+            "teamId": "16926646"
+          }
+        ],
+        "id": "team-enveda-casmi26-molecule-id-mass-spectra--16926646-enveda-casmi26-molecul-cc76e75a0dc8",
+        "issuedAt": "2026-12-13T18:07:47+00:00",
+        "kind": "team",
+        "name": "Shehab Alshehabi",
+        "season": "2026",
+        "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -26874,6 +26970,18 @@
         "publisher": "The Loose Goose",
         "season": "2026",
         "setName": "Name That LLM 2026",
+        "timeZone": "UTC"
+      },
+      {
+        "competitionIds": [
+          "enveda-casmi26-molecule-id-mass-spectra"
+        ],
+        "id": "enveda-casmi26-molecule-id-mass-spectra-2026",
+        "look": "topps86",
+        "name": "Enveda CASMI 2026 — Molecule ID From Mass Spectra",
+        "publisher": "The Loose Goose",
+        "season": "2026",
+        "setName": "Enveda CASMI 2026 — Molecule ID From Mass Spectra 2026",
         "timeZone": "UTC"
       }
     ],
