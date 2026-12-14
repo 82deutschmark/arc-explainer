@@ -49,6 +49,7 @@
     "/news-images/cards/2026/dongming-sheng-arc-comic-v1.webp": "5138c79b11fb1307188953168de8295de6897d87b3c8215aa3c0063b0ffbb842",
     "/news-images/cards/2026/elad-sarafian-flame-v1.webp": "d5d7055789e12b8fabdf3844edd75c66509218e453a4f50e1e6bfb5eb06e3c9c",
     "/news-images/cards/2026/eneskulak-comic-v1.webp": "95baebde50614f820ef1801957ffd8fbcd3cb75e511c846c4d920ea2e9c91d54",
+    "/news-images/cards/2026/enveda-leaders-widen-at-close-full-bleed.webp": "bb68cc1bae2bbdf74c70eaa1f3e7bde529a1ced47938713894e6aa724a87f895",
     "/news-images/cards/2026/florencia-goose-v1.webp": "f6e8cba1ea091a293c25a6fe4fa3a9d3710dbb2dc20f5599c7f6df04a99cdcb1",
     "/news-images/cards/2026/florian-sestak-grid-dancer.png": "00564f849263bc1c421418e46aa7995b56a55da1696c0cc97ea3848c6c3b95d8",
     "/news-images/cards/2026/fshindo-comic-v1.webp": "663f5753ef8d0272d6af2231b35b214df1ebe64c8ddcded88e53abb76bd94c08",
@@ -12612,9 +12613,32 @@
       ],
       "name": "Shehab Alshehabi",
       "teamId": "16926646"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Enveda CASMI 2026 entry bringing together cassinicraft, yash9439 and vamshikrishnaemmadi.",
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "facts": [
+        {
+          "checkedAt": "2026-12-14T18:01:00Z",
+          "sourceTitle": "Official Kaggle public leaderboard export and team roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard?teamId=17262395",
+          "text": "The Enveda CASMI 2026 public leaderboard export lists cassinicraft, yash9439 and vamshikrishnaemmadi on team 17262395. The first two handles also appear in the archived ARC-AGI-2 roster for team 15796569."
+        }
+      ],
+      "firstObservedAt": "2026-12-14T18:01:00Z",
+      "id": "enveda-casmi26-molecule-id-mass-spectra-17262395",
+      "lastObservedAt": "2026-12-14T18:01:00Z",
+      "members": [
+        "cassinicraft",
+        "vamshikrishnaemmadi",
+        "yash9439"
+      ],
+      "name": "Aneesh & Yash & Vamshi",
+      "teamId": "17262395"
     }
   ],
-  "fingerprint": "bb20b826ea75085706a50088c6839f6515278a9b9f83375c9d037944b60cb877",
+  "fingerprint": "735ecdc1b585792a16347d24ac5b0e6ccf27b7b4bcde3610476a7745cc55c0ca",
   "people": [
     {
       "accounts": [
@@ -26825,6 +26849,33 @@
         "issuedAt": "2026-12-13T18:07:47+00:00",
         "kind": "team",
         "name": "Shehab Alshehabi",
+        "season": "2026",
+        "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
+      },
+      {
+        "art": {
+          "alt": "Enveda leaders’ Three-Clamp Molecules team card",
+          "artworkId": "asset-bb68cc1bae2bbdf74c70",
+          "commissionedAt": "2026-12-14T18:07:42+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/enveda-leaders-widen-at-close-full-bleed.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-bb68cc1bae2bbdf74c70.md"
+        ],
+        "description": "The Enveda CASMI 2026 entry bringing together cassinicraft, yash9439 and vamshikrishnaemmadi.",
+        "entries": [
+          {
+            "competition": "enveda-casmi26-molecule-id-mass-spectra",
+            "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+            "teamId": "17262395"
+          }
+        ],
+        "id": "team-enveda-casmi26-molecule-id-mass-spectra--17262395-enveda-casmi26-molecul-2b078581f178",
+        "issuedAt": "2026-12-14T18:02:42+00:00",
+        "kind": "team",
+        "name": "Aneesh & Yash & Vamshi",
         "season": "2026",
         "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
       }

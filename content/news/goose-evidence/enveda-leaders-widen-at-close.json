@@ -1,0 +1,140 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-ed499e5c269058088e50"
+    ],
+    "assets": [
+      {
+        "sha256": "ed499e5c269058088e50d98e258179ca33176bcdeb2f5a9d54ec959c6c3c3afe",
+        "source": "client/public/news-images/enveda-leaders-widen-at-close.webp",
+        "target": "client/public/news-images/goose-ed499e5c269058088e50.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/enveda-leaders-widen-at-close",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "dek": "Aneesh & Yash & Vamshi doubled their public margin over Shehab Alshehabi on the last day of Enveda’s $50,000 contest.",
+      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Enveda’s leaders turn the screw",
+      "id": "enveda-leaders-widen-at-close",
+      "image": {
+        "alt": "Three colored mechanical lab arms guide a ball-and-stick model into a spectrometer dock beneath a bright spectrum.",
+        "caption": "Three clamps seat the sample. The team’s public place is from the 18:01 UTC board.",
+        "src": "/news-images/goose-ed499e5c269058088e50.webp"
+      },
+      "personIds": [
+        "shehab-alshehabi"
+      ],
+      "publishedAt": "2026-12-14T23:00:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "sunday",
+            "monday",
+            "alshehabi"
+          ],
+          "text": "Aneesh & Yash & Vamshi put another result on the board and made the chase harder. On Sunday, Alshehabi had closed in from third. On Monday the leaders raised their score while his stayed put. Sunday belonged to the chaser. Monday’s first move belonged to the trio."
+        },
+        {
+          "heading": "Monday at the top",
+          "sourceIds": [
+            "sunday",
+            "monday"
+          ],
+          "text": "Enveda CASMI 2026 public board · 13 December 2026, 18:06 UTC · Higher scores are better.\nPlace · Team · Score\n#1 Aneesh & Yash & Vamshi · 0.591\n#2 Shehab Alshehabi · 0.587\n#3 Terry and democat · 0.582\n\nEnveda CASMI 2026 public board · 14 December 2026, 18:01 UTC · Higher scores are better.\nPlace · Team · Score\n#1 Aneesh & Yash & Vamshi · 0.595\n#2 Shehab Alshehabi · 0.587\n#3 Terry and democat · 0.582\n\nThe displayed gap at the top is eight thousandths. The three places held while the leaders pulled away."
+        },
+        {
+          "heading": "Two familiar handles",
+          "sourceIds": [
+            "team",
+            "arc",
+            "rules-and-clock"
+          ],
+          "text": "Kaggle lists cassinicraft, yash9439 and vamshikrishnaemmadi on the leading entry. The first two also shared the Aneesh & Yash entry in ARC Prize’s grid-puzzle contest. This time the team is reading spectra. Enveda rewards getting the right molecule near the front of a ranked list, with full credit for putting it first."
+        },
+        {
+          "heading": "Two picks for judging",
+          "sourceIds": [
+            "rules",
+            "rules-and-clock"
+          ],
+          "text": "Teams can choose up to two notebooks for the final judging. The private board writes the prize cheques.\n\nSubmissions close on 14 December at 23:59 UTC. The last call in the lab is which notebooks to put on that board."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-13T18:06:57Z",
+          "id": "sunday",
+          "title": "Enveda public board at 18:06 UTC on 13 December",
+          "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-13T1806Z"
+        },
+        {
+          "accessedAt": "2026-12-14T18:01:00Z",
+          "id": "monday",
+          "title": "Enveda public board at 18:01 UTC on 14 December",
+          "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-14T1801Z"
+        },
+        {
+          "accessedAt": "2026-12-14T18:01:00Z",
+          "id": "team",
+          "title": "Official Enveda public leaderboard and team entry",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard?teamId=17262395"
+        },
+        {
+          "accessedAt": "2026-12-14T18:02:40+00:00",
+          "id": "arc",
+          "title": "Aneesh & Yash’s dated ARC-AGI-2 entry",
+          "url": "https://github.com/Autoresearch-Arena/loose-goose/blob/main/wiki/data/teams/arc-prize-2026-arc-agi-2--15796569.json"
+        },
+        {
+          "accessedAt": "2026-12-14T18:02:40+00:00",
+          "id": "rules",
+          "title": "Official Enveda submission and private judging rules",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/rules"
+        },
+        {
+          "accessedAt": "2026-12-14T18:02:40+00:00",
+          "id": "rules-and-clock",
+          "title": "Official Enveda evaluation, timeline and prize pool",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview/evaluation"
+        },
+        {
+          "accessedAt": "2026-12-14T18:04:25+00:00",
+          "id": "alshehabi",
+          "title": "Shehab Alshehabi’s Kaggle profile",
+          "url": "https://www.kaggle.com/shehabalshehabi"
+        }
+      ],
+      "verifiedProseNames": [
+        "Aneesh & Yash & Vamshi",
+        "Shehab Alshehabi",
+        "Terry and democat",
+        "Aneesh & Yash"
+      ]
+    },
+    "storyId": "enveda-leaders-widen-at-close",
+    "storySha256": "26e7ee0597a2d73c18e7a650646f42860d543b18eec3fc838ea1af135c5dede2",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "ed499e5c269058088e50d98e258179ca33176bcdeb2f5a9d54ec959c6c3c3afe",
+        "source": "client/public/news-images/enveda-leaders-widen-at-close.webp",
+        "target": "client/public/news-images/goose-ed499e5c269058088e50.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "reviewedAt": "2026-12-14T13:08:59-05:00",
+    "reviewedBy": "GPT-6 / Codex",
+    "storySha256": "26e7ee0597a2d73c18e7a650646f42860d543b18eec3fc838ea1af135c5dede2"
+  }
+}
