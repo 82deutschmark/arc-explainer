@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex; Claude Sonnet 5.5 Medium; Claude Opus 5.5; Claude Opus 5.5 Medium
- * Date: 27-Nov-2026
+ * Date: 15-Dec-2026
+ * GPT-6 / Codex: match single-event winner frames to the front without replacing career medal counts.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): redrawn for density after the Boss marked Franzen's reverse down for spacing,
  *          centring and wasted room. The header's medal coins and counts are larger and spread evenly across their block;
  *          the tier prints as EXPERT / MASTER / GRANDMASTER (COMPETITOR below Expert), never "KAGGLE EXPERT"; the overall
@@ -19,6 +20,7 @@
  * SRP/DRY check: Pass — backModel.ts owns data selection and ordering, model.ts the wording, kit.ts fonts, medals and frames.
  */
 import sharp from 'sharp';
+import { finishFrame, portraitResult } from './finalPortrait';
 import { FONT, ff, box, at, pic, svgPic, svgDoc, mix, MEDAL, fitNameLines, fitOneLine, textWidth, coinSvg, INK1, jpegUri, backBorderSvg, type Node, type Style } from './kit';
 import { dayLabel, num, type VM } from './model';
 import type { BackModel, MedalCareerRow, StandingRow } from './backModel';
@@ -81,8 +83,8 @@ async function header(vm: VM, ink: string): Promise<Header> {
   const nameH = Math.ceil(fit.lines.length * fit.size * 1.04);
   const medals = vm.medals, overall = vm.overall;
   const stats = !!(medals || overall || vm.tierLine);
-  // Below Expert (or with no tier at all) the card's title is plain COMPETITOR; with no stats row it leads the handle line.
-  const title = vm.tierLine ?? 'COMPETITOR';
+  // Only a credited first place can replace the generic competitor label. Keep any earned tier.
+  const title = vm.tierWord ?? (portraitResult(vm)?.champion ? 'CHAMPION' : 'COMPETITOR');
   const handle = vm.handlePlatform === 'kaggle' ? vm.handle : vm.handleLine;
   const line1 = [stats ? null : 'Competitor', handle, vm.joined ? `On Kaggle since ${vm.joined}` : null].filter(Boolean).join('  ·  ');
   const line2 = [vm.organisation, shortPlace(vm.location)].filter(Boolean).join('  ·  ');
@@ -236,7 +238,8 @@ async function medalRow(row: MedalCareerRow, rowH: number, index: number): Promi
 }
 
 export async function ledgerNode({ vm, bm, second, blank }: LedgerInput): Promise<Node> {
-  const ink = INK1[vm.T.key] ?? INK1.none;
+  const winner = portraitResult(vm)?.champion;
+  const ink = winner ? '#152141' : INK1[vm.T.key] ?? INK1.none;
   const head = await header(vm, ink);
   // Rank-only strips: a ranked reading, or an entry in a contest still open (it reads ENTERED until the board has it).
   const shown = bm.standings.filter(row => row.rank || (row.open && row.team)).slice(0, 3);
@@ -295,9 +298,11 @@ export async function ledgerNode({ vm, bm, second, blank }: LedgerInput): Promis
 
   return box({ width: W, height: H, position: 'relative', background: '#000', overflow: 'hidden' },
     pic(jpegUri(backdrop ?? blank), 0, 0, W, H),
+    winner ? at(0, 0, W, windowTop, { background: '#080d20' }) : null,
+    winner ? at(0, windowBottom, W, H - windowBottom, { background: '#080d20' }) : null,
     imprint,
     at(MARGIN, MARGIN, COL, head.height, {}, head.node),
     stand ? at(MARGIN, MARGIN + head.height + GAP, COL, stand.height, {}, stand.node) : null,
     sheet,
-    svgPic(backBorderSvg(vm.T), 0, 0, W, H));
+    svgPic(winner ? finishFrame(true, vm.T.main) : backBorderSvg(vm.T), 0, 0, W, H));
 }

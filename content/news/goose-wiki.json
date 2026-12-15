@@ -77,6 +77,7 @@
     "/news-images/cards/2026/locbaop-comic-v1.webp": "21708fa54a584a551d7aa9d94b18f62c5d8a2e922f0c3fc660f32dba02b57f11",
     "/news-images/cards/2026/lohit-siriki-goose-v1.webp": "425559659b45c8b9f49bf7e256d4643731797863bfa2c60f994e2132ce87a4aa",
     "/news-images/cards/2026/maciej-bird-v1.webp": "f022e10244cbb23e6d30b7849cf00e1014e7c158c3aeb5e9f5f91c7ecb7e3d95",
+    "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-back.webp": "c951cb2600f024e51b715cd7671477fe211b9c2db669007f06f83e198ad473de",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-person-full-bleed.webp": "cc4290817728a86a118c8d3f2f25bf1a6b8f3eefe3216523a989df8edd9174ca",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-team-full-bleed.webp": "5806e739009d9f4ffa7299652c33e8115a913b1d76d2cf05b0957e5e6ccaeb6c",
     "/news-images/cards/2026/matinaghaei-comic-v1.webp": "20d05da6e5ec29319412fddaf4a29b22b8f82735ba49ea217decbc295b78674a",
@@ -12695,7 +12696,7 @@
       "teamId": "17016393"
     }
   ],
-  "fingerprint": "50a22444566e691fd5f2c175a08f5fea78659b89010c7c327be6b4fa0c3bdd96",
+  "fingerprint": "098e91d78817f5236a71a46731217761c702b546ebcb15dd9b0d4d7fc8821c9c",
   "people": [
     {
       "accounts": [
@@ -26986,7 +26987,14 @@
         "artNotes": [
           "Approval and scene conditions: wiki/artwork/asset-cc4290817728a86a118c.md"
         ],
-        "biography": "Carson Burke took gold in Kaggriculture, training a farming agent to play against earlier versions of itself. In his next completed contest, the Vancouver software engineer took MarvinTMB from 2,453rd on the public board to first in Enveda’s molecule hunt.",
+        "backArt": {
+          "alt": "MarvinTMB at the spectrometer in the Enveda final",
+          "artworkId": "asset-c951cb2600f024e51b71",
+          "commissionedAt": "2026-12-15T18:27:26+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-back.webp"
+        },
+        "biography": "Carson Burke trained a farming agent against earlier versions of itself and took gold in Kaggriculture. In Enveda the Vancouver software engineer spent a week trying to beat his own version 13. As MarvinTMB, he beat the field.",
         "description": "Carson Burke competes as MarvinTMB. His site links his Kaggle account and his Enveda solution. His cream dog avatar appears on both.",
         "entries": [],
         "id": "person-carson-burke-enveda-casmi26-molecule-id-mass-spectra-2026",

@@ -4,6 +4,12 @@ Author: Claude Sonnet 5.5 Medium · 31 October 2026 · from [ART_DESK.md](../new
 [VISUALS.md](../newsroom/VISUALS.md), [CARD_PLAYBOOK.md](../newsroom/CARD_PLAYBOOK.md), [CARD_ART_BRIEF.md](../newsroom/CARD_ART_BRIEF.md),
 [GPU_VALLEY_IMAGE_GUIDE.md](../newsroom/GPU_VALLEY_IMAGE_GUIDE.md) and the Colosseum series made on 31 October.
 
+## Final portraits
+
+Updated by GPT-6 / Codex on 15 December 2026. In `server/services/news/cardFace`, `render.ts` selects `finalPortrait.ts` for a competitor with a full portrait and a single ranked final result. First place earns the gold frame, laurels and CHAMPION line. The entered spelling leads only when a solo team name matches the account handle. Other entrants keep their own identity. The reverse shows the final standing separately from the profile’s medal ledger and uses the registered second picture when present.
+
+Render both faces using the actual collection and inspect at phone size. Check the position, name, tier, credited medals and unoccluded portrait. Live leads and the closing clock never award a championship.
+
 ## The look
 
 ### The Loose Goose mascot (31 October 2026)

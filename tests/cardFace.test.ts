@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex; Claude Sonnet 5.5 Low; Claude Opus 5.5; pennant width by Claude Opus 5.5 Medium
- * Date: 27-Nov-2026
+ * Date: 15-Dec-2026
+ * GPT-6 / Codex: cover a real final portrait and distinguish public leaders and alternate rosters.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, card back): the open contest leads the reverse's standings (ENTERED until it has a
  *          reading), a solo entry still names its team, and tiers print without "Kaggle" (Competitor below Expert).
  * 25-Nov-2026 (GPT-6 / Codex): regression coverage for the medal-first and rank-only competitor reverse.
@@ -20,6 +21,7 @@ import { describe, expect, it, vi } from 'vitest';
 import sharp from 'sharp';
 import { getNewsCollection } from '../server/services/news/newsCollection';
 import { cardFaceLint, cardFaceModel, cardFaceNode, lookFor, registeredLooks, renderCardFace, renderCardThumb, RENDER_VERSION } from '../server/services/news/cardFace';
+import { portraitResult } from '../server/services/news/cardFace/finalPortrait';
 import { backNode } from '../server/services/news/cardFace/back';
 import { lintNode, careerNames, textOf } from '../server/services/news/cardFace/lint';
 import { FONT, textWidth, type Node } from '../server/services/news/cardFace/kit';
@@ -36,6 +38,29 @@ import { KAGGLE_COMPETITIONS } from '../shared/kaggleCompetitions';
 const collection = getNewsCollection();
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 const cardById = (id: string) => collection.cards.find(card => card.id === id)!;
+
+describe('single-event portrait results', () => {
+  const person = cardById('person-carson-burke-enveda-casmi26-molecule-id-mass-spectra-2026');
+  it('prints the winning handle, personal name and final place on the actual portrait', async () => {
+    const words = textOf(await cardFaceNode(person, collection));
+    expect(words).toEqual(expect.arrayContaining(['ENVEDA CASMI 2026', 'CHAMPION', 'MarvinTMB', 'CARSON BURKE', '#1']));
+    expect(words).not.toContain('COMPETITOR');
+    expect(words.join(' ')).not.toContain('MASS SPECTRA');
+    const { model } = cardFaceModel(person, collection);
+    expect(textOf(await backNode(model))).toEqual(expect.arrayContaining(['Kaggriculture', '#13', '#1']));
+  });
+
+  it('never promotes a public lead, an ambiguous event or a career medal to a win', () => {
+    const { model } = cardFaceModel(person, collection);
+    const entry = model.contests[0];
+    for (const contests of [[], [entry, entry], [{ ...entry, status: 'live' }], [{ ...entry, rank: null }]]) {
+      expect(portraitResult(viewModel({ ...model, contests }))).toBeNull();
+    }
+    const team = { ...entry, solo: false, rank: 2, teamName: 'Different team' };
+    expect(portraitResult(viewModel({ ...model, contests: [team] })))
+      .toMatchObject({ champion: false, title: 'marvintmb', rank: '#2' });
+  });
+});
 
 describe('whole set', () => {
   it('draws every real card front (750 x 1050 PNG) with clean wording', { timeout: 120_000 }, async () => {

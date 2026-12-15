@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex; GPT-6.1 Sol / Codex; Claude Sonnet 5.5; Claude Opus 5.5; Claude Opus 5.5 Medium
- * Date: 27-November-2026
+ * Date: 15-December-2026
+ * GPT-6 / Codex: version 17 refreshes cards and thumbnails for the final portrait design.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, card back): tierTitle() is the one tier wording for cards and card pages (Expert, Master,
  *          Grandmaster; Competitor below Expert; never "Kaggle" in front); collectionRoleLabel uses it. RENDER_VERSION 16.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, card rule): cards carry issuedAt; selectedStoryCards gave way to shared/storyCast.ts.
@@ -218,7 +219,7 @@ export const COLLECTION_SHARE_HEIGHT = 630;
  * collectionShareVersion, so every image address changes with it and browsers and link-preview crawlers refetch.
  * Original art paths are immutable. 2 = the Topps-style 2026 set (30-Oct-2026).
  */
-export const RENDER_VERSION = 16;  // Denser competitor reverse; tier words without "Kaggle".
+export const RENDER_VERSION = 17;  // Official final portraits and their career backs.
 /** The lowest Competitions tier a card names: below it a person is simply a competitor. */
 const TITLED_FROM = KAGGLE_TIERS.indexOf('Expert');
 /**

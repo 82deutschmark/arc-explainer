@@ -1,13 +1,13 @@
 {
   "package": {
     "artworkRecords": [
-      "artwork/asset-8bf121571d9f6087896d"
+      "artwork/asset-1f1edb66374eaa0aaffe"
     ],
     "assets": [
       {
-        "sha256": "ee0e7328717ec4e2a743341bd199a386b05d1a926c21bb9ce5f9b3539a91bf2e",
-        "source": "client/public/news-images/marvintmb-enveda-private-board-reversal.webp",
-        "target": "client/public/news-images/goose-ee0e7328717ec4e2a743.webp"
+        "sha256": "1f1edb66374eaa0aaffe70546ffb822b4a8724bb2d720a559a74390d53f8288b",
+        "source": "client/public/news-images/marvintmb-enveda-private-board-reversal-private-finish.webp",
+        "target": "client/public/news-images/goose-1f1edb66374eaa0aaffe.webp"
       }
     ],
     "canonicalUrl": "https://arc.markbarney.net/news/marvintmb-enveda-private-board-reversal",
@@ -20,14 +20,15 @@
       "headline": "MarvinTMB is king of the spectrum",
       "id": "marvintmb-enveda-private-board-reversal",
       "image": {
-        "alt": "MarvinTMB’s cream dog avatar in cyan goggles hits a glowing switch as a golden molecule bursts from a spectrometer above a neon city.",
-        "caption": "Carson Burke’s Kaggle avatar takes the night shift. The plate shows his final place on the private board.",
-        "src": "/news-images/goose-ee0e7328717ec4e2a743.webp"
+        "alt": "MarvinTMB’s cream dog avatar hits a glowing switch as a golden molecule bursts from a spectrometer. The nameplate reads “#1 MarvinTMB, private leaderboard.”",
+        "caption": "Carson Burke’s Kaggle avatar takes the night shift. MarvinTMB finished first on Enveda’s private leaderboard.",
+        "src": "/news-images/goose-1f1edb66374eaa0aaffe.webp"
       },
       "personIds": [
         "carson-burke"
       ],
       "publishedAt": "2026-12-15T18:01:41Z",
+      "revisedAt": "2026-12-15T18:42:30+00:00",
       "sections": [
         {
           "sourceIds": [
@@ -127,26 +128,27 @@
       ]
     },
     "storyId": "marvintmb-enveda-private-board-reversal",
-    "storySha256": "90da8995b2a16b23533fb9e55e01a283a1fa82e6542a7516bd48e63c61a04b2e",
+    "storySha256": "df6e778815ca1dbec3275ef6dc200e256bde0067c92e9fe7b282974fc16fbbce",
     "version": 1
   },
   "review": {
     "assets": [
       {
-        "sha256": "ee0e7328717ec4e2a743341bd199a386b05d1a926c21bb9ce5f9b3539a91bf2e",
-        "source": "client/public/news-images/marvintmb-enveda-private-board-reversal.webp",
-        "target": "client/public/news-images/goose-ee0e7328717ec4e2a743.webp"
+        "sha256": "1f1edb66374eaa0aaffe70546ffb822b4a8724bb2d720a559a74390d53f8288b",
+        "source": "client/public/news-images/marvintmb-enveda-private-board-reversal-private-finish.webp",
+        "target": "client/public/news-images/goose-1f1edb66374eaa0aaffe.webp"
       }
     ],
     "checks": [
-      "facts",
-      "identity-and-roster",
-      "art-reuse",
       "art-continuity",
-      "copy"
+      "art-reuse",
+      "copy",
+      "facts",
+      "identity-and-roster"
     ],
-    "reviewedAt": "2026-12-15T18:01:32.837416+00:00",
+    "notes": "Editor approved the redesigned portrait and the private leaderboard illustration. Checked the team ID and rank against both saved boards and matched the finished proofs.",
+    "reviewedAt": "2026-12-15T18:42:10Z",
     "reviewedBy": "GPT-6 / Codex",
-    "storySha256": "90da8995b2a16b23533fb9e55e01a283a1fa82e6542a7516bd48e63c61a04b2e"
+    "storySha256": "df6e778815ca1dbec3275ef6dc200e256bde0067c92e9fe7b282974fc16fbbce"
   }
 }

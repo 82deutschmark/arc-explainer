@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); Claude Sonnet 5.5 Medium; Claude Opus 5.5
- * Date: 27-Nov-2026
+ * Date: 15-Dec-2026
+ * GPT-6 / Codex: give single-event final portraits the verified result treatment.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, card back work): the sub strip names an Expert-and-above competitor by the tier word
  *          alone ("EXPERT", no "COMPETITOR ·" before it); below Expert it says COMPETITOR. The strip starts clear of the
  *          Grandmaster starburst corner, which covered the first letter.
@@ -52,6 +53,7 @@ import crypto from 'node:crypto';
 import satori from 'satori';
 import sharp from 'sharp';
 import { FONT, ff, box, at, pic, svgPic, svgDoc, loadFonts, fitName, fitNameLines, fitOneLine, textWidth, wrappedHeight, frameSvg, medallionSvg, starburst, halftone, mix, alpha, rr, coinSvg, MEDAL, TIERS, type Node, type Style } from './kit';
+import { finalPortrait, portraitResult } from './finalPortrait';
 import { artLayer, artMtime, type ArtResult, type ArtOverride } from './art';
 import { viewModel, stampWord, num, type VM, type ContestVM } from './model';
 import { W, H, BORDER, BAND_BOTTOM } from './zones';
@@ -252,6 +254,8 @@ async function buildFront(card: any, opts: RenderOpts): Promise<{ root: Node; ar
   const art = await artLayer(card, T, { ...opts.artOverride, wideMax: opts.artOverride?.wideMax ?? (vm.family === 'team' ? 1.7 : 1.3), coverPortrait: vm.family === 'competitor' });
   // A competitor with a real portrait gets the minimal full-bleed front; placeholders, teams and sponsors keep the data-rich front.
   const portrait = vm.family === 'competitor' && art.kind === 'contract';
+  const result = portrait && portraitResult(vm);
+  if (result) return { root: await finalPortrait(vm, result, art), art };
   const RIB = portrait ? PORTRAIT_LAYOUT.ribbon : FL.ribbon, SUB = portrait ? PORTRAIT_LAYOUT.sub : FL.sub;
   const M = { ...FL.medal }, mScale = T.medal.scale, mR = Math.round(M.r * mScale);
   if (portrait) M.cy = RIB.y + 36;
