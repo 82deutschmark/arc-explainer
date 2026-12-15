@@ -77,6 +77,8 @@
     "/news-images/cards/2026/locbaop-comic-v1.webp": "21708fa54a584a551d7aa9d94b18f62c5d8a2e922f0c3fc660f32dba02b57f11",
     "/news-images/cards/2026/lohit-siriki-goose-v1.webp": "425559659b45c8b9f49bf7e256d4643731797863bfa2c60f994e2132ce87a4aa",
     "/news-images/cards/2026/maciej-bird-v1.webp": "f022e10244cbb23e6d30b7849cf00e1014e7c158c3aeb5e9f5f91c7ecb7e3d95",
+    "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-person-full-bleed.webp": "cc4290817728a86a118c8d3f2f25bf1a6b8f3eefe3216523a989df8edd9174ca",
+    "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-team-full-bleed.webp": "5806e739009d9f4ffa7299652c33e8115a913b1d76d2cf05b0957e5e6ccaeb6c",
     "/news-images/cards/2026/matinaghaei-comic-v1.webp": "20d05da6e5ec29319412fddaf4a29b22b8f82735ba49ea217decbc295b78674a",
     "/news-images/cards/2026/md-boktiar-comic-v1.webp": "cdc2dd15d55f14f1b9d7256276c1d371c3374f821a326141e9163683e2600304",
     "/news-images/cards/2026/michael-poluektov-comic-v1.webp": "acc82d3660e5a270756bae96defdd3085e630bc80aca12613d6eac27153fddc2",
@@ -12636,9 +12638,30 @@
       ],
       "name": "Aneesh & Yash & Vamshi",
       "teamId": "17262395"
+    },
+    {
+      "aliases": [],
+      "briefing": "Carson Burke’s solo Enveda entry under the MarvinTMB handle.",
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "facts": [
+        {
+          "checkedAt": "2026-12-15T17:59:23Z",
+          "sourceTitle": "Carson Burke and linked Kaggle profile",
+          "sourceUrl": "https://carsonburke.com/",
+          "text": "Carson Burke links to MarvinTMB on Kaggle from his home page and links his first-place Enveda account from his CASMI essay. Both profiles use the cream dog avatar. Team 17016393 lists marvintmb alone."
+        }
+      ],
+      "firstObservedAt": "2026-12-15T17:58:16.019949+00:00",
+      "id": "enveda-casmi26-molecule-id-mass-spectra-17016393",
+      "lastObservedAt": "2026-12-15T17:58:16.019949+00:00",
+      "members": [
+        "marvintmb"
+      ],
+      "name": "MarvinTMB",
+      "teamId": "17016393"
     }
   ],
-  "fingerprint": "735ecdc1b585792a16347d24ac5b0e6ccf27b7b4bcde3610476a7745cc55c0ca",
+  "fingerprint": "ca9f42f8c2b674ac2dfd7bd8e9fe7cc8f290075227b11f858205d838a7f4d3d3",
   "people": [
     {
       "accounts": [
@@ -21657,6 +21680,44 @@
         }
       ],
       "name": "Shehab Alshehabi"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-15T17:58:16.019949+00:00",
+          "handle": "marvintmb",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/marvintmb",
+          "url": "https://www.kaggle.com/marvintmb"
+        }
+      ],
+      "briefing": "Carson Burke competes as MarvinTMB. His site links his Kaggle account and his Enveda solution. His cream dog avatar appears on both.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-15T17:59:23Z",
+          "sourceTitle": "Carson Burke and linked Kaggle profile",
+          "sourceUrl": "https://carsonburke.com/",
+          "text": "Carson Burke links to MarvinTMB on Kaggle from his home page and links his first-place Enveda account from his CASMI essay. Both profiles use the cream dog avatar. Team 17016393 lists marvintmb alone."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "carson-burke",
+      "memberships": [
+        {
+          "competition": "enveda-casmi26-molecule-id-mass-spectra",
+          "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+          "firstObservedAt": "2026-12-15T17:58:16.019949+00:00",
+          "lastObservedAt": "2026-12-15T17:58:16.019949+00:00",
+          "memberHandle": "marvintmb",
+          "season": "2026",
+          "sourceTitle": "Enveda roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard?teamId=17016393",
+          "teamId": "17016393",
+          "teamName": "MarvinTMB"
+        }
+      ],
+      "name": "Carson Burke"
     }
   ],
   "registry": {
@@ -26876,6 +26937,55 @@
         "issuedAt": "2026-12-14T18:02:42+00:00",
         "kind": "team",
         "name": "Aneesh & Yash & Vamshi",
+        "season": "2026",
+        "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
+      },
+      {
+        "art": {
+          "alt": "MarvinTMB in the Molecules set · person",
+          "artworkId": "asset-cc4290817728a86a118c",
+          "commissionedAt": "2026-12-15T17:59:45+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-person-full-bleed.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-cc4290817728a86a118c.md"
+        ],
+        "description": "Carson Burke competes as MarvinTMB. His site links his Kaggle account and his Enveda solution. His cream dog avatar appears on both.",
+        "entries": [],
+        "id": "person-carson-burke-enveda-casmi26-molecule-id-mass-spectra-2026",
+        "issuedAt": "2026-12-15T17:58:23+00:00",
+        "kind": "person",
+        "name": "Carson Burke",
+        "personId": "carson-burke",
+        "season": "2026",
+        "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
+      },
+      {
+        "art": {
+          "alt": "MarvinTMB’s molecular comet",
+          "artworkId": "asset-5806e739009d9f4ffa72",
+          "commissionedAt": "2026-12-15T17:59:45+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-team-full-bleed.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-5806e739009d9f4ffa72.md"
+        ],
+        "description": "Carson Burke’s solo Enveda entry under the MarvinTMB handle.",
+        "entries": [
+          {
+            "competition": "enveda-casmi26-molecule-id-mass-spectra",
+            "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+            "teamId": "17016393"
+          }
+        ],
+        "id": "team-enveda-casmi26-molecule-id-mass-spectra--17016393-enveda-casmi26-molecul-7de65163e473",
+        "issuedAt": "2026-12-15T17:58:24+00:00",
+        "kind": "team",
+        "name": "MarvinTMB",
         "season": "2026",
         "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
       }

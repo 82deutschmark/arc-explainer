@@ -1,0 +1,152 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-8bf121571d9f6087896d"
+    ],
+    "assets": [
+      {
+        "sha256": "8bf121571d9f6087896dc2dc5efb4579352bcf674ad793bb7a9c9f1a6887f77d",
+        "source": "client/public/news-images/marvintmb-enveda-private-board-reversal.webp",
+        "target": "client/public/news-images/goose-8bf121571d9f6087896d.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/marvintmb-enveda-private-board-reversal",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "dek": "Carson Burke won Enveda’s molecule hunt without reading or writing a line of code, by his own account. His biggest fight was with the scoreboard.",
+      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
+      "generatedBy": "gpt-6-codex",
+      "headline": "MarvinTMB is king of the spectrum",
+      "id": "marvintmb-enveda-private-board-reversal",
+      "image": {
+        "alt": "MarvinTMB’s cream dog avatar in cyan goggles hits a glowing switch as a golden molecule bursts from a spectrometer above a neon city.",
+        "caption": "Carson Burke’s Kaggle avatar takes the night shift. The plate shows the public place. The private board put MarvinTMB first.",
+        "src": "/news-images/goose-8bf121571d9f6087896d.webp"
+      },
+      "personIds": [
+        "carson-burke"
+      ],
+      "publishedAt": "2026-12-15T18:01:41Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "winner",
+            "essay",
+            "public",
+            "private",
+            "profile"
+          ],
+          "text": "The king of the spectrum spent the last day of Enveda staring up at a couple of thousand rivals. Even the notebooks you could pick up for free on Kaggle were beating him.\n\n“I was actually quite upset near the end,” Carson Burke wrote after the finish.\n\nThen Kaggle lit up the private board. There at the very top, all alone, was the little curly dog in his profile picture. MarvinTMB had won."
+        },
+        {
+          "heading": "Two puzzles at the lab bench",
+          "sourceIds": [
+            "task",
+            "winner",
+            "result"
+          ],
+          "text": "Give a chemist the mass spectrum of a fragmented molecule and ask what went into the machine. That was the game. Enveda paid full marks for putting the right structure first on the list. The further down you buried it, the less it was worth.\n\nBurke had a second guessing game on his hands. Every time a tweak bought a few points, did it make the machine better at chemistry? Or just better at the particular exam paper the whole field had been sitting for months?"
+        },
+        {
+          "heading": "Throw out the manual",
+          "sourceIds": [
+            "winner",
+            "essay"
+          ],
+          "text": "Take one shortcut Burke refused. You get a good match from a library. You put it first. Now you bolt it to the top so nothing else gets a look in. Lovely when the library is right. When it’s wrong, you’ve just locked in a loser.\n\nBurke resisted that sort of rule even when it improved the score. He spent hours on a single part of the problem, hunting for the point where useful clues disappeared. He gave the coding to AI agents. When they started taking their own notes as gospel, he deleted the documentation and code comments, sparing the test records."
+        },
+        {
+          "heading": "The great shake-up",
+          "sourceIds": [
+            "public",
+            "private",
+            "result",
+            "winner"
+          ],
+          "text": "Here’s the punchline. Burke’s score went down. His place went up by 2,452.\n\nEnveda CASMI 2026 public board · 15 December 2026, 17:56 UTC\nPlace · Team · Score\n#7 Ignis in Specu · 0.569\n#16 Camaro · 0.560\n#2453 MarvinTMB · 0.529\n\nEnveda CASMI 2026 private board · 15 December 2026, 17:59 UTC\nPlace · Team · Score\n#1 MarvinTMB · 0.509\n#2 Ignis in Specu · 0.486\n#3 Camaro · 0.473\n\nThe gap from Burke to the runner-up was as wide as the gap from second to fifth.\n\nOne wrinkle in the scorebook. Burke recalls starting from 2,452nd. Kaggle’s public export lists him one row lower, among 21 entries showing the same score."
+        },
+        {
+          "heading": "Long live version 13",
+          "sourceIds": [
+            "winner",
+            "essay"
+          ],
+          "text": "And the one rival Burke couldn’t beat? His own version 13. He spent the last week rebuilding the works, only to run out of road before the new effort caught the old one.\n\nBurke thinks the model that sorts the final list could do much better if it saw more of the clues the earlier models found. That’s the next race in Burke’s lab. The king of the spectrum has to catch himself."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-15T17:56:38Z",
+          "id": "public",
+          "title": "Enveda public standings · 15 December 2026",
+          "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-15T1756Z"
+        },
+        {
+          "accessedAt": "2026-12-15T17:59:23Z",
+          "id": "private",
+          "title": "Enveda private standings · 15 December 2026",
+          "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-15T1759Z"
+        },
+        {
+          "accessedAt": "2026-12-15T18:00:49Z",
+          "id": "result",
+          "title": "Kaggle · Enveda CASMI 2026 standings",
+          "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/leaderboard"
+        },
+        {
+          "accessedAt": "2026-12-15T18:00:49Z",
+          "id": "winner",
+          "title": "MarvinTMB’s first-place account on Kaggle",
+          "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/writeups/1st-place-principled-engineering-is-all-you-need"
+        },
+        {
+          "accessedAt": "2026-12-15T18:00:49Z",
+          "id": "essay",
+          "title": "Carson Burke · Principled Engineering Is All You Need",
+          "url": "https://carsonburke.com/writing/casmi-2026"
+        },
+        {
+          "accessedAt": "2026-12-15T18:00:49Z",
+          "id": "profile",
+          "title": "MarvinTMB on Kaggle",
+          "url": "https://www.kaggle.com/marvintmb"
+        },
+        {
+          "accessedAt": "2026-12-15T18:00:49Z",
+          "id": "task",
+          "title": "Enveda · How the molecular predictions scored",
+          "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/overview/evaluation"
+        }
+      ],
+      "verifiedProseNames": [
+        "Carson Burke",
+        "MarvinTMB",
+        "Ignis in Specu",
+        "Camaro"
+      ]
+    },
+    "storyId": "marvintmb-enveda-private-board-reversal",
+    "storySha256": "90da8995b2a16b23533fb9e55e01a283a1fa82e6542a7516bd48e63c61a04b2e",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "8bf121571d9f6087896dc2dc5efb4579352bcf674ad793bb7a9c9f1a6887f77d",
+        "source": "client/public/news-images/marvintmb-enveda-private-board-reversal.webp",
+        "target": "client/public/news-images/goose-8bf121571d9f6087896d.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "reviewedAt": "2026-12-15T18:01:32.837416+00:00",
+    "reviewedBy": "GPT-6 / Codex",
+    "storySha256": "90da8995b2a16b23533fb9e55e01a283a1fa82e6542a7516bd48e63c61a04b2e"
+  }
+}

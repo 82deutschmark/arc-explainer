@@ -1,0 +1,51 @@
+{
+  "id": "enveda-casmi26-molecule-id-mass-spectra-2026-12-15T1759Z",
+  "competition": "enveda-casmi26-molecule-id-mass-spectra",
+  "board": "private",
+  "observedAt": "2026-12-15T17:59:23Z",
+  "savedAt": "2026-12-15T17:59:23Z",
+  "source": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard",
+  "savedFrom": {
+    "path": "private.csv",
+    "sha256": "53874eda05a88d464cce2c5ce4d3799049d5356bb6221fa5d533ce0dd93d0da2"
+  },
+  "covers": "Enveda private top five on the private board.",
+  "doesNotCover": "Other entries.",
+  "columns": [
+    "place",
+    "team",
+    "score"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "MarvinTMB",
+      "teamId": "17016393",
+      "score": "0.509"
+    },
+    {
+      "place": 2,
+      "team": "Ignis in Specu",
+      "teamId": "17109816",
+      "score": "0.486"
+    },
+    {
+      "place": 3,
+      "team": "Camaro",
+      "teamId": "16906021",
+      "score": "0.473"
+    },
+    {
+      "place": 4,
+      "team": "Jensen's mole(cule)s",
+      "teamId": "17027679",
+      "score": "0.465"
+    },
+    {
+      "place": 5,
+      "team": "Shehab Alshehabi",
+      "teamId": "16926646",
+      "score": "0.463"
+    }
+  ]
+}
