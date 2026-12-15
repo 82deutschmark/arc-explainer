@@ -5,9 +5,9 @@
     ],
     "assets": [
       {
-        "sha256": "8bf121571d9f6087896dc2dc5efb4579352bcf674ad793bb7a9c9f1a6887f77d",
+        "sha256": "ee0e7328717ec4e2a743341bd199a386b05d1a926c21bb9ce5f9b3539a91bf2e",
         "source": "client/public/news-images/marvintmb-enveda-private-board-reversal.webp",
-        "target": "client/public/news-images/goose-8bf121571d9f6087896d.webp"
+        "target": "client/public/news-images/goose-ee0e7328717ec4e2a743.webp"
       }
     ],
     "canonicalUrl": "https://arc.markbarney.net/news/marvintmb-enveda-private-board-reversal",
@@ -21,8 +21,8 @@
       "id": "marvintmb-enveda-private-board-reversal",
       "image": {
         "alt": "MarvinTMB’s cream dog avatar in cyan goggles hits a glowing switch as a golden molecule bursts from a spectrometer above a neon city.",
-        "caption": "Carson Burke’s Kaggle avatar takes the night shift. The plate shows the public place. The private board put MarvinTMB first.",
-        "src": "/news-images/goose-8bf121571d9f6087896d.webp"
+        "caption": "Carson Burke’s Kaggle avatar takes the night shift. The plate shows his final place on the private board.",
+        "src": "/news-images/goose-ee0e7328717ec4e2a743.webp"
       },
       "personIds": [
         "carson-burke"
@@ -133,9 +133,9 @@
   "review": {
     "assets": [
       {
-        "sha256": "8bf121571d9f6087896dc2dc5efb4579352bcf674ad793bb7a9c9f1a6887f77d",
+        "sha256": "ee0e7328717ec4e2a743341bd199a386b05d1a926c21bb9ce5f9b3539a91bf2e",
         "source": "client/public/news-images/marvintmb-enveda-private-board-reversal.webp",
-        "target": "client/public/news-images/goose-8bf121571d9f6087896d.webp"
+        "target": "client/public/news-images/goose-ee0e7328717ec4e2a743.webp"
       }
     ],
     "checks": [
