@@ -351,6 +351,8 @@ describe('official final results and recipient credit', () => {
     ['a nonofficial source', { sourceUrl: 'https://example.com/results' }],
     ['an official-looking subdomain', { sourceUrl: 'https://arcprize.org.example.com/results' }],
     ['an insecure source URL', { sourceUrl: 'http://arcprize.org/competitions/2026' }],
+    ['a provisional icon on a confirmed result', { provisionalMedal: 'gold' }],
+    ['a medal awarded before the board is verified', { status: 'private-preliminary', medal: 'gold' }],
     ['a wrong competition slug', { competitionId: KAGGLE_COMPETITIONS['arc-2'].slug }],
     ['a wrong season', { season: '2025' }],
     ['duplicate credited handles', { creditedHandles: ['credited', 'credited'] }],

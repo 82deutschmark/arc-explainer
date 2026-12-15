@@ -1,5 +1,6 @@
 /**
  * Author: GPT-6 / Codex; GPT-6.1 Sol / Codex; Claude Sonnet 5.5; Claude Opus 5.5; Claude Opus 5.5 Medium
+ * 15-Dec-2026 (GPT-6 / Codex): distinguish preliminary private standings from credited results.
  * Date: 15-December-2026
  * GPT-6 / Codex: version 17 refreshes cards and thumbnails for the final portrait design.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, card back): tierTitle() is the one tier wording for cards and card pages (Expert, Master,
@@ -78,16 +79,24 @@ export const cardRegistrySchema = z.object({
   const keys = registry.snapshots.map(row => `${row.competitionId}:${row.teamId}`);
   if (new Set(keys).size !== keys.length) context.addIssue({ code: 'custom', message: 'Duplicate statistics snapshot' });
 });
-/** A public position, deadline or medal band can never satisfy this explicit final-result contract. */
+const medalSchema = z.enum(['gold', 'silver', 'bronze']);
+/** Private standings have an explicit verification state. A provisional icon cannot credit a career medal. */
 export const finalCardResultSchema = z.object({
   id, season: z.string().regex(/^\d{4}$/), competition, competitionId: z.string(), teamId: z.string().regex(/^\d+$/),
-  status: z.literal('official-final'), rank: z.number().int().positive(), score: z.number().finite().nullable(),
-  medal: z.enum(['gold', 'silver', 'bronze']).nullable(),
+  status: z.enum(['official-final', 'private-preliminary']), rank: z.number().int().positive(), score: z.number().finite().nullable(),
+  medal: medalSchema.nullable(), provisionalMedal: medalSchema.optional(),
   awards: z.array(z.object({ label: z.string().min(1), kind: z.enum(['arc-prize', 'competition-prize']) }).strict()),
   creditedHandles: z.array(z.string()).min(1), confirmedAt: stamp, sourceUrl: z.string().url(), sourceTitle: z.string().min(1),
   supersedesId: id.optional(),
 }).strict().superRefine((result, context) => {
   const url = new URL(result.sourceUrl);
+  if (result.status === 'private-preliminary') {
+    if (result.medal || result.awards.length || !['www.kaggle.com', 'kaggle.com'].includes(url.hostname)
+      || url.pathname.toLowerCase().replace(/\/$/, '') !== '/competitions/' + result.competitionId.toLowerCase() + '/leaderboard')
+      context.addIssue({ code: 'custom', message: 'A preliminary standing needs the Kaggle board and cannot award medals or prizes' });
+  } else if (result.provisionalMedal) {
+    context.addIssue({ code: 'custom', message: 'A final result cannot have a pending medal' });
+  }
   const known = KAGGLE_COMPETITIONS[result.competition];
   const official = new Set(['kaggle.com', 'www.kaggle.com', ...(known?.officialHosts ?? [])]);
   if (known?.slug.startsWith('arc-prize-')) { official.add('arcprize.org'); official.add('www.arcprize.org'); }
@@ -127,7 +136,7 @@ export interface CollectionEntry {
   /** The medal band today's score sits in on the saved board: provisional until the private results. */
   zone: 'gold' | 'silver' | 'bronze' | null;
   sourceUrl?: string; cardUrl?: string; profileUrl: string;
-  members: { handle: string; name: string; personId?: string; cardUrl?: string }[]; status: 'public' | 'final' | 'unavailable';
+  members: { handle: string; name: string; personId?: string; cardUrl?: string }[]; status: 'public' | 'preliminary' | 'final' | 'unavailable';
 }
 /** Positive roster observations, with an explicit uncertain state for stale membership. */
 export interface CollectionTeamHistory {
@@ -138,7 +147,6 @@ export interface CollectionTeamHistory {
 /** Kaggle's own Competitions ladder, lowest first. A competitor's tier earns the card's border and badge. */
 export const KAGGLE_TIERS = ['Novice', 'Contributor', 'Expert', 'Master', 'Grandmaster'] as const;
 export type KaggleTier = typeof KAGGLE_TIERS[number];
-const medalSchema = z.enum(['gold', 'silver', 'bronze']);
 /** One person's Kaggle career as the card back prints it (content/news/careers.json, built from verified evidence). */
 export const careerSchema = z.object({
   // Null for a person with no Kaggle account: there is no profile to link (14-Nov-2026, was "kaggle.com/None").
@@ -219,7 +227,7 @@ export const COLLECTION_SHARE_HEIGHT = 630;
  * collectionShareVersion, so every image address changes with it and browsers and link-preview crawlers refetch.
  * Original art paths are immutable. 2 = the Topps-style 2026 set (30-Oct-2026).
  */
-export const RENDER_VERSION = 17;  // Official final portraits and their career backs.
+export const RENDER_VERSION = 18;  // Distinguish a private lead from an awarded medal.
 /** The lowest Competitions tier a card names: below it a person is simply a competitor. */
 const TITLED_FROM = KAGGLE_TIERS.indexOf('Expert');
 /**
@@ -247,7 +255,7 @@ const standingDate = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: 'n
 export function collectionStandingLabel(entry: Pick<CollectionEntry, 'status' | 'observedAt'>): string {
   if (entry.status === 'unavailable') return 'Standings at Kaggle';
   // Card faces print this label and their lint bans the word "public": a dated reading that is not final is a snapshot.
-  const basis = entry.status === 'final' ? 'Final result' : 'Snapshot';
+  const basis = entry.status === 'final' ? 'Final result' : entry.status === 'preliminary' ? 'Preliminary' : 'Snapshot';
   const time = Date.parse(entry.observedAt ?? '');
   return Number.isFinite(time) ? `${basis} · ${standingDate.format(time)} UTC` : basis;
 }

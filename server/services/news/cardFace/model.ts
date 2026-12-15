@@ -1,5 +1,6 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); Claude Sonnet 5.5 Medium; Claude Opus 5.5; Claude Opus 5.5 Medium
+ * 15-Dec-2026 (GPT-6 / Codex): distinguish preliminary private standings from credited results.
  * Date: 27-Nov-2026
  * 27-Nov-2026 (Claude Opus 5.5 Medium): tier words come from the shared tierTitle() ("EXPERT", "GRANDMASTER", never "KAGGLE
  *          EXPERT"; Novice and Contributor print no tier word, so the front says COMPETITOR); each contest also carries the
@@ -53,6 +54,7 @@ export interface ContestVM {
   /** The team or entry context printed below the competition name. */
   entryLine: string | null;
   standingLabel: string | null;
+  provisionalMedal: 'gold' | 'silver' | 'bronze' | null;
 }
 export interface MedalsVM { gold: number; silver: number; bronze: number }
 export interface CareerRowVM { name: string; place: string; of: string; top: string; medal: 'gold' | 'silver' | 'bronze' | null; team: string | null; year: number | null }
@@ -143,7 +145,7 @@ export function viewModel(card: any, opts: { tierOverride?: string | null; names
     short: c.shortName ?? c.name, full, team: teamName, size, teamName: teamName ?? c.teamName ?? null, closesAt: c.closesAt ?? null,
     tag: String(full || c.shortName || '').replace(/\s+[-\u2013\u2014]\s+/g, ' \u00b7 '), solo,
     entryLine: family === 'team' ? (c.standingLabel ?? null) : c.status === 'observed' ? 'TEAM · SEE KAGGLE' : solo ? 'SOLO ENTRY' : teamName,
-    standingLabel: c.standingLabel ?? null,
+    standingLabel: c.standingLabel ?? null, provisionalMedal: c.status === 'preliminary' ? c.zone ?? null : null,
     rank: hash(c.rank), peak: hash(c.peakRank), score: typeof c.score === 'number' ? String(c.score) : null,
     subs: typeof c.submissions === 'number' ? num(c.submissions) : null, status: c.status,
   }; });

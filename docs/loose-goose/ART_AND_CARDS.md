@@ -6,7 +6,7 @@ Author: Claude Sonnet 5.5 Medium · 31 October 2026 · from [ART_DESK.md](../new
 
 ## Final portraits
 
-Updated by GPT-6 / Codex on 15 December 2026. In `server/services/news/cardFace`, `render.ts` selects `finalPortrait.ts` for a competitor with a full portrait and a single ranked final result. First place earns the gold frame, laurels and CHAMPION line. The entered spelling leads only when a solo team name matches the account handle. Other entrants keep their own identity. The reverse shows the final standing separately from the profile’s medal ledger and uses the registered second picture when present.
+Updated by GPT-6 / Codex on 15 December 2026. In `server/services/news/cardFace`, `render.ts` selects `finalPortrait.ts` for a competitor with a full portrait and a single ranked final result. A first place on a preliminary private board shows the rank and pending medal beside the confirmed career tally. Only verified first place earns the CHAMPION line. A new result supersedes the previous record by ID. The entered spelling leads only when a solo team name matches the account handle. Other entrants keep their own identity. The reverse shows the final standing separately from the profile’s medal ledger and uses the registered second picture when present.
 
 Render both faces using the actual collection and inspect at phone size. Check the position, name, tier, credited medals and unoccluded portrait. Live leads and the closing clock never award a championship.
 

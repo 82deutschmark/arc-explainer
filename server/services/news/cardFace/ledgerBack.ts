@@ -1,5 +1,6 @@
 /**
  * Author: GPT-6 / Codex; Claude Sonnet 5.5 Medium; Claude Opus 5.5; Claude Opus 5.5 Medium
+ * 15-Dec-2026 (GPT-6 / Codex): distinguish preliminary private standings from credited results.
  * Date: 15-Dec-2026
  * GPT-6 / Codex: match single-event winner frames to the front without replacing career medal counts.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): redrawn for density after the Boss marked Franzen's reverse down for spacing,
@@ -84,7 +85,8 @@ async function header(vm: VM, ink: string): Promise<Header> {
   const medals = vm.medals, overall = vm.overall;
   const stats = !!(medals || overall || vm.tierLine);
   // Only a credited first place can replace the generic competitor label. Keep any earned tier.
-  const title = vm.tierWord ?? (portraitResult(vm)?.champion ? 'CHAMPION' : 'COMPETITOR');
+  const result = portraitResult(vm);
+  const title = vm.tierWord ?? (result?.champion ? 'CHAMPION' : 'COMPETITOR');
   const handle = vm.handlePlatform === 'kaggle' ? vm.handle : vm.handleLine;
   const line1 = [stats ? null : 'Competitor', handle, vm.joined ? `On Kaggle since ${vm.joined}` : null].filter(Boolean).join('  ·  ');
   const line2 = [vm.organisation, shortPlace(vm.location)].filter(Boolean).join('  ·  ');
@@ -122,7 +124,12 @@ async function header(vm: VM, ink: string): Promise<Header> {
       ...(['gold', 'silver', 'bronze'] as const).map(colour =>
         box({ alignItems: 'center', gap: 7 }, coin(MEDAL[colour], coinD), mono(num(medals[colour]), countSize))))
       : null;
-    statsRow = box({ height: STATS_H, flexShrink: 0, alignItems: 'center' }, coins, tierBlock);
+    const pending = result?.pending;
+    const pendingBlock = pending && !overall && !vm.tierWord ? box({ width: tierW, height: STATS_H, flexDirection: 'column',
+      justifyContent: 'center', paddingLeft: 24, borderLeft: '2px solid ' + RULE },
+      bebas('+1 ' + pending.toUpperCase(), 49, ink),
+      cond('Pending verification', 23, MUTED, 700, { marginTop: 3 })) : null;
+    statsRow = box({ height: STATS_H, flexShrink: 0, alignItems: 'center' }, coins, pendingBlock ?? tierBlock);
   }
   const height = plateH + (stats ? STATS_H : 0) + 2 * BORDER;
   return { node: box({ ...panel, width: COL, height }, plate, statsRow), height };
@@ -195,7 +202,7 @@ async function standingWide(row: StandingRow, ink: string, dated: boolean): Prom
     rank.node);
 }
 
-async function standingsPanel(rows: StandingRow[], ink: string): Promise<Header | null> {
+async function standingsPanel(rows: StandingRow[], ink: string, preliminary: boolean): Promise<Header | null> {
   if (!rows.length) return null;
   // One date in the bar when every ranked reading shares it; otherwise each ranked tile carries its own. An ENTERED tile
   // has no reading to date. With no ranked reading at all the bar says where the standings are (Kaggle's board).
@@ -208,7 +215,7 @@ async function standingsPanel(rows: StandingRow[], ink: string): Promise<Header 
   const tileH = rows.length === 1 ? (dated ? TILE_H + 8 : TILE_H - 8) : dated ? TILE_DATED_H : TILE_H;
   const height = BAR_H + tileH + 2 * BORDER;
   return { height, node: box({ ...panel, width: COL, height, overflow: 'hidden' },
-    titleBar('STANDINGS', ink, shared),
+    titleBar(preliminary ? 'PRIVATE LEADERBOARD' : 'STANDINGS', ink, shared),
     box({ height: tileH, flexShrink: 0 }, ...tiles)) };
 }
 
@@ -238,12 +245,13 @@ async function medalRow(row: MedalCareerRow, rowH: number, index: number): Promi
 }
 
 export async function ledgerNode({ vm, bm, second, blank }: LedgerInput): Promise<Node> {
-  const winner = portraitResult(vm)?.champion;
+  const result = portraitResult(vm);
+  const winner = result?.first;
   const ink = winner ? '#152141' : INK1[vm.T.key] ?? INK1.none;
   const head = await header(vm, ink);
   // Rank-only strips: a ranked reading, or an entry in a contest still open (it reads ENTERED until the board has it).
   const shown = bm.standings.filter(row => row.rank || (row.open && row.team)).slice(0, 3);
-  const stand = await standingsPanel(shown, ink);
+  const stand = await standingsPanel(shown, ink, !!result?.preliminary);
 
   // ---- the row budget: everything below the standings, less the picture window's minimum when there is a picture ----
   const top = MARGIN + head.height + GAP + (stand ? stand.height + GAP : 0);
@@ -260,7 +268,7 @@ export async function ledgerNode({ vm, bm, second, blank }: LedgerInput): Promis
   const sheetTop = BOTTOM - sheetH;
   const lines = await Promise.all(rows.slice(0, visible).map((row, index) => medalRow(row, rowH, index)));
   const sheet = career && sheetH > 2 * BORDER ? at(MARGIN, sheetTop, COL, sheetH, { ...panel, overflow: 'hidden' },
-    rows.length ? titleBar('CAREER MEDALS', ink) : null,
+    rows.length ? titleBar(result?.pending ? 'CONFIRMED MEDALS' : 'CAREER MEDALS', ink) : null,
     ...lines,
     note ? box({ height: NOTE_H, flexShrink: 0, alignItems: 'center', paddingLeft: INSET, background: PAPER, borderTop: lines.length ? 'none' : `1px solid ${RULE}` },
       cond('More medal finishes on Kaggle', 21, INK, 700)) : null) : null;

@@ -1,5 +1,6 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); Claude Sonnet 5.5 Low; Claude Opus 5.5; Claude Opus 5.5 Medium
+ * 15-Dec-2026 (GPT-6 / Codex): distinguish preliminary private standings from credited results.
  * Date: 27-Nov-2026
  * 27-Nov-2026 (Claude Opus 5.5 Medium): each contest also carries teamName, kept for a solo entry, for the reverse's standings.
  * 14-Nov-2026 (Claude Opus 5.5, card faces): the publisher printed on every card is the paper's current name (NEWS_BRAND);
@@ -299,7 +300,7 @@ function contestFor(ctx: Context, card: CollectionCard, entry: CollectionEntry, 
     fieldSize: null as number | null, fieldSizeHint: entry.fieldSize != null ? { teams: entry.fieldSize, at: null, gapMinutes: null } : null,
     zone: entry.zone, score: entry.score, submissions: entry.submissions,
     asOf: stamp, asOfDate: stamp ? localDay(stamp, set.timeZone) : null,
-    status: entry.status === 'final' ? 'final' : entry.status === 'unavailable' ? 'observed' : 'live',
+    status: entry.status === 'unavailable' ? 'observed' : entry.status === 'public' ? 'live' : entry.status,
     standingLabel: collectionStandingLabel(entry),
     closesAt: KAGGLE_COMPETITIONS[entry.competition]?.closeAt ?? null,
     url: `https://www.kaggle.com/competitions/${slug}/leaderboard`, roster,

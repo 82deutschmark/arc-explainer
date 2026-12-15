@@ -1,5 +1,6 @@
 /**
  * Author: GPT-6.1 Terra / Codex (reasoning effort not exposed); GPT-6 / Codex; GPT-6.1 Sol / Codex; Claude Sonnet 5.5; Claude Opus 5.5
+ * 15-Dec-2026 (GPT-6 / Codex): distinguish preliminary private standings from credited results.
  * Date: 27-November-2026
  * 27-Nov-2026 (Claude Opus 5.5 Medium): each card carries its registry issuedAt, so a story can show the newest first.
  * 27-Nov-2026 (GPT-6.2 Sol / Codex): keep newer verified Kaggle profile readings across wiki exports.
@@ -263,12 +264,13 @@ export function buildNewsCollection(source: CardRegistry, index: NewsIndex, resu
         score: result ? result.score : snapshot?.score ?? null, submissions: result ? null : snapshot?.submissions ?? null,
         fieldSize: result ? null : boardNear(board, ref.competition, snapshot?.observedAt ?? null)?.teams ?? null,
         peakRank: (() => { const peak = board?.peaks[`${ref.competition}:${ref.teamId}`]?.rank; const now = result?.rank ?? snapshot?.rank; return peak != null && now != null && peak < now ? peak : null; })(),
-        zone: result ? null : zoneOf(snapshot?.score ?? null, boardNear(board, ref.competition, snapshot?.observedAt ?? null)),
+        zone: result ? result.provisionalMedal ?? null : zoneOf(snapshot?.score ?? null, boardNear(board, ref.competition, snapshot?.observedAt ?? null)),
         sourceUrl: result?.sourceUrl ?? snapshot?.sourceUrl ?? rosterObservation?.sourceUrl ?? `https://www.kaggle.com/competitions/${encodeURIComponent(ref.competitionId)}/leaderboard?teamId=${encodeURIComponent(ref.teamId)}`,
         ...(cardUrl ? { cardUrl } : {}),
         profileUrl: notebooks.get(teamKey(ref)) ?? result?.sourceUrl ?? snapshot?.sourceUrl ?? rosterObservation?.sourceUrl
           ?? `https://www.kaggle.com/competitions/${encodeURIComponent(ref.competitionId)}/leaderboard`,
-        status: result ? 'final' as const : snapshot ? 'public' as const : 'unavailable' as const,
+        status: result?.status === 'private-preliminary' ? 'preliminary' as const
+          : result ? 'final' as const : snapshot ? 'public' as const : 'unavailable' as const,
         members: roster.map(handle => {
           const owner = byHandle.get(handle.toLowerCase());
           const cardUrl = owner && personCard(definition.season, owner.id, definition.setId);

@@ -41,13 +41,18 @@ const cardById = (id: string) => collection.cards.find(card => card.id === id)!;
 
 describe('single-event portrait results', () => {
   const person = cardById('person-carson-burke-enveda-casmi26-molecule-id-mass-spectra-2026');
-  it('prints the winning handle, personal name and final place on the actual portrait', async () => {
+  it('shows a preliminary private gold separately from the credited gold', async () => {
     const words = textOf(await cardFaceNode(person, collection));
-    expect(words).toEqual(expect.arrayContaining(['ENVEDA CASMI 2026', 'CHAMPION', 'MarvinTMB', 'CARSON BURKE', '#1']));
+    expect(words).toEqual(expect.arrayContaining(['ENVEDA CASMI 2026', 'PRIVATE LEADERBOARD', 'GOLD PENDING', 'MarvinTMB', 'CARSON BURKE', '#1']));
     expect(words).not.toContain('COMPETITOR');
+    expect(words.join(' ')).not.toMatch(/CHAMPION|FINAL/);
     expect(words.join(' ')).not.toContain('MASS SPECTRA');
     const { model } = cardFaceModel(person, collection);
-    expect(textOf(await backNode(model))).toEqual(expect.arrayContaining(['Kaggriculture', '#13', '#1']));
+    expect(model.medals.gold).toBe(1);
+    expect(textOf(await backNode(model))).toEqual(expect.arrayContaining(['Kaggriculture', '#13', '#1', '+1 GOLD', 'Pending verification']));
+    const [entry] = model.contests;
+    expect(portraitResult(viewModel({ ...model, contests: [{ ...entry, status: 'final' }] })))
+      .toMatchObject({ champion: true, preliminary: false, pending: null });
   });
 
   it('never promotes a public lead, an ambiguous event or a career medal to a win', () => {

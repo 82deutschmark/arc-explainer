@@ -1,3 +1,7 @@
+### Version 9.164.73 · December 15, 2026
+
+- The Loose Goose distinguishes a pending medal on the private leaderboard from one already credited to a Kaggle profile. MarvinTMB’s card shows his confirmed Kaggriculture gold and the pending Enveda gold together. GPT-6 / Codex.
+
 ### Version 9.164.72 · December 15, 2026
 
 - The Loose Goose gives single-event final portraits a prominent rank and reserves championship laurels for first place. MarvinTMB’s reverse separates the Enveda win from his earlier Kaggriculture gold. Checked both faces and the news test suite. GPT-6 / Codex.

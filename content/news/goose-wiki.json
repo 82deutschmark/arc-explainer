@@ -12696,7 +12696,7 @@
       "teamId": "17016393"
     }
   ],
-  "fingerprint": "098e91d78817f5236a71a46731217761c702b546ebcb15dd9b0d4d7fc8821c9c",
+  "fingerprint": "85943d563ed2c386f54820cd76fb36c3ac121379f4c5ca719a1300df0eb05edd",
   "people": [
     {
       "accounts": [
@@ -27102,6 +27102,26 @@
       "sourceTitle": "Enveda CASMI 2026 private leaderboard and completed Kaggle result",
       "sourceUrl": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard",
       "status": "official-final",
+      "teamId": "17016393"
+    },
+    {
+      "awards": [],
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+      "confirmedAt": "2026-12-15T18:50:59+00:00",
+      "creditedHandles": [
+        "marvintmb"
+      ],
+      "id": "carson-burke-enveda-private",
+      "medal": null,
+      "provisionalMedal": "gold",
+      "rank": 1,
+      "score": 0.509,
+      "season": "2026",
+      "sourceTitle": "Enveda private standings, preliminary pending verification",
+      "sourceUrl": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard",
+      "status": "private-preliminary",
+      "supersedesId": "carson-burke-enveda-final",
       "teamId": "17016393"
     }
   ],

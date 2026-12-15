@@ -1,21 +1,21 @@
 {
   "commissionedBy": "mark-barney",
   "competition": "enveda-casmi26-molecule-id-mass-spectra",
-  "dek": "Carson Burke won Enveda’s molecule hunt without reading or writing a line of code, by his own account. His biggest fight was with the scoreboard.",
+  "dek": "Carson Burke tops Enveda’s private leaderboard. He says he never read or wrote a line of code. His toughest opponent was an earlier version of his own entry.",
   "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
   "generatedBy": "gpt-6-codex",
   "headline": "MarvinTMB is king of the spectrum",
   "id": "marvintmb-enveda-private-board-reversal",
   "image": {
     "alt": "MarvinTMB’s cream dog avatar hits a glowing switch as a golden molecule bursts from a spectrometer. The nameplate reads “#1 MarvinTMB, private leaderboard.”",
-    "caption": "Carson Burke’s Kaggle avatar takes the night shift. MarvinTMB finished first on Enveda’s private leaderboard.",
+    "caption": "Carson Burke’s Kaggle avatar takes the night shift. MarvinTMB is first on Enveda’s preliminary private leaderboard.",
     "src": "/news-images/goose-1f1edb66374eaa0aaffe.webp"
   },
   "personIds": [
     "carson-burke"
   ],
   "publishedAt": "2026-12-15T18:01:41Z",
-  "revisedAt": "2026-12-15T18:42:30+00:00",
+  "revisedAt": "2026-12-15T18:52:31+00:00",
   "sections": [
     {
       "sourceIds": [
@@ -23,9 +23,11 @@
         "essay",
         "public",
         "private",
-        "profile"
+        "profile",
+        "result",
+        "farm"
       ],
-      "text": "The king of the spectrum spent the last day of Enveda staring up at a couple of thousand rivals. Even the notebooks you could pick up for free on Kaggle were beating him.\n\n“I was actually quite upset near the end,” Carson Burke wrote after the finish.\n\nThen Kaggle lit up the private board. There at the very top, all alone, was the little curly dog in his profile picture. MarvinTMB had won."
+      "text": "The king of the spectrum spent the last day of Enveda staring up at a couple of thousand rivals. Even the notebooks you could pick up for free on Kaggle were beating him.\n\n“I was actually quite upset near the end,” Carson Burke wrote after the finish.\n\nThen Kaggle lit up the private board. There at the very top, all alone, was the little curly dog in his profile picture. MarvinTMB was first.\n\nThere’s a gold medal beside the dog on Enveda’s board. Burke already has one from Kaggriculture, where he taught a farming agent to play against its younger selves. Kaggle is still verifying Enveda’s results. If the lead holds, that’s gold number two."
     },
     {
       "heading": "Two puzzles at the lab bench",
@@ -77,10 +79,10 @@
       "url": "https://arc.markbarney.net/news/boards/enveda-casmi26-molecule-id-mass-spectra-2026-12-15T1759Z"
     },
     {
-      "accessedAt": "2026-12-15T18:00:49Z",
+      "accessedAt": "2026-12-15T18:50:59+00:00",
       "id": "result",
-      "title": "Kaggle · Enveda CASMI 2026 standings",
-      "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/leaderboard"
+      "title": "Kaggle · Enveda private leaderboard and verification notice",
+      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
     },
     {
       "accessedAt": "2026-12-15T18:00:49Z",
@@ -95,16 +97,22 @@
       "url": "https://carsonburke.com/writing/casmi-2026"
     },
     {
-      "accessedAt": "2026-12-15T18:00:49Z",
+      "accessedAt": "2026-12-15T18:50:59+00:00",
       "id": "profile",
-      "title": "MarvinTMB on Kaggle",
-      "url": "https://www.kaggle.com/marvintmb"
+      "title": "Kaggle · MarvinTMB’s completed competitions and medals",
+      "url": "https://www.kaggle.com/marvintmb/competitions"
     },
     {
       "accessedAt": "2026-12-15T18:00:49Z",
       "id": "task",
       "title": "Enveda · How the molecular predictions scored",
       "url": "https://www.kaggle.com/competitions/enveda-casmi26-molecule-id-mass-spectra/overview/evaluation"
+    },
+    {
+      "accessedAt": "2026-12-15T18:50:59+00:00",
+      "id": "farm",
+      "title": "MarvinTMB on training his Kaggriculture agent",
+      "url": "https://www.kaggle.com/competitions/kaggriculture/writeups/a-good-league-is-all-you-need"
     }
   ],
   "verifiedProseNames": [
