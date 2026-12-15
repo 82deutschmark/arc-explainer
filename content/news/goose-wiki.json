@@ -563,6 +563,40 @@
       ],
       "tier": null
     },
+    "carson-burke": {
+      "checkedAt": "2026-12-15T18:13:33.388472+00:00",
+      "joinedYear": 2025,
+      "location": null,
+      "medals": {
+        "bronze": 0,
+        "gold": 1,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/marvintmb",
+      "rank": null,
+      "rows": [
+        {
+          "competition": "Enveda CASMI 2026",
+          "competitionUrl": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+          "fieldSize": 7424,
+          "medal": null,
+          "rank": 1,
+          "team": "MarvinTMB",
+          "year": 2026
+        },
+        {
+          "competition": "Kaggriculture",
+          "competitionUrl": "https://www.kaggle.com/competitions/kaggriculture",
+          "fieldSize": 10148,
+          "medal": "gold",
+          "rank": 13,
+          "team": null,
+          "year": 2026
+        }
+      ],
+      "tier": "Contributor"
+    },
     "chan-kha-vu": {
       "checkedAt": "2026-10-31T17:24:05Z",
       "joinedYear": 2018,
@@ -12661,7 +12695,7 @@
       "teamId": "17016393"
     }
   ],
-  "fingerprint": "ca9f42f8c2b674ac2dfd7bd8e9fe7cc8f290075227b11f858205d838a7f4d3d3",
+  "fingerprint": "50a22444566e691fd5f2c175a08f5fea78659b89010c7c327be6b4fa0c3bdd96",
   "people": [
     {
       "accounts": [
@@ -26952,6 +26986,7 @@
         "artNotes": [
           "Approval and scene conditions: wiki/artwork/asset-cc4290817728a86a118c.md"
         ],
+        "biography": "Carson Burke took gold in Kaggriculture, training a farming agent to play against earlier versions of itself. In his next completed contest, the Vancouver software engineer took MarvinTMB from 2,453rd on the public board to first in Enveda’s molecule hunt.",
         "description": "Carson Burke competes as MarvinTMB. His site links his Kaggle account and his Enveda solution. His cream dog avatar appears on both.",
         "entries": [],
         "id": "person-carson-burke-enveda-casmi26-molecule-id-mass-spectra-2026",
@@ -27042,6 +27077,24 @@
       "sourceUrl": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
       "status": "official-final",
       "teamId": "15499660"
+    },
+    {
+      "awards": [],
+      "competition": "enveda-casmi26-molecule-id-mass-spectra",
+      "competitionId": "enveda-casmi26-molecule-id-mass-spectra",
+      "confirmedAt": "2026-12-15T18:13:33.388472+00:00",
+      "creditedHandles": [
+        "marvintmb"
+      ],
+      "id": "carson-burke-enveda-final",
+      "medal": null,
+      "rank": 1,
+      "score": 0.509,
+      "season": "2026",
+      "sourceTitle": "Enveda CASMI 2026 private leaderboard and completed Kaggle result",
+      "sourceUrl": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard",
+      "status": "official-final",
+      "teamId": "17016393"
     }
   ],
   "series": {
