@@ -1,0 +1,124 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-a521d88e47453917505e"
+    ],
+    "assets": [
+      {
+        "sha256": "a521d88e47453917505e38e14aa460e2f2b4edb20e28774648b1fce4225a3089",
+        "source": "client/public/news-images/chen-frieder-arc-repeat-runs.webp",
+        "target": "client/public/news-images/goose-a521d88e47453917505e.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/chen-frieder-arc-repeat-runs",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "arc-3",
+      "dek": "The Fields Model team’s reruns put a price on declaring an upgrade from a single trip up the board.",
+      "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
+      "generatedBy": "gpt-6-codex",
+      "headline": "Chen hits replay and the score jumps",
+      "id": "chen-frieder-arc-repeat-runs",
+      "image": {
+        "alt": "Yi-Chia Chen presses a brass replay button beneath three screens showing different paths through the same tile maze. Two rabbits sit beside a twin-fan graphics card.",
+        "caption": "Chen hits replay in the Goose’s illustration of the same notebook taking different paths through the games.",
+        "src": "/news-images/goose-a521d88e47453917505e.webp"
+      },
+      "personIds": [
+        "yi-chia-chen"
+      ],
+      "publishedAt": "2026-12-16T23:00:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "runs",
+            "fields"
+          ],
+          "text": "Yi-Chia Chen sends the same notebook back into the ARC-AGI-3 games. Chen and Simon Frieder put the runs side by side in their revised paper. Same notebook. Almost six points of daylight. On this evidence, a one-run win is a lousy way to crown an upgrade."
+        },
+        {
+          "heading": "Let the games run again",
+          "sourceIds": [
+            "runs",
+            "games",
+            "chen-reply"
+          ],
+          "text": "The notebook gives each game a player that can write code, try moves and keep files on what it learns. When a game stalls, a second agent can read those files and send advice back. The player still has to make the moves. ARC-AGI-3 pays for finishing levels and making efficient use of actions. Finding the rule and finding a short route through it both count.\n\nChen and Frieder put a fancier build through the games too. It had tools for games with a moving camera and a late switch to weights tuned by reinforcement learning. It averaged less than a point more than the original, a sliver beside the spread from running the original again.\n\nARC-AGI-3 public scores · Chen and Frieder’s 9 December 2026 revision\nOriginal · 3 runs · Mean 74.55 · Range 71.07–77.01\nMore tools, late weight switch · 2 runs · Mean 75.32 · Range 75.20–75.44\n\nOne catch in the scorebook: Chen had already told a Kaggle reader that several things changed together, so the public scores give no clean verdict on the weight switch alone."
+        },
+        {
+          "heading": "Make the upgrade earn it",
+          "sourceIds": [
+            "results",
+            "fields",
+            "career"
+          ],
+          "text": "Chen already had a Kaggle gold from Eedi’s contest on spotting students’ maths misconceptions. Fields Model won the ARC-AGI-2 Grand Prize and took second on the final ARC-AGI-3 board. That finish is in the books. The argument over which changes improved the game player is still on the bench.\n\nWhat happens when the next upgrade has to beat the old notebook more than once?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+          "id": "runs",
+          "title": "Chen and Frieder, revised report, Table 2",
+          "url": "https://arxiv.org/html/2612.07885v2#S2.T2"
+        },
+        {
+          "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+          "id": "games",
+          "title": "Chen and Frieder, the ARC-AGI-3 game player and reviewer",
+          "url": "https://arxiv.org/html/2612.07885v2#S5"
+        },
+        {
+          "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+          "id": "results",
+          "title": "ARC Prize Foundation, official results and analysis",
+          "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+        },
+        {
+          "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+          "id": "fields",
+          "title": "Fields Model Initiative, ARC Prize results and authorship",
+          "url": "https://fieldsmodel.org/arc-prize-2026"
+        },
+        {
+          "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+          "id": "career",
+          "title": "Yi-Chia Chen’s Kaggle competition record",
+          "url": "https://www.kaggle.com/threerabbits/competitions"
+        },
+        {
+          "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+          "id": "chen-reply",
+          "title": "Chen’s Kaggle reply on the late weight switch",
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/755795#3550054"
+        }
+      ],
+      "verifiedProseNames": [
+        "Simon Frieder"
+      ]
+    },
+    "storyId": "chen-frieder-arc-repeat-runs",
+    "storySha256": "9692e81892a1ac8fb7890d9b28a51721b422ecd02a5a86535eb6a79142003fd3",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "a521d88e47453917505e38e14aa460e2f2b4edb20e28774648b1fce4225a3089",
+        "source": "client/public/news-images/chen-frieder-arc-repeat-runs.webp",
+        "target": "client/public/news-images/goose-a521d88e47453917505e.webp"
+      }
+    ],
+    "checks": [
+      "art-continuity",
+      "art-reuse",
+      "copy",
+      "facts",
+      "identity-and-roster"
+    ],
+    "notes": "art-continuity: Reviewed full PNG and final 343px WebP proof. Natural adult eyes and face, dark fringe and teal-brass circuit seams match the card. Gray lop and white-blazed upright rabbit match the photo. Western ink and halftone, finger presses the brass replay button, three cyan screens show different routes and both GPU fans are visible. No cape, legibility problem or accidental lettering. Standalone rerun scores carry no place.\n\nart-reuse: Fresh built-in image made from the reviewed ARC-AGI-3 person card and the verified owner’s rabbit reference. Artwork catalog registration matches final WebP bytes.\n\ncopy: Applied persona filing list. Action first, separate deck, explicit verdict, single caveat, forward closing question, no banned terms or invented dialogue. Checked distinct headline against the week’s feed and clean prose against exact sources.\n\nfacts: Table 2 v2 and the ARC-AGI-3 harness section checked against the prose and all run figures. Checked Chen’s Kaggle reply and the different public and official private outcomes. Historical Eedi gold supported by the previously verified career. Official finals remain distinct from credited medals.\n\nidentity-and-roster: Yi-Chia Chen is the listed ARC-AGI-3 entry’s sole Kaggle account, threerabbits. Simon Frieder is the paper coauthor and is credited in prose. He has no verified competitor record for this entry.",
+    "reviewedAt": "2026-12-16T18:11:21+00:00",
+    "reviewedBy": "GPT-6 / Codex",
+    "storySha256": "9692e81892a1ac8fb7890d9b28a51721b422ecd02a5a86535eb6a79142003fd3"
+  }
+}

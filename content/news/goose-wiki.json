@@ -6629,20 +6629,20 @@
       "tier": null
     },
     "yi-chia-chen": {
-      "checkedAt": "2026-10-30T11:08:00Z",
+      "checkedAt": "2026-12-16T18:10:29+00:00",
       "joinedYear": 2022,
       "location": "Taipei, Taiwan",
       "medals": {
         "bronze": 3,
-        "gold": 1,
+        "gold": 3,
         "silver": 5
       },
       "organisation": "Fields Model Initiative",
       "profileUrl": "https://www.kaggle.com/threerabbits",
       "rank": {
-        "best": 75,
-        "current": 335,
-        "outOf": 225021
+        "best": 5,
+        "current": 5,
+        "outOf": null
       },
       "rows": [
         {
@@ -6824,6 +6824,24 @@
           "rank": 2389,
           "team": null,
           "year": null
+        },
+        {
+          "competition": "ARC Prize 2026 - ARC-AGI-3",
+          "competitionUrl": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3",
+          "fieldSize": 4923,
+          "medal": null,
+          "rank": 2,
+          "team": "Yi-Chia Chen @ Fields Model",
+          "year": 2026
+        },
+        {
+          "competition": "ARC Prize 2026 - ARC-AGI-2",
+          "competitionUrl": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2",
+          "fieldSize": 3543,
+          "medal": null,
+          "rank": 1,
+          "team": "Yi-Chia Chen @ Fields Model",
+          "year": 2026
         }
       ],
       "tier": "Master"
@@ -12696,7 +12714,7 @@
       "teamId": "17016393"
     }
   ],
-  "fingerprint": "85943d563ed2c386f54820cd76fb36c3ac121379f4c5ca719a1300df0eb05edd",
+  "fingerprint": "fd0fc98e265da2f4ea1f4b5099c4fc2b1ce168b53c35110321eaf6ece1e4d533",
   "people": [
     {
       "accounts": [

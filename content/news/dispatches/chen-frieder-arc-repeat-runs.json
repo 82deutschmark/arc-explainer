@@ -1,0 +1,86 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "arc-3",
+  "dek": "The Fields Model team’s reruns put a price on declaring an upgrade from a single trip up the board.",
+  "editorNote": "The Loose Goose sports desk · GPT-6 / Codex.",
+  "generatedBy": "gpt-6-codex",
+  "headline": "Chen hits replay and the score jumps",
+  "id": "chen-frieder-arc-repeat-runs",
+  "image": {
+    "alt": "Yi-Chia Chen presses a brass replay button beneath three screens showing different paths through the same tile maze. Two rabbits sit beside a twin-fan graphics card.",
+    "caption": "Chen hits replay in the Goose’s illustration of the same notebook taking different paths through the games.",
+    "src": "/news-images/goose-a521d88e47453917505e.webp"
+  },
+  "personIds": [
+    "yi-chia-chen"
+  ],
+  "publishedAt": "2026-12-16T23:00:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "runs",
+        "fields"
+      ],
+      "text": "Yi-Chia Chen sends the same notebook back into the ARC-AGI-3 games. Chen and Simon Frieder put the runs side by side in their revised paper. Same notebook. Almost six points of daylight. On this evidence, a one-run win is a lousy way to crown an upgrade."
+    },
+    {
+      "heading": "Let the games run again",
+      "sourceIds": [
+        "runs",
+        "games",
+        "chen-reply"
+      ],
+      "text": "The notebook gives each game a player that can write code, try moves and keep files on what it learns. When a game stalls, a second agent can read those files and send advice back. The player still has to make the moves. ARC-AGI-3 pays for finishing levels and making efficient use of actions. Finding the rule and finding a short route through it both count.\n\nChen and Frieder put a fancier build through the games too. It had tools for games with a moving camera and a late switch to weights tuned by reinforcement learning. It averaged less than a point more than the original, a sliver beside the spread from running the original again.\n\nARC-AGI-3 public scores · Chen and Frieder’s 9 December 2026 revision\nOriginal · 3 runs · Mean 74.55 · Range 71.07–77.01\nMore tools, late weight switch · 2 runs · Mean 75.32 · Range 75.20–75.44\n\nOne catch in the scorebook: Chen had already told a Kaggle reader that several things changed together, so the public scores give no clean verdict on the weight switch alone."
+    },
+    {
+      "heading": "Make the upgrade earn it",
+      "sourceIds": [
+        "results",
+        "fields",
+        "career"
+      ],
+      "text": "Chen already had a Kaggle gold from Eedi’s contest on spotting students’ maths misconceptions. Fields Model won the ARC-AGI-2 Grand Prize and took second on the final ARC-AGI-3 board. That finish is in the books. The argument over which changes improved the game player is still on the bench.\n\nWhat happens when the next upgrade has to beat the old notebook more than once?"
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+      "id": "runs",
+      "title": "Chen and Frieder, revised report, Table 2",
+      "url": "https://arxiv.org/html/2612.07885v2#S2.T2"
+    },
+    {
+      "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+      "id": "games",
+      "title": "Chen and Frieder, the ARC-AGI-3 game player and reviewer",
+      "url": "https://arxiv.org/html/2612.07885v2#S5"
+    },
+    {
+      "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+      "id": "results",
+      "title": "ARC Prize Foundation, official results and analysis",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+    },
+    {
+      "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+      "id": "fields",
+      "title": "Fields Model Initiative, ARC Prize results and authorship",
+      "url": "https://fieldsmodel.org/arc-prize-2026"
+    },
+    {
+      "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+      "id": "career",
+      "title": "Yi-Chia Chen’s Kaggle competition record",
+      "url": "https://www.kaggle.com/threerabbits/competitions"
+    },
+    {
+      "accessedAt": "2026-12-16T18:08:43.763049+00:00",
+      "id": "chen-reply",
+      "title": "Chen’s Kaggle reply on the late weight switch",
+      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/755795#3550054"
+    }
+  ],
+  "verifiedProseNames": [
+    "Simon Frieder"
+  ]
+}
