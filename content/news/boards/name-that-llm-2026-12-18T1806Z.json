@@ -1,0 +1,106 @@
+{
+  "id": "name-that-llm-2026-12-18T1806Z",
+  "competition": "name-that-llm",
+  "board": "public",
+  "observedAt": "2026-12-18T18:06:26Z",
+  "savedAt": "2026-12-18T18:12:30+00:00",
+  "source": "https://www.kaggle.com/competitions/name-that-llm/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/2026-12-18-name-that-llm-export/name-that-llm.zip",
+    "sha256": "e5fc945c29a2bc387cf9d9f69257262a9c6e51654102f9e7811cf9d709ca6bbb"
+  },
+  "covers": "Public top eleven, including the tenth cash-prize boundary.",
+  "doesNotCover": "Private leaderboard or final awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "UC Berkeley",
+      "teamId": "17144027",
+      "score": "0.842",
+      "entries": 212
+    },
+    {
+      "place": 2,
+      "team": "NguyenThanhNhan",
+      "teamId": "17167595",
+      "score": "0.841",
+      "entries": 29
+    },
+    {
+      "place": 3,
+      "team": "My Name Is... Gemini 3.7?",
+      "teamId": "17330972",
+      "score": "0.833",
+      "entries": 262
+    },
+    {
+      "place": 4,
+      "team": "YK",
+      "teamId": "17184108",
+      "score": "0.830",
+      "entries": 168
+    },
+    {
+      "place": 5,
+      "team": "刘子小分队",
+      "teamId": "17415283",
+      "score": "0.830",
+      "entries": 41
+    },
+    {
+      "place": 6,
+      "team": "SherLLM Holmes",
+      "teamId": "17109393",
+      "score": "0.828",
+      "entries": 87
+    },
+    {
+      "place": 7,
+      "team": "Xiaoh",
+      "teamId": "17187123",
+      "score": "0.827",
+      "entries": 143
+    },
+    {
+      "place": 8,
+      "team": "Ngo Dinh Luan",
+      "teamId": "17158247",
+      "score": "0.826",
+      "entries": 185
+    },
+    {
+      "place": 9,
+      "team": "minhtu.mt.mt",
+      "teamId": "17123961",
+      "score": "0.825",
+      "entries": 89
+    },
+    {
+      "place": 10,
+      "team": "Ser Nicshant",
+      "teamId": "17210512",
+      "score": "0.818",
+      "entries": 270
+    },
+    {
+      "place": 11,
+      "team": "da-ob",
+      "teamId": "17146551",
+      "score": "0.815",
+      "entries": 141
+    },
+    {
+      "place": 0,
+      "team": "submission.parquet",
+      "teamId": "17046593",
+      "score": "0.042",
+      "entries": 1
+    }
+  ]
+}

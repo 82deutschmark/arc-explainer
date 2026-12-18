@@ -1,0 +1,33 @@
+{
+  "id": "name-that-llm-2026-11-29T2158Z",
+  "competition": "name-that-llm",
+  "board": "public",
+  "observedAt": "2026-11-29T21:58:57+00:00",
+  "savedAt": "2026-12-18T18:12:30+00:00",
+  "source": "https://www.kaggle.com/competitions/name-that-llm/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/2026-11-29-production-board-name-that-llm.json",
+    "sha256": "c4952b24a7b65d93e5e84717ead560c4a375c4c8e10d8e8fa5361ddab82e2f6e"
+  },
+  "covers": "Two competing team IDs on the public board.",
+  "doesNotCover": "Private leaderboard or final awards.",
+  "columns": [
+    "place",
+    "team",
+    "score"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "NguyenThanhNhan",
+      "teamId": "17167595",
+      "score": "0.820"
+    },
+    {
+      "place": 6,
+      "team": "Ali Shirvani",
+      "teamId": "17144027",
+      "score": "0.801"
+    }
+  ]
+}

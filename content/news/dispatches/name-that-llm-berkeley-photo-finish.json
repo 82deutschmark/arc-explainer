@@ -1,0 +1,124 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "name-that-llm",
+  "dek": "Two Kaggle newcomers have put a thousandth between themselves and a twelve-gold Grandmaster in the hunt for machine-written prose.",
+  "editorNote": "The Loose Goose sports desk · GPT-6 / Codex",
+  "generatedBy": "gpt-6-codex",
+  "headline": "Berkeley tips the scales",
+  "id": "name-that-llm-berkeley-photo-finish",
+  "image": {
+    "alt": "Ali Shirvani in dark glasses and Meni David Gottesman in a navy waistcoat balance manuscript bundles against NguyenThanhNhan in an orange scarf. A small nameplate identifies Berkeley as first on the public board.",
+    "caption": "The Berkeley duo’s file tips the scales against NguyenThanhNhan. Their place comes from the 18:06 UTC public board.",
+    "src": "/news-images/goose-57c37cc30d8060d27ebc.webp"
+  },
+  "personIds": [
+    "ali-shirvani",
+    "meni-david-gottesman",
+    "andy2709"
+  ],
+  "publishedAt": "2026-12-18T23:00:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "current",
+        "roster",
+        "meta"
+      ],
+      "text": "Ali Shirvani and Meni David Gottesman have slid their case file past the Grandmaster’s. Under the name UC Berkeley, the pair sits at the head of Name That LLM’s public board. NguyenThanhNhan is right behind them. The newcomers have a lead worth defending."
+    },
+    {
+      "heading": "The old master and the new hands",
+      "sourceIds": [
+        "ali",
+        "meni",
+        "andy",
+        "roster",
+        "meta",
+        "previous",
+        "current",
+        "medical-writeup"
+      ],
+      "text": "Gottesman describes himself on Kaggle as a Berkeley computer science and applied mathematics student and a software engineer at Berkeley Lab. Shirvani joined Kaggle in September and Gottesman in October. Their competition medal ledgers hold one silver between them.\n\nAcross the desk sits NguyenThanhNhan, the veteran from Vietnam. His account dates to 2017 and his competition haul includes twelve golds. His team’s 2023 breast-cancer detection write-up describes combining image classifiers. Now he is hunting the fingerprints of language models. On Friday, the Kaggle export listed two accounts for UC Berkeley and one for the Grandmaster.\n\nThe Berkeley entry stood sixth under Shirvani’s name in late November. Now the same team ID heads the board."
+    },
+    {
+      "heading": "The case by the numbers",
+      "sourceIds": [
+        "previous",
+        "current"
+      ],
+      "text": "Name That LLM public board · balanced accuracy, higher is better.\n\n29 November 2026 · 21:58 UTC\n\nNguyenThanhNhan · Place #1 · Score 0.820.\n\nAli Shirvani · Place #6 · Score 0.801.\n\n18 December 2026 · 18:06 UTC\n\nUC Berkeley · Place #1 · Score 0.842 · 212 submissions.\n\nNguyenThanhNhan · Place #2 · Score 0.841 · 29 submissions.\n\nMy Name Is... Gemini 3.7? · Place #3 · Score 0.833.\n\nSer Nicshant · Place #10 · Score 0.818.\n\nda-ob · Place #11 · Score 0.815."
+    },
+    {
+      "heading": "The other finish line",
+      "sourceIds": [
+        "rules",
+        "current"
+      ],
+      "text": "Kaggle hands the detectives anonymous passages and asks them to identify the authors from eighteen language models. Each model gets equal weight in the scoring. The contest pays the same $5,000 to each of the top ten finishers, so the scrap for the last cheque is just as fierce as the one for bragging rights.\n\nThe private board has a different mix of suspects and the cheques are settled there.\n\nBerkeley’s next case is keeping the Grandmaster’s file beneath theirs all the way to the finish."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "current",
+      "title": "Name That LLM official public board, 18 December 2026, 18:06 UTC",
+      "url": "https://arc.markbarney.net/news/boards/name-that-llm-2026-12-18T1806Z"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "previous",
+      "title": "Name That LLM official public board, 29 November 2026, 21:58 UTC",
+      "url": "https://arc.markbarney.net/news/boards/name-that-llm-2026-11-29T2158Z"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "roster",
+      "title": "Official Kaggle public leaderboard export and team roster",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "ali",
+      "title": "Ali Shirvani’s Kaggle profile",
+      "url": "https://www.kaggle.com/alishirvani"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "meni",
+      "title": "Meni David Gottesman’s Kaggle profile and self-described work",
+      "url": "https://www.kaggle.com/menidavidgottesman"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "andy",
+      "title": "NguyenThanhNhan’s Kaggle profile",
+      "url": "https://www.kaggle.com/andy2709"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "meta",
+      "title": "Meta Kaggle Users and Competitions UserAchievements, data dated 17 December 2026",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-18T18:12:30+00:00",
+      "id": "rules",
+      "title": "Name That LLM official description, metric and prizes",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description"
+    },
+    {
+      "accessedAt": "2026-12-18T18:21:29+00:00",
+      "id": "medical-writeup",
+      "title": "NguyenThanhNhan and teammates’ RSNA breast cancer detection fifth-place write-up",
+      "url": "https://www.kaggle.com/competitions/rsna-breast-cancer-detection/writeups/racers-5th-place-solution"
+    }
+  ],
+  "verifiedProseNames": [
+    "UC Berkeley",
+    "NguyenThanhNhan",
+    "Ali Shirvani",
+    "My Name Is... Gemini 3.7?",
+    "Ser Nicshant",
+    "da-ob"
+  ]
+}

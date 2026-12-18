@@ -25,8 +25,10 @@
     "/news-images/cards/2026/2026-11-04-david-sarrat-gemma-v1.webp": "1c6b5d87866ea4eb8434e03331f29bc63c5c89f99f7e2737311970924c88cda7",
     "/news-images/cards/2026/ac-team-arc2-v1.webp": "0b0021d634555ff99e2b053f6b225e3469df4af372637595ab44d048c98f1cb1",
     "/news-images/cards/2026/albert-ruehlman-comic-v1.webp": "2ad8ddc5fa1eb72072a47fa07349bf34071472a186ff7a251becdcade22de09f",
+    "/news-images/cards/2026/ali-shirvani-name-that-llm.webp": "95187eb1df30689cb20c58be29e0f3106812169f4d0b655dea5661e189049f7c",
     "/news-images/cards/2026/alwin-theodoric-comic-v1.webp": "9c5bfceccf2b247de18748595c2cc4e8928cb2809903620efd08af5ff284526b",
     "/news-images/cards/2026/andy2709-comic-v1.webp": "2d3e824976bb35f86a427142b6434eba0735d8049cf5a8ea559b2e800faee3a8",
+    "/news-images/cards/2026/andy2709-name-that-llm.webp": "68b222a012a5304b1593a01254bd37e412de6ce7efe6d94fd4076b328a891231",
     "/news-images/cards/2026/arazzd-comic-v1.webp": "f43568773ec871c7566e16b827decfd4e466f3dc62383378c14fc9236e935adf",
     "/news-images/cards/2026/arcane-team-v1.webp": "cd21115c98e81ef8ff77e05382655fce5a279d3cd82ab2274a31151c7ac09330",
     "/news-images/cards/2026/artificial-agency-team-arc3-v2.webp": "8347e6cd2f9e2da5e3aef34ae8cebe385dbd929e5b423f7096812ab6b99c3b1f",
@@ -82,6 +84,7 @@
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-team-full-bleed.webp": "5806e739009d9f4ffa7299652c33e8115a913b1d76d2cf05b0957e5e6ccaeb6c",
     "/news-images/cards/2026/matinaghaei-comic-v1.webp": "20d05da6e5ec29319412fddaf4a29b22b8f82735ba49ea217decbc295b78674a",
     "/news-images/cards/2026/md-boktiar-comic-v1.webp": "cdc2dd15d55f14f1b9d7256276c1d371c3374f821a326141e9163683e2600304",
+    "/news-images/cards/2026/meni-david-gottesman-name-that-llm.webp": "855528e681a4f819f492f93dcce0a867f435c8ba8aa72df54868ba452e5075a7",
     "/news-images/cards/2026/michael-poluektov-comic-v1.webp": "acc82d3660e5a270756bae96defdd3085e630bc80aca12613d6eac27153fddc2",
     "/news-images/cards/2026/michal-tesnar-tufa-card-v1.webp": "33f0dd19d41045b90b3171ccb34916bdcc07e71aff69dd1bb6c44fa4744ef125",
     "/news-images/cards/2026/minhtu123-comic-v1.webp": "d4aacf6e67bcbbe95272b3871488bc782c1272de6f9ed8647bdec8c263398cd9",
@@ -129,6 +132,7 @@
     "/news-images/cards/2026/thomasferraz-comic-v1.webp": "153a00a01b9e69dd8ba7a8b573300dd792b816f570cd5fe73855d53b6025d071",
     "/news-images/cards/2026/tri-rinalda-goose-v1.webp": "881629095bb32adcad4c79b363fbbf710773d02906cd3bd0826eb2a22581878e",
     "/news-images/cards/2026/turducken-team-v3.webp": "056436fb7dcd0cfc818a92d8642e3c6c600f22441027adb3f831184af365d1b5",
+    "/news-images/cards/2026/uc-berkeley-name-that-llm-team.webp": "4ed24057df42b274f2f444b0e943a9ddc581efeb40181a7b10336a5fa6e46318",
     "/news-images/cards/2026/unk-team-v1.webp": "ab3c9d69a2359b41b5ae0150f857e9fd8c8aa4a126772a0a761abfaff1cefe7f",
     "/news-images/cards/2026/vam-team-v1.webp": "7d2597121f3eb03514d4fdd7435511adaf55e63e17e36532aa7e6d1b66a61cc5",
     "/news-images/cards/2026/vineethsaivs-comic-v1.webp": "f1b668687d495df0ae0e01e7dc5d622c1213e9532ef5d7b0fa30a353480beece",
@@ -227,6 +231,21 @@
     "/news-images/whale-feature-lab-v1.webp": "654ae6ca1812a89d511755b6c07c08525f1049daf88e2567b5c6ad063da33324"
   },
   "careers": {
+    "ali-shirvani": {
+      "checkedAt": "2026-12-18T18:10:00Z",
+      "joinedYear": 2026,
+      "location": "United States",
+      "medals": {
+        "bronze": 0,
+        "gold": 0,
+        "silver": 1
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/alishirvani",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
+    },
     "alijs": {
       "checkedAt": "2026-10-30T11:54:05Z",
       "joinedYear": 2016,
@@ -492,6 +511,71 @@
         }
       ],
       "tier": null
+    },
+    "andy2709": {
+      "checkedAt": "2026-12-18T18:10:00Z",
+      "joinedYear": 2017,
+      "location": "Vietnam",
+      "medals": {
+        "bronze": 2,
+        "gold": 12,
+        "silver": 27
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/andy2709",
+      "rank": {
+        "best": 73,
+        "current": 221,
+        "outOf": null
+      },
+      "rows": [
+        {
+          "competition": "RSNA Breast Cancer Detection",
+          "competitionUrl": "https://www.kaggle.com/competitions/rsna-breast-cancer-detection",
+          "fieldSize": 1687,
+          "medal": null,
+          "rank": 5,
+          "team": "Racers",
+          "year": 2023
+        },
+        {
+          "competition": "UW-Madison GI Tract Image Segmentation",
+          "competitionUrl": "https://www.kaggle.com/competitions/uw-madison-gi-tract-image-segmentation",
+          "fieldSize": 1548,
+          "medal": null,
+          "rank": 11,
+          "team": "lờ bê overfitters",
+          "year": 2022
+        },
+        {
+          "competition": "Google Landmark Recognition 2020",
+          "competitionUrl": "https://www.kaggle.com/competitions/landmark-recognition-2020",
+          "fieldSize": 736,
+          "medal": null,
+          "rank": 7,
+          "team": "DNA",
+          "year": 2020
+        },
+        {
+          "competition": "Google Landmark Retrieval 2020",
+          "competitionUrl": "https://www.kaggle.com/competitions/landmark-retrieval-2020",
+          "fieldSize": 541,
+          "medal": null,
+          "rank": 5,
+          "team": "Open Neural Network Exchange",
+          "year": 2020
+        },
+        {
+          "competition": "RSNA Intracranial Hemorrhage Detection",
+          "competitionUrl": "https://www.kaggle.com/competitions/rsna-intracranial-hemorrhage-detection",
+          "fieldSize": 432,
+          "medal": null,
+          "rank": 13,
+          "team": "VinBDI.MedicalImagingTeam",
+          "year": 2019
+        }
+      ],
+      "tier": "Grandmaster"
     },
     "aquaursa-research": {
       "checkedAt": "2026-10-30T14:22:12Z",
@@ -4831,6 +4915,21 @@
         }
       ],
       "tier": "Expert"
+    },
+    "meni-david-gottesman": {
+      "checkedAt": "2026-12-18T18:10:00Z",
+      "joinedYear": 2026,
+      "location": "United States",
+      "medals": {
+        "bronze": 0,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": "UC Berkeley (student)",
+      "profileUrl": "https://www.kaggle.com/menidavidgottesman",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
     },
     "michaeltgao": {
       "checkedAt": "2026-10-30T14:20:11Z",
@@ -12712,9 +12811,40 @@
       ],
       "name": "MarvinTMB",
       "teamId": "17016393"
+    },
+    {
+      "aliases": [
+        "Ali Shirvani"
+      ],
+      "briefing": "UC Berkeley competes in Name That LLM.",
+      "competition": "name-that-llm",
+      "facts": [],
+      "firstObservedAt": "2026-12-18T18:06:26Z",
+      "id": "name-that-llm-17144027",
+      "lastObservedAt": "2026-12-18T18:06:26Z",
+      "members": [
+        "alishirvani",
+        "menidavidgottesman"
+      ],
+      "name": "UC Berkeley",
+      "teamId": "17144027"
+    },
+    {
+      "aliases": [],
+      "briefing": "NguyenThanhNhan competes in Name That LLM.",
+      "competition": "name-that-llm",
+      "facts": [],
+      "firstObservedAt": "2026-12-18T18:06:26Z",
+      "id": "name-that-llm-17167595",
+      "lastObservedAt": "2026-12-18T18:06:26Z",
+      "members": [
+        "andy2709"
+      ],
+      "name": "NguyenThanhNhan",
+      "teamId": "17167595"
     }
   ],
-  "fingerprint": "fd0fc98e265da2f4ea1f4b5099c4fc2b1ce168b53c35110321eaf6ece1e4d533",
+  "fingerprint": "5e555b81f7797f45ac9932f1f34bb2e9b268a33e9d597c9c6852dab8f06e0cd3",
   "people": [
     {
       "accounts": [
@@ -13036,6 +13166,18 @@
           "sourceUrl": "https://arc.markbarney.net/api/kaggle/arc-prize-2026-arc-agi-2/board",
           "teamId": "17166527",
           "teamName": "ảc"
+        },
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-18T18:06:26Z",
+          "lastObservedAt": "2026-12-18T18:06:26Z",
+          "memberHandle": "andy2709",
+          "season": "2026",
+          "sourceTitle": "Official Kaggle public leaderboard export",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17167595",
+          "teamId": "17167595",
+          "teamName": "NguyenThanhNhan"
         }
       ],
       "name": "NguyenThanhNhan"
@@ -21771,6 +21913,68 @@
         }
       ],
       "name": "Carson Burke"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-18T18:10:10.686035+00:00",
+          "handle": "alishirvani",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/alishirvani",
+          "url": "https://www.kaggle.com/alishirvani"
+        }
+      ],
+      "briefing": "Ali Shirvani competes in Name That LLM.",
+      "facts": [],
+      "hallOfFame": [],
+      "id": "ali-shirvani",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-18T18:06:26Z",
+          "lastObservedAt": "2026-12-18T18:06:26Z",
+          "memberHandle": "alishirvani",
+          "season": "2026",
+          "sourceTitle": "Official Kaggle public leaderboard export",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17144027",
+          "teamId": "17144027",
+          "teamName": "UC Berkeley"
+        }
+      ],
+      "name": "Ali Shirvani"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-18T18:10:10.686035+00:00",
+          "handle": "menidavidgottesman",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/menidavidgottesman",
+          "url": "https://www.kaggle.com/menidavidgottesman"
+        }
+      ],
+      "briefing": "Meni David Gottesman competes in Name That LLM.",
+      "facts": [],
+      "hallOfFame": [],
+      "id": "meni-david-gottesman",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-18T18:06:26Z",
+          "lastObservedAt": "2026-12-18T18:06:26Z",
+          "memberHandle": "menidavidgottesman",
+          "season": "2026",
+          "sourceTitle": "Official Kaggle public leaderboard export",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17144027",
+          "teamId": "17144027",
+          "teamName": "UC Berkeley"
+        }
+      ],
+      "name": "Meni David Gottesman"
     }
   ],
   "registry": {
@@ -27049,6 +27253,126 @@
         "name": "MarvinTMB",
         "season": "2026",
         "setId": "enveda-casmi26-molecule-id-mass-spectra-2026"
+      },
+      {
+        "art": {
+          "alt": "Ali Shirvani — Name That LLM detective",
+          "artworkId": "asset-95187eb1df30689cb20c",
+          "commissionedAt": "2026-12-18T18:13:12+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/ali-shirvani-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-95187eb1df30689cb20c.md"
+        ],
+        "description": "Ali Shirvani competes in Name That LLM.",
+        "entries": [],
+        "id": "person-ali-shirvani-name-that-llm-2026",
+        "issuedAt": "2026-12-18T18:10:19+00:00",
+        "kind": "person",
+        "name": "Ali Shirvani",
+        "personId": "ali-shirvani",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "NguyenThanhNhan — Name That LLM detective",
+          "artworkId": "asset-68b222a012a5304b1593",
+          "commissionedAt": "2026-12-18T18:13:14+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/andy2709-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-68b222a012a5304b1593.md"
+        ],
+        "description": "NguyenThanhNhan appears on the dated ảc ARC-2 roster.",
+        "entries": [],
+        "id": "person-andy2709-name-that-llm-2026",
+        "issuedAt": "2026-12-18T18:10:20+00:00",
+        "kind": "person",
+        "name": "NguyenThanhNhan",
+        "personId": "andy2709",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "Meni David Gottesman — Name That LLM detective",
+          "artworkId": "asset-855528e681a4f819f492",
+          "commissionedAt": "2026-12-18T18:13:13+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/meni-david-gottesman-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-855528e681a4f819f492.md"
+        ],
+        "description": "Meni David Gottesman competes in Name That LLM.",
+        "entries": [],
+        "id": "person-meni-david-gottesman-name-that-llm-2026",
+        "issuedAt": "2026-12-18T18:10:19+00:00",
+        "kind": "person",
+        "name": "Meni David Gottesman",
+        "personId": "meni-david-gottesman",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "UC Berkeley — Name That LLM team detectives",
+          "artworkId": "asset-4ed24057df42b274f2f4",
+          "commissionedAt": "2026-12-18T18:14:46+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/uc-berkeley-name-that-llm-team.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-4ed24057df42b274f2f4.md"
+        ],
+        "description": "UC Berkeley competes in Name That LLM.",
+        "entries": [
+          {
+            "competition": "name-that-llm",
+            "competitionId": "name-that-llm",
+            "teamId": "17144027"
+          }
+        ],
+        "id": "team-name-that-llm--17144027-name-that-llm-2026",
+        "issuedAt": "2026-12-18T18:10:12+00:00",
+        "kind": "team",
+        "name": "UC Berkeley",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "NguyenThanhNhan — Name That LLM detective",
+          "artworkId": "asset-68b222a012a5304b1593",
+          "commissionedAt": "2026-12-18T18:13:14+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/andy2709-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-68b222a012a5304b1593.md"
+        ],
+        "description": "NguyenThanhNhan competes in Name That LLM.",
+        "entries": [
+          {
+            "competition": "name-that-llm",
+            "competitionId": "name-that-llm",
+            "teamId": "17167595"
+          }
+        ],
+        "id": "team-name-that-llm--17167595-name-that-llm-2026",
+        "issuedAt": "2026-12-18T18:10:12+00:00",
+        "kind": "team",
+        "name": "NguyenThanhNhan",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
