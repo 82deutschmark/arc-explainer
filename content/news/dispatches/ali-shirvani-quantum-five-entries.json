@@ -1,0 +1,114 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "dek": "Five submissions have put the Berkeley language-model contender inside the last cash place in Google’s circuit race.",
+  "editorNote": "The Loose Goose sports desk · GPT-6 / Codex",
+  "generatedBy": "gpt-6-codex",
+  "headline": "Shirvani cracks the quantum prize line",
+  "id": "ali-shirvani-quantum-five-entries",
+  "image": {
+    "alt": "Ali Shirvani inserts a glowing brass circuit tile into an ornate quantum gate machine. A nameplate shows his sixth place on the public leaderboard.",
+    "caption": "Shirvani joins the prize-place race in Google Quantum AI.",
+    "src": "/news-images/goose-19a36d53f7767408361e.webp"
+  },
+  "personIds": [
+    "ali-shirvani"
+  ],
+  "publishedAt": "2026-12-19T23:04:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "quantum",
+        "berkeley",
+        "yesterday"
+      ],
+      "text": "Ali Shirvani swaps the detective’s magnifying glass for a quantum circuit. Yesterday his UC Berkeley entry took the lead in Name That LLM. Today he has elbowed his way into Google Quantum AI’s prize places under his own name. That is a formidable change of arena."
+    },
+    {
+      "heading": "The man with two races",
+      "sourceIds": [
+        "quantum",
+        "berkeley",
+        "profile",
+        "meta",
+        "prior"
+      ],
+      "text": "Shirvani joined Kaggle in September and holds a silver competition medal. The 19 December export lists him alone on his quantum entry, while the same handle shares the Berkeley team with Meni David Gottesman in Name That LLM. Berkeley sits second there after NguyenThanhNhan’s counterattack.\n\nIn the quantum race, Shirvani was outside the leading twenty on the morning of 18 December. He has now taken the final cash place, with the fewest submissions of anybody in the leading ten."
+    },
+    {
+      "heading": "The prize line",
+      "sourceIds": [
+        "quantum"
+      ],
+      "text": "Google Quantum AI public board · 19 December 2026, 22:58 UTC · higher score is better.\n\nEntangled Team · Place #1 · Score 36.97325 · 163 submissions.\n\nQitsune · Place #5 · Score 36.07067 · 36 submissions.\n\nAli Shirvani · Place #6 · Score 35.57255 · 5 submissions.\n\ninsane in the m-brane · Place #7 · Score 35.34156 · 6 submissions."
+    },
+    {
+      "heading": "The gate to the money",
+      "sourceIds": [
+        "rules",
+        "evaluation",
+        "quantum"
+      ],
+      "text": "Google’s contest rewards cutting the resources consumed by circuits for fusion, optimization and quantum chemistry. A strong entry has to bring the combined circuit costs down across the tasks. Sixth place carries a $5,000 finishing prize.\n\nThe finishing board and the competition rules still decide who takes home the cash.\n\nThe next question is whether Shirvani can put more daylight between himself and the chasing pack before the 20 January finish."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "quantum",
+      "title": "Official Google Quantum AI public leaderboard export, 19 December 2026, 22:58 UTC",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "prior",
+      "title": "Google Quantum AI official public board top twenty, 18 December 2026, morning UTC",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "berkeley",
+      "title": "Official Name That LLM public board export, 19 December 2026, 22:58 UTC",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "yesterday",
+      "title": "Berkeley tips the scales, 18 December 2026",
+      "url": "https://arc.markbarney.net/news/name-that-llm-berkeley-photo-finish"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "profile",
+      "title": "Ali Shirvani’s Kaggle profile",
+      "url": "https://www.kaggle.com/alishirvani"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "meta",
+      "title": "Meta Kaggle, Users and Competitions UserAchievements, 17 December 2026",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "rules",
+      "title": "Google Quantum AI official overview, prizes and timeline",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview"
+    },
+    {
+      "accessedAt": "2026-12-19T22:58:28Z",
+      "id": "evaluation",
+      "title": "Google Quantum AI official evaluation",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview/evaluation"
+    }
+  ],
+  "verifiedProseNames": [
+    "Ali Shirvani",
+    "UC Berkeley",
+    "Meni David Gottesman",
+    "NguyenThanhNhan",
+    "Entangled Team",
+    "Qitsune",
+    "insane in the m-brane"
+  ]
+}

@@ -26,6 +26,7 @@
     "/news-images/cards/2026/ac-team-arc2-v1.webp": "0b0021d634555ff99e2b053f6b225e3469df4af372637595ab44d048c98f1cb1",
     "/news-images/cards/2026/albert-ruehlman-comic-v1.webp": "2ad8ddc5fa1eb72072a47fa07349bf34071472a186ff7a251becdcade22de09f",
     "/news-images/cards/2026/ali-shirvani-name-that-llm.webp": "95187eb1df30689cb20c58be29e0f3106812169f4d0b655dea5661e189049f7c",
+    "/news-images/cards/2026/ali-shirvani-quantum.webp": "cf0385795c973393ffc916e82355236efe6a68efc0eb01fbe6d5b428beb88e4c",
     "/news-images/cards/2026/alwin-theodoric-comic-v1.webp": "9c5bfceccf2b247de18748595c2cc4e8928cb2809903620efd08af5ff284526b",
     "/news-images/cards/2026/andy2709-comic-v1.webp": "2d3e824976bb35f86a427142b6434eba0735d8049cf5a8ea559b2e800faee3a8",
     "/news-images/cards/2026/andy2709-name-that-llm.webp": "68b222a012a5304b1593a01254bd37e412de6ce7efe6d94fd4076b328a891231",
@@ -12842,9 +12843,30 @@
       ],
       "name": "NguyenThanhNhan",
       "teamId": "17167595"
+    },
+    {
+      "aliases": [],
+      "briefing": "Ali Shirvani competes in Google Quantum AI’s circuit compilation competition.",
+      "competition": "google-verifiable-quantum-circuit-compilation",
+      "facts": [
+        {
+          "checkedAt": "2026-12-19T22:58:28Z",
+          "sourceTitle": "Official Google Quantum AI leaderboard export and team roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17437463",
+          "text": "The official quantum competition public leaderboard export lists alishirvani as the sole listed account on team 17437463 (Ali Shirvani). The same account is listed on UC Berkeley in Name That LLM."
+        }
+      ],
+      "firstObservedAt": "2026-12-19T22:58:28Z",
+      "id": "google-verifiable-quantum-circuit-compilation-17437463",
+      "lastObservedAt": "2026-12-19T22:58:28Z",
+      "members": [
+        "alishirvani"
+      ],
+      "name": "Ali Shirvani",
+      "teamId": "17437463"
     }
   ],
-  "fingerprint": "5e555b81f7797f45ac9932f1f34bb2e9b268a33e9d597c9c6852dab8f06e0cd3",
+  "fingerprint": "885d39c9c5660452f5575f7303528153aa93db7c1a55e1c3111ffa8f64d785cc",
   "people": [
     {
       "accounts": [
@@ -21925,8 +21947,15 @@
           "url": "https://www.kaggle.com/alishirvani"
         }
       ],
-      "briefing": "Ali Shirvani competes in Name That LLM.",
-      "facts": [],
+      "briefing": "Ali Shirvani competes in Name That LLM and Google Quantum AI’s circuit compilation contest.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-19T22:58:28Z",
+          "sourceTitle": "Official Google Quantum AI leaderboard export and team roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17437463",
+          "text": "The official quantum competition public leaderboard export lists alishirvani as the sole listed account on team 17437463 (Ali Shirvani). The same account is listed on UC Berkeley in Name That LLM."
+        }
+      ],
       "hallOfFame": [],
       "id": "ali-shirvani",
       "memberships": [
@@ -21941,6 +21970,18 @@
           "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17144027",
           "teamId": "17144027",
           "teamName": "UC Berkeley"
+        },
+        {
+          "competition": "google-verifiable-quantum-circuit-compilation",
+          "competitionId": "google-verifiable-quantum-circuit-compilation",
+          "firstObservedAt": "2026-12-19T22:58:28Z",
+          "lastObservedAt": "2026-12-19T22:58:28Z",
+          "memberHandle": "alishirvani",
+          "season": "2026",
+          "sourceTitle": "Official Kaggle public leaderboard export",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17437463",
+          "teamId": "17437463",
+          "teamName": "Ali Shirvani"
         }
       ],
       "name": "Ali Shirvani"
@@ -27373,6 +27414,28 @@
         "name": "NguyenThanhNhan",
         "season": "2026",
         "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "Ali Shirvani — quantum circuit engineer",
+          "artworkId": "asset-cf0385795c973393ffc9",
+          "commissionedAt": "2026-12-19T23:01:30+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/ali-shirvani-quantum.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-cf0385795c973393ffc9.md"
+        ],
+        "description": "Ali Shirvani competes in Name That LLM and Google Quantum AI’s circuit compilation contest.",
+        "entries": [],
+        "id": "person-ali-shirvani-google-verifiable-quantum-circuit-compilation-2026",
+        "issuedAt": "2026-12-19T22:59:32+00:00",
+        "kind": "person",
+        "name": "Ali Shirvani",
+        "personId": "ali-shirvani",
+        "season": "2026",
+        "setId": "google-verifiable-quantum-circuit-compilation-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -27566,6 +27629,18 @@
         "publisher": "The Loose Goose",
         "season": "2026",
         "setName": "Enveda CASMI 2026 — Molecule ID From Mass Spectra 2026",
+        "timeZone": "UTC"
+      },
+      {
+        "competitionIds": [
+          "google-verifiable-quantum-circuit-compilation"
+        ],
+        "id": "google-verifiable-quantum-circuit-compilation-2026",
+        "look": "topps86",
+        "name": "Google Quantum AI — Verifiable Quantum Circuit Compilation",
+        "publisher": "The Loose Goose",
+        "season": "2026",
+        "setName": "Google Quantum AI — Verifiable Quantum Circuit Compilation 2026",
         "timeZone": "UTC"
       }
     ],
