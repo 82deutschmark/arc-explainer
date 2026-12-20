@@ -100,6 +100,7 @@
     "/news-images/cards/2026/nguyennguyen599-cats-v1.webp": "199ea8280aacc1ba89db10b3ff93b2ef477df895cfcfaa93e4d2813fa0243fda",
     "/news-images/cards/2026/nguynhphan-comic-v1.webp": "64403d1b06f73134e445a2e3f0f82f99ecd3ff63a22e0303fa6a90984882527b",
     "/news-images/cards/2026/nicky-case-cat-v1.webp": "43d9216b27cf30230ec47f6f290d1ab11a1896890c33e92d8ec561afbffef215",
+    "/news-images/cards/2026/nikolay-falaleev-squares.webp": "b5e10bf463c45b760a61b7d252da3e3ce8a0d09d41b0561ae88211bc333ead4a",
     "/news-images/cards/2026/nora-danger-dog-v1.webp": "b2a98abb575d1220d6f4dfffff30f44dd615aef4473962c837c41cfd00dbcf9e",
     "/news-images/cards/2026/notnitsuj-cat-v1.webp": "fa75c2a572dced69f823ba0079d2e87236363cf475119546a235638449c0ab9f",
     "/news-images/cards/2026/nvarc3-team-v1.webp": "b79bdfd88e1760c50703283331192b4d9d807fab8c53902b52968792c580e6f7",
@@ -5260,6 +5261,31 @@
         }
       ],
       "tier": null
+    },
+    "nikolay-falaleev": {
+      "checkedAt": "2026-12-20T18:10:35.331183+00:00",
+      "joinedYear": 2016,
+      "location": "United Kingdom",
+      "medals": {
+        "bronze": 3,
+        "gold": 1,
+        "silver": 2
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/nikolasent",
+      "rank": null,
+      "rows": [
+        {
+          "competition": "TGS Salt Identification Challenge",
+          "competitionUrl": "https://www.kaggle.com/competitions/tgs-salt-identification-challenge",
+          "fieldSize": 3234,
+          "medal": "gold",
+          "rank": 14,
+          "team": "[ods.ai] Argus",
+          "year": 2018
+        }
+      ],
+      "tier": "Master"
     },
     "peter-findley": {
       "checkedAt": "2026-10-30T12:01:43Z",
@@ -12864,9 +12890,23 @@
       ],
       "name": "Ali Shirvani",
       "teamId": "17437463"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Squares in Squares entry listing nikolasent.",
+      "competition": "squares-in-squares",
+      "facts": [],
+      "firstObservedAt": "2026-12-20T18:04:32Z",
+      "id": "squares-in-squares-17628926",
+      "lastObservedAt": "2026-12-20T18:04:32Z",
+      "members": [
+        "nikolasent"
+      ],
+      "name": "Nikolay Falaleev",
+      "teamId": "17628926"
     }
   ],
-  "fingerprint": "885d39c9c5660452f5575f7303528153aa93db7c1a55e1c3111ffa8f64d785cc",
+  "fingerprint": "b9dc83438bf71f42e66639a0a0201425638bdc979c334dc5144ee88359ede03f",
   "people": [
     {
       "accounts": [
@@ -22016,6 +22056,37 @@
         }
       ],
       "name": "Meni David Gottesman"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-20T18:10:35.331183+00:00",
+          "handle": "nikolasent",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/nikolasent",
+          "url": "https://www.kaggle.com/nikolasent"
+        }
+      ],
+      "briefing": "Competitions Master and Squares in Squares entrant. Falaleev and Ruslan Baikulov assembled seismic tiles into mosaics for Argus in the TGS Salt Identification Challenge.",
+      "facts": [],
+      "hallOfFame": [],
+      "id": "nikolay-falaleev",
+      "memberships": [
+        {
+          "competition": "squares-in-squares",
+          "competitionId": "squares-in-squares",
+          "firstObservedAt": "2026-12-20T18:04:32Z",
+          "lastObservedAt": "2026-12-20T18:04:32Z",
+          "memberHandle": "nikolasent",
+          "season": "2026",
+          "sourceTitle": "Official Kaggle public leaderboard export",
+          "sourceUrl": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard?teamId=17628926",
+          "teamId": "17628926",
+          "teamName": "Nikolay Falaleev"
+        }
+      ],
+      "name": "Nikolay Falaleev"
     }
   ],
   "registry": {
@@ -27436,6 +27507,29 @@
         "personId": "ali-shirvani",
         "season": "2026",
         "setId": "google-verifiable-quantum-circuit-compilation-2026"
+      },
+      {
+        "art": {
+          "alt": "Nikolay Falaleev measures a square",
+          "artworkId": "asset-b5e10bf463c45b760a61",
+          "commissionedAt": "2026-12-20T18:10:52+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/nikolay-falaleev-squares.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-b5e10bf463c45b760a61.md"
+        ],
+        "biography": "Falaleev earned Kaggle gold with Argus in the TGS Salt Identification Challenge. From fitting seismic images together to packing unit squares, the puzzles keep coming.",
+        "description": "Competitions Master and Squares in Squares entrant. Falaleev and Ruslan Baikulov assembled seismic tiles into mosaics for Argus in the TGS Salt Identification Challenge.",
+        "entries": [],
+        "id": "person-nikolay-falaleev-squares-in-squares-2026",
+        "issuedAt": "2026-12-20T18:10:44+00:00",
+        "kind": "person",
+        "name": "Nikolay Falaleev",
+        "personId": "nikolay-falaleev",
+        "season": "2026",
+        "setId": "squares-in-squares-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -27641,6 +27735,18 @@
         "publisher": "The Loose Goose",
         "season": "2026",
         "setName": "Google Quantum AI — Verifiable Quantum Circuit Compilation 2026",
+        "timeZone": "UTC"
+      },
+      {
+        "competitionIds": [
+          "squares-in-squares"
+        ],
+        "id": "squares-in-squares-2026",
+        "look": "topps86",
+        "name": "Squares in Squares",
+        "publisher": "The Loose Goose",
+        "season": "2026",
+        "setName": "Squares in Squares 2026",
         "timeZone": "UTC"
       }
     ],

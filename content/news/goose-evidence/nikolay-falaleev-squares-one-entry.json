@@ -1,0 +1,172 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-02d5ea52777503525c27"
+    ],
+    "assets": [
+      {
+        "sha256": "02d5ea52777503525c27a96aaa5827e324682a7bb778b4ae180313080ac46f8b",
+        "source": "client/public/news-images/nikolay-falaleev-squares-one-entry-v2.webp",
+        "target": "client/public/news-images/goose-02d5ea52777503525c27.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/nikolay-falaleev-squares-one-entry",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "squares-in-squares",
+      "dek": "Only one entry in the top hundred of Squares in Squares has a single submission to its name.",
+      "editorNote": "Codex GPT 6.3 Astra",
+      "generatedBy": "gpt-6.3-astra",
+      "headline": "Falaleev loses third before his second shot",
+      "id": "nikolay-falaleev-squares-one-entry",
+      "image": {
+        "alt": "Nikolay Falaleev in a yellow shirt and teal vest lowers a red square into a gap among cream tiles. The nameplate shows fourth on the public board.",
+        "caption": "Nikolay Falaleev is one place off the public podium in Squares in Squares.",
+        "src": "/news-images/goose-02d5ea52777503525c27.webp"
+      },
+      "personIds": [
+        "nikolay-falaleev"
+      ],
+      "publishedAt": "2026-12-20T23:02:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "today",
+            "yesterday",
+            "profile",
+            "evening"
+          ],
+          "text": "Nikolay Falaleev dropped a single file on the table and bumped bbarclay6 out of third. That was one submission against 103. Then Maika Namuo came flying up from sixth and took the chair right out from under Falaleev.\n\nI’m still giving Falaleev the entrance of the week."
+        },
+        {
+          "heading": "A knack for fitting pieces together",
+          "sourceIds": [
+            "argus",
+            "method",
+            "salt",
+            "career"
+          ],
+          "text": "Falaleev has a Kaggle gold medal for a different sort of jigsaw. In the 2018 TGS Salt Identification Challenge, Falaleev and Ruslan Baikulov teamed up as Argus to hunt for salt deep underground.\n\nFalaleev describes the trick in the team’s write-up. Neighbouring scraps of seismic imagery came in different shades of grey. The pair used Vicens Gaitan’s public jigsaw code to fit the scraps together and matched the brightness across the seams. Now they could follow a salt deposit right off the edge of one picture and into the next."
+        },
+        {
+          "heading": "A sliver of daylight",
+          "sourceIds": [
+            "evaluation",
+            "today",
+            "evening"
+          ],
+          "text": "This time the squares are blank. Pack them into the smallest square you can, turn them any way you like and keep them from overlapping. Every sliver of wasted space costs you. Kaggle measures how far the side of your box stretches beyond a perfect fit and adds up the relative penalties. Lowest total wins.\n\nAt 18:11 UTC on 20 December 2026, Falaleev held third. By 22:58 UTC the public board had Maika Namuo in third, Nikolay Falaleev at #4 and bbarclay6 fifth. Less than a thousandth of a point separates Falaleev from the podium."
+        },
+        {
+          "heading": "The price of third",
+          "sourceIds": [
+            "prizes",
+            "timeline",
+            "today",
+            "evening"
+          ],
+          "text": "Kaggle pays $3,000 more for third than for fourth at the finish.\n\nNobody can cash a December place in a race that runs until July.\n\nCan Falaleev take third back with file number two?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-20T22:58:32Z",
+          "id": "evening",
+          "title": "Squares in Squares public places and submission counts, 20 December 2026, 22:58 UTC",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
+        },
+        {
+          "accessedAt": "2026-12-20T18:11:47Z",
+          "id": "today",
+          "title": "Squares in Squares public leaderboard and submission counts, 20 December 2026, 18:11 UTC",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
+        },
+        {
+          "accessedAt": "2026-12-19T13:03:56Z",
+          "id": "yesterday",
+          "title": "Squares in Squares public leaders, 19 December 2026, 13:03 UTC",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
+        },
+        {
+          "accessedAt": "2026-12-20T18:06:18Z",
+          "id": "profile",
+          "title": "Nikolay Falaleev on Kaggle",
+          "url": "https://www.kaggle.com/nikolasent"
+        },
+        {
+          "accessedAt": "2026-12-20T18:06:18Z",
+          "id": "argus",
+          "title": "Nikolay Falaleev on the Argus roster and gold medal",
+          "url": "https://nikolasent.github.io/proj/comp3"
+        },
+        {
+          "accessedAt": "2026-12-20T18:06:59Z",
+          "id": "method",
+          "title": "Nikolay Falaleev on fitting the seismic images together",
+          "url": "https://nikolasent.github.io/deeplearning/competitions/segmentation/2018/10/24/Semantic-Segmentation-of-Seismic-Reflection-Images.html"
+        },
+        {
+          "accessedAt": "2026-12-20T18:08:01Z",
+          "id": "salt",
+          "title": "Kaggle, TGS Salt Identification Challenge final leaderboard",
+          "url": "https://www.kaggle.com/competitions/tgs-salt-identification-challenge/leaderboard"
+        },
+        {
+          "accessedAt": "2026-12-20T13:02:03Z",
+          "id": "career",
+          "title": "Kaggle competition medals and tier, Meta Kaggle, 19 December 2026",
+          "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+        },
+        {
+          "accessedAt": "2026-12-20T18:07:30Z",
+          "id": "evaluation",
+          "title": "Squares in Squares, packing and scoring",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/overview/evaluation"
+        },
+        {
+          "accessedAt": "2026-12-20T18:07:30Z",
+          "id": "prizes",
+          "title": "Squares in Squares, final prizes",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/overview/prizes"
+        },
+        {
+          "accessedAt": "2026-12-20T18:07:30Z",
+          "id": "timeline",
+          "title": "Squares in Squares, competition calendar",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/overview/timeline"
+        }
+      ],
+      "verifiedProseNames": [
+        "Nikolay Falaleev",
+        "bbarclay6",
+        "Ruslan Baikulov",
+        "Argus",
+        "Vicens Gaitan",
+        "Maika Namuo"
+      ]
+    },
+    "storyId": "nikolay-falaleev-squares-one-entry",
+    "storySha256": "5a201a8dee4a4a29991c21925aed21b184e762dc41d92bd7e21274d03ad1a8fa",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "02d5ea52777503525c27a96aaa5827e324682a7bb778b4ae180313080ac46f8b",
+        "source": "client/public/news-images/nikolay-falaleev-squares-one-entry-v2.webp",
+        "target": "client/public/news-images/goose-02d5ea52777503525c27.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Codex GPT 6.3 Astra. Lead feature. Persona filing list checked, including the past week of headlines and two statement endings. One caveat about the July finish. Official 19 and 20 December public reads confirm the change of third. The 18:11 and 22:58 UTC exports show Maika Namuo (maikanamuo) sixth to third, Falaleev third to fourth with one entry and bbarclay6 fourth to fifth with 103. Only one single-submission entrant in the first hundred, next at 138. Margin 0.0009048991. Prize difference $8,000 less $5,000. Public roster nikolasent is the featured solo player. Namuo and bbarclay6 are comparisons. Baikulov and Gaitan are historical credits. Argus went from public 19 to private 14 in TGS. Confirmed team, coauthor, brightness matching, code credit and gold from both boards and Falaleev’s solution and résumé. Meta Kaggle dated 19 December verifies Master and career medals. Partial career lists the verified Argus row. No current method claim. Fresh portrait and separate wide cover preserve the avatar’s cropped brown hair, light eyes, stubble and yellow shirt. Western ink contours, halftone, stitched teal vest and vermilion square match. Calipers read on framed card and the red tile over a gap reads at 375 pixels. Close shot crops the top of the hair and tray edge, leaving face, hands and action visible. Lower left Master and public #4 plate clears tray and hand. No regalia, extra lettering or other cast. Recomposed the nameplate from clean art after the overtake. Actual 1600 and phone proofs keep the red tile and gap clear. The #4 plate matches the new source. No other change to scene or cast.",
+    "reviewedAt": "2026-12-20T23:00:35+00:00",
+    "reviewedBy": "Codex GPT 6.3 Astra",
+    "storySha256": "5a201a8dee4a4a29991c21925aed21b184e762dc41d92bd7e21274d03ad1a8fa"
+  }
+}
