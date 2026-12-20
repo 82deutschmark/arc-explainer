@@ -1,5 +1,5 @@
 /* Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Terra / Codex (reasoning effort not exposed); GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; GPT-6 Sol / Codex; Claude Opus 5.5
- * Date: 14-Nov-2026 (Claude Opus 5.5); 13-November-2026; 27-Nov-2026
+ * Date: 20-December-2026 (Codex GPT 6.3 Astra, preserve writer capitalization)
  * 27-Nov-2026 (Claude Opus 5.5 Medium, story layout): the three-column story page (.news-storypage: contest wire, story
  * in two newspaper columns with a drop cap, run-in heads, insets and numbered notes, board and cards column), the
  * half-height story masthead with the section links and the ad on one row, and the editor's box.
@@ -94,8 +94,8 @@
 .news-kicker span + span { padding-left: 8px; border-left: 1px solid var(--hair); }
 .news-dek { margin: 0 0 8px; color: var(--ink-2); font: italic 17px/1.42 var(--serif); }
 .news-byline { margin: 8px 0 10px; padding: 4px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); font: 700 10px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
-/* The wrap-up's commissioned byline keeps the writer's requested capitalization. */
-#arc-prize-wrap-up .news-byline span { text-transform: none; }
+/* Print writer names with the capitalization supplied by the shared credit registry. */
+.news-byline .news-writer { text-transform: none; }
 .news-byline span { color: var(--muted); font-weight: 400; }
 .news-byline a { text-decoration: underline; }
 .news-read { display: inline-block; margin-top: 8px; color: var(--accent) !important; font: 700 11px/1.4 var(--sans); letter-spacing: .04em; }

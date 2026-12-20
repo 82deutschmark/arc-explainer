@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6.1 Sol / Codex; GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; GPT-6.1 Terra / Codex (reasoning effort not exposed); Claude Opus 5.5
- * Date: 14-Nov-2026 (Claude Opus 5.5); 13-November-2026
+ * Date: 20-December-2026
+ * Updated by Codex GPT 6.3 Astra to preserve the registered writer credit on previews.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): the card block reads the shared storyCast() rule; a front-page feature passes its
  *          edition so the feature and edition are read as one story.
  * 25-Nov-2026 (GPT-6 / Codex): use the dispatch’s selected faces in the existing card strip.
@@ -33,7 +34,7 @@ export function DispatchPreview({ dispatch, edition, lead = false, people = [], 
       ? <h1 className="news-article-title"><SportsText text={dispatch.headline} stats={stats} /></h1>
       : <h2><Link href={newsArticlePath(dispatch.id)}><SportsText text={dispatch.headline} stats={stats} /></Link></h2>}
     {dispatch.dek && <p className="news-dek"><SportsText text={dispatch.dek} stats={stats} scores={scores} teamNames={teamNames} /></p>}
-    <div className="news-byline"><time dateTime={dispatch.publishedAt}>{newsDate(dispatch.publishedAt, true)}</time>{dispatch.generatedBy && <> · {writerCredit(dispatch.generatedBy)}</>}</div>
+    <div className="news-byline"><time dateTime={dispatch.publishedAt}>{newsDate(dispatch.publishedAt, true)}</time>{dispatch.generatedBy && <span className="news-writer"> · {writerCredit(dispatch.generatedBy)}</span>}</div>
     <DispatchArt dispatch={dispatch} lead={lead} />
     {dispatch.sections.map((section, index) => <section key={index}>
       {section.heading && <h3>{section.heading}</h3>}

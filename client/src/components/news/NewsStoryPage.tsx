@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 04-December-2026
+ * Date: 20-December-2026
+ * Updated by Codex GPT 6.3 Astra to preserve the writer's case separately from the date.
  * Updated by GPT-6 / Codex (reasoning effort not exposed) for final competition awards.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. The Boss on the old story page: it "doesn't look anything like a newspaper,
  *          where space and real estate is a premium, and every tiny bit of space is filled with something useful".
@@ -137,8 +138,8 @@ export function NewsStoryPage({ story, feature, index, competitors = [] }: { sto
       <header className="news-storypage-header">
         <div className="news-storypage-meta">
           {edition ? <EditionLabel article={edition} /> : <div className="news-kicker"><span>{competitionName(story.competition)}</span><span>{dispatchLabel(story as NewsDispatch)}</span></div>}
-          <p className="news-byline">{edition ? <>{NEWS_NAME} sports desk <span>· {writerCredit(edition.generatedBy)} · <time dateTime={edition.publishedAt}>{newsDate(edition.date)}</time></span></>
-            : <><time dateTime={story.publishedAt}>{newsDate(story.publishedAt, true)}</time>{story.generatedBy && <span> · {writerCredit(story.generatedBy)}</span>}</>}</p>
+          <p className="news-byline">{edition ? <>{NEWS_NAME} sports desk <span>· <span className="news-writer">{writerCredit(edition.generatedBy)}</span> · <time dateTime={edition.publishedAt}>{newsDate(edition.date)}</time></span></>
+            : <><time dateTime={story.publishedAt}>{newsDate(story.publishedAt, true)}</time>{story.generatedBy && <span className="news-writer"> · {writerCredit(story.generatedBy)}</span>}</>}</p>
         </div>
         <h1 className="news-article-title"><SportsText text={story.headline} stats={stats} teamNames={edition?.verifiedTeamNames} /></h1>
         {story.dek && <p className="news-dek"><SportsText text={story.dek} scores={typography.scores} teamNames={typography.teamNames} /></p>}

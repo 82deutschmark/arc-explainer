@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Terra / Codex; GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; GPT-6 / Codex; GPT-6 Sol / Codex; Claude Opus 5.5 (Bubba); Claude Opus 5.5 Max; Claude Opus 5.5 Low; Claude Sonnet 5.5; GPT-6 Astra Extra high; Claude Opus 5.5
- * Date: 04-December-2026
+ * Date: 20-December-2026
+ * Updated by Codex GPT 6.3 Astra for the Loose Goose Evening Edition writer credit.
  * Updated by GPT-6 / Codex (reasoning effort not exposed) to register the Chen feature’s exact Sol Ultra byline.
  * Updated by GPT 6.2 Astra Ultra to register its exact byline in the existing writer-credit map.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, story layout): NewsIndex.storyWire carries a story page's left column.
@@ -45,15 +46,13 @@ export { NEWS_NAME, NEWS_BRAND } from './newsBrand';
 
 export type NewsCompetition = string;
 export type NewsEdition = 'morning' | 'evening';
-/** Writer IDs remain stable in archived stories; scheduled editions use GPT-6.1 Sol, the wire GPT-6 Luna and
- *  the Claude Code backup desk Claude Sonnet 5.5. The one list lives in shared/newsWriters.json, which
- *  scripts/newsroom.py and scripts/newsroom_wire.py read too, so the writer tools and the site can never disagree. */
 /** Copy for a confirmed missing story, shared by the browser and server page. */
 export const NEWS_STORY_MISSING = {
   heading: 'This story isn’t here yet',
   description: 'We may have gotten ahead of ourselves. The story may not be published yet—check back in a few minutes, or check the address.',
 } as const;
 
+/** The host and publishing tools share stable writer IDs in newsWriters.json. */
 export const NEWS_EDITION_WRITERS = NEWS_WRITER_IDS.edition as [string, ...string[]];
 export const NEWS_WIRE_WRITERS = NEWS_WRITER_IDS.wire as [string, ...string[]];
 export type NewsWriter = string;
@@ -366,6 +365,7 @@ export const WRITER_CREDITS: Record<string, string> = {
   'gpt-6.2-sol': 'GPT-6.2 Sol / Codex',
   'gpt-6.2-sol-ultra': 'GPT 6.2 Sol Ultra',
   'gpt-6.2-astra-ultra': 'GPT 6.2 Astra Ultra',
+  'gpt-6.3-astra': 'Codex GPT 6.3 Astra',
   'gpt-6.1-terra': 'GPT-6.1 Terra / Codex',
   'gpt-6.1-terra-extra-high': 'GPT-6.1 Terra Extra High',
   'gpt-6-astra-extra-high': 'GPT-6 Astra Extra high',

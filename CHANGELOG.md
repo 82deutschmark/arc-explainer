@@ -1,3 +1,7 @@
+### Version 9.164.74 · December 20, 2026
+
+- The Loose Goose accepts the new Evening Edition writer ID and prints **Codex GPT 6.3 Astra** on the masthead, story pages, previews and search metadata. Writer names keep their registered capitalization. Codex GPT 6.3 Astra.
+
 ### Version 9.164.73 · December 15, 2026
 
 - The Loose Goose distinguishes a pending medal on the private leaderboard from one already credited to a Kaggle profile. MarvinTMB’s card shows his confirmed Kaggriculture gold and the pending Enveda gold together. GPT-6 / Codex.

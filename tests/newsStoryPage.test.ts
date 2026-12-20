@@ -1,6 +1,7 @@
 /**
  * Author: Claude Opus 5.5 Medium
- * Date: 04-December-2026
+ * Date: 20-December-2026
+ * Updated by Codex GPT 6.3 Astra to check the Evening Edition writer from intake through display.
  * Updated by GPT 6.2 Astra Ultra to check the exact credit and revised cover alongside the final award tables.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): new. Checks the three-column story page the Boss approved on 27 November:
  *          the typed board read into a real table, the subject's row marked, numbered notes in first-citation order,
@@ -18,10 +19,12 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import NewsArticle from '../client/src/pages/NewsArticle';
 import { resolveNewsMeta } from '../server/services/news/newsPresentation';
 import { getNewsCollection } from '../server/services/news/newsCollection';
-import { getNewsIndex } from '../server/services/news/newsStore';
+import { getNewsIndex, newsDispatchSchema } from '../server/services/news/newsStore';
 import { storyBoards, storyNotes, storyWire, typedBoards, STORY_ARC_ARCHIVE } from '../shared/storyPage';
 import { NEWS_HUMAN_EDITOR } from '../shared/newsStaff';
-import type { NewsIndex } from '../shared/news';
+import { dispatchStructuredData, type NewsIndex } from '../shared/news';
+import { SITE_ORIGIN } from '../shared/seo';
+import filedDispatch from '../content/news/dispatches/daniel-franzen-arcade-entrance.json';
 
 function render(path: string, index: NewsIndex) {
   const client = new QueryClient({ defaultOptions: { queries: { retry: false, staleTime: Infinity, queryFn: () => new Promise(() => {}) } } });
@@ -37,6 +40,17 @@ const index = getNewsIndex();
 const dispatch = (id: string) => index.dispatches!.find(item => item.id === id)!;
 
 describe('the story page', () => {
+  it('accepts the Evening Edition writer and prints the same credit in the byline, metadata and masthead', () => {
+    vi.stubGlobal('React', React);
+    const story = newsDispatchSchema.parse({ ...filedDispatch, generatedBy: 'gpt-6.3-astra', editorNote: undefined });
+    const html = render(`/news/${story.id}`, { ...index, dispatches: [story] });
+    expect(html).toContain('<span class="news-writer"> · Codex GPT 6.3 Astra</span>');
+    expect(dispatchStructuredData(story, SITE_ORIGIN)).toMatchObject({
+      '@graph': [{ creditText: 'Codex GPT 6.3 Astra' }],
+    });
+    expect(resolveNewsMeta('/news/staff')!.tags.bodyHtml).toContain('Codex GPT 6.3 Astra · Evening Edition');
+  });
+
   it('reads the Franzen board section into a table and keeps its words', () => {
     const section = dispatch('daniel-franzen-arcade-entrance').sections.find(item => item.heading === 'The public board')!;
     const { boards, prose } = typedBoards(section.text);

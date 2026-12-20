@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Terra / Codex (reasoning effort not exposed); GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; GPT-6 / Codex; GPT-6 Sol / Codex; Claude Sonnet 5.5; GPT-6 Astra Extra high; Claude Opus 5.5
- * Date: 14-Nov-2026 (Claude Opus 5.5); 09-November-2026
+ * Date: 20-December-2026
+ * Updated by Codex GPT 6.3 Astra to print the registered writer credit in edition previews.
  * 27-Nov-2026 (Claude Opus 5.5 Medium, story layout): NewsPaper's `story` masthead: half-height art, the section links
  *          and the ad on one row, and the tip line in the top line instead of its own row.
  * 27-Nov-2026 (Claude Opus 5.5 Medium): "In this story" cards come from the shared storyCast() rule; a feature passes its edition.
@@ -204,7 +205,7 @@ export function StoryPreview({ article, feature, lead = false, people = [], sect
     <EditionLabel article={article} />
     <h2><Link href={newsArticlePath(article.id)}><SportsText text={article.headline} stats={figureStats} teamNames={article.verifiedTeamNames} /></Link></h2>
     <p className="news-dek"><SportsText text={article.dek} stats={figureStats} teamNames={article.verifiedTeamNames} /></p>
-    <div className="news-byline">By {publication.name} sports desk <span>· {writerCredit(article.generatedBy)} · {newsDate(article.date)}</span></div>
+    <div className="news-byline">By {publication.name} sports desk <span>· <span className="news-writer">{writerCredit(article.generatedBy)}</span> · {newsDate(article.date)}</span></div>
     {feature && <DispatchPreview dispatch={feature} edition={article} stats={figureStats} lead={lead} people={people} subjects={reportedPeople([feature, article], people)} />}
     {/* The edition's own picture unless its feature already printed it; else the same-day companion art. */}
     {article.image ? article.image.src !== feature?.image?.src && <EditionArtwork article={article} lead={lead} /> : art}

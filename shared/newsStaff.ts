@@ -1,6 +1,7 @@
 /**
  * Author: GPT-6 / Codex (reasoning effort not exposed); GPT-6.1 Sol / Codex; Claude Opus 5.5 Max; Claude Opus 5.5 Medium
- * Date: 02-November-2026
+ * Date: 20-December-2026
+ *       Codex GPT 6.3 Astra: credit the Evening Edition on the Goose masthead.
  *       27-Nov-2026, Claude Opus 5.5 Medium: the editor's titles are Editor-in-Chief · Head Meat Proxy, and the editor's
  *       box carries one line on what he does (line), shared by the story pages, the server HTML and About the Paper.
  *       21-October-2026, Claude Opus 5.5 Low (Claude Haiku 5.5 takes the backup wire)
@@ -38,6 +39,14 @@ const WRITER_ROLES: Record<NewsWriter, { role: string; description: string; curr
   'claude-opus-5-5': { role: 'Commissioned features', description: 'Writes the in-depth features the human editor commissions from it directly, through the Claude Code subscription, from public sources and the studio’s own data. Its stories carry its name and follow the same reporting rules.', current: true },
 };
 const writers = (Object.keys(WRITER_ROLES) as NewsWriter[]).map(id => ({ id, name: writerCredit(id), ...WRITER_ROLES[id] }));
-export const NEWS_STAFF_WRITERS = NEWS_BRAND.goose ? writers.map(writer => ({ ...writer, role: 'Contributing writer', description: 'Published work keeps the actual model’s credit. Contributions do not imply a separate active desk or schedule.' })) : writers.filter(writer => writer.current);
+const eveningWriter = 'gpt-6.3-astra';
+export const NEWS_STAFF_WRITERS = NEWS_BRAND.goose ? [
+  {
+    id: eveningWriter, name: writerCredit(eveningWriter), role: 'Evening Edition',
+    description: 'Reports the day’s competition news and writes the Evening Edition.',
+    current: true,
+  },
+  ...writers.map(writer => ({ ...writer, role: 'Contributing writer', description: 'Published work keeps the actual model’s credit. Contributions do not imply a separate active desk or schedule.' })),
+] : writers.filter(writer => writer.current);
 export const NEWS_STAFF_ARCHIVE_WRITERS = writers.filter(writer => !writer.current);
 export const NEWS_STAFF_TOOL_CREDIT = 'Newsroom tools and page design also carry contributions from Claude Opus 5.5 and Claude Sonnet 5.5.';
