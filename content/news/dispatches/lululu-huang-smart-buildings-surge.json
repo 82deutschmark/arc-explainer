@@ -1,0 +1,118 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "neurips-2026-smart-buildings",
+  "dek": "Three weeks after joining Kaggle, Lululu Huang is in the money on the Smart Buildings public board.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "Huang takes the express lift",
+  "id": "lululu-huang-smart-buildings-surge",
+  "image": {
+    "alt": "A speckled grey goose in a hard hat pulls the red lever of a lift racing past lit offices. The nameplate puts Lululu Huang seventh on the public board.",
+    "caption": "Lululu Huang rocketed from 60th to sixth in Smart Buildings and slipped one place before press time.",
+    "src": "/news-images/goose-4d80ec734ea1461eebfe.webp"
+  },
+  "personIds": [
+    "lululu-huang"
+  ],
+  "publishedAt": "2026-12-21T23:02:15Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "evening",
+        "yesterday",
+        "today",
+        "profile",
+        "career",
+        "prizes"
+      ],
+      "text": "Lululu Huang yanked the lever and shot up 54 floors. Then the lift came down one.\n\nThat’s the raid of the round. Every team that held one of the last three paying places on Sunday is out in the cold."
+    },
+    {
+      "heading": "No room for a passenger",
+      "sourceIds": [
+        "evening",
+        "today",
+        "yesterday",
+        "prizes"
+      ],
+      "text": "Bot 325 slid from sixth on Sunday to tenth on Monday. Same score. Same submission count.\n\nHuang tore up from 60th to sixth by 18:04 UTC on 21 December. At 22:59 UTC the public board had Lululu Huang at #7. The score hadn’t budged.\n\nRun a finger down the scores from sixth to ninth. Four teams, the same five decimal places printed beside every one. At the finish, eighth gets $2,500. Ninth gets a lovely view of the cheque."
+    },
+    {
+      "heading": "The crowded room counts",
+      "sourceIds": [
+        "evaluation"
+      ],
+      "text": "Pack a conference room and leave the office next door empty. Let both rooms get chilly. It’s the shivering crowd in the conference room that hammers your score.\n\nThe simulator weights discomfort by the number of people in each room. Let the temperature drift too far and the penalty starts climbing faster with every degree. Turn up the heat and you pay for energy and carbon emissions. Lowest penalty wins."
+    },
+    {
+      "heading": "A change in the weather",
+      "sourceIds": [
+        "rules",
+        "timeline",
+        "evaluation",
+        "prizes"
+      ],
+      "text": "The private board signs the cheques.\n\nFinal submissions close on 15 January 2027 at 23:59 UTC. To hang on to a paying place, Huang has to keep the occupants happy across 30 combinations of unfamiliar buildings and weather."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-21T22:59:19Z",
+      "id": "evening",
+      "title": "Smart Buildings public board, 21 December 2026 at 22:59 UTC",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-21T18:04:22Z",
+      "id": "today",
+      "title": "Smart Buildings public board, 21 December 2026 at 18:04 UTC",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-20T18:04:32Z",
+      "id": "yesterday",
+      "title": "Smart Buildings public board, 20 December 2026 at 18:04 UTC",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard"
+    },
+    {
+      "accessedAt": "2026-12-21T18:09:17Z",
+      "id": "profile",
+      "title": "Lululu Huang on Kaggle",
+      "url": "https://www.kaggle.com/lululuhuang"
+    },
+    {
+      "accessedAt": "2026-12-21T18:09:45Z",
+      "id": "career",
+      "title": "Meta Kaggle, Users and UserAchievements for lululuhuang",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-21T18:05:57Z",
+      "id": "prizes",
+      "title": "Smart Buildings Competition — Main leaderboard prizes",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview/prizes"
+    },
+    {
+      "accessedAt": "2026-12-21T18:05:57Z",
+      "id": "evaluation",
+      "title": "Smart Buildings Competition — How comfort, energy and emissions are scored",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview/evaluation"
+    },
+    {
+      "accessedAt": "2026-12-21T18:05:57Z",
+      "id": "timeline",
+      "title": "Smart Buildings Competition — Competition calendar",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview/timeline"
+    },
+    {
+      "accessedAt": "2026-12-21T18:05:57Z",
+      "id": "rules",
+      "title": "Smart Buildings Competition — Final standings and the private test set",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/rules"
+    }
+  ],
+  "verifiedProseNames": [
+    "Lululu Huang",
+    "Bot 325"
+  ]
+}

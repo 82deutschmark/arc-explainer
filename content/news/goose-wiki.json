@@ -79,6 +79,7 @@
     "/news-images/cards/2026/len8487-comic-v1.webp": "54f02354291f38330d9297c54cb8766ce9352a8327bf03c4aaf8422d8f4cb14c",
     "/news-images/cards/2026/locbaop-comic-v1.webp": "21708fa54a584a551d7aa9d94b18f62c5d8a2e922f0c3fc660f32dba02b57f11",
     "/news-images/cards/2026/lohit-siriki-goose-v1.webp": "425559659b45c8b9f49bf7e256d4643731797863bfa2c60f994e2132ce87a4aa",
+    "/news-images/cards/2026/lululu-huang-smart-buildings.webp": "18cdd4a4e2043d9f53564325ff3a58071ff44e90ca1f673f7cf45780b50628ec",
     "/news-images/cards/2026/maciej-bird-v1.webp": "f022e10244cbb23e6d30b7849cf00e1014e7c158c3aeb5e9f5f91c7ecb7e3d95",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-back.webp": "c951cb2600f024e51b715cd7671477fe211b9c2db669007f06f83e198ad473de",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-person-full-bleed.webp": "cc4290817728a86a118c8d3f2f25bf1a6b8f3eefe3216523a989df8edd9174ca",
@@ -4667,6 +4668,21 @@
       "rank": null,
       "rows": [],
       "tier": null
+    },
+    "lululu-huang": {
+      "checkedAt": "2026-12-21T18:09:45.109893+00:00",
+      "joinedYear": 2026,
+      "location": null,
+      "medals": {
+        "bronze": 0,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/lululuhuang",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
     },
     "mark-barney": {
       "checkedAt": "2026-10-30T03:42:10Z",
@@ -12904,9 +12920,30 @@
       ],
       "name": "Nikolay Falaleev",
       "teamId": "17628926"
+    },
+    {
+      "aliases": [],
+      "briefing": "Smart Buildings entry listing lululuhuang on 21 December 2026.",
+      "competition": "neurips-2026-smart-buildings",
+      "facts": [
+        {
+          "checkedAt": "2026-12-21T13:13:33.722910-05:00",
+          "sourceTitle": "Smart Buildings public team roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard?teamId=17480534",
+          "text": "Kaggle lists lululuhuang as the sole account on Smart Buildings entry 17480534, Lululu Huang."
+        }
+      ],
+      "firstObservedAt": "2026-12-20T18:04:32Z",
+      "id": "neurips-2026-smart-buildings-17480534",
+      "lastObservedAt": "2026-12-21T18:04:22Z",
+      "members": [
+        "lululuhuang"
+      ],
+      "name": "Lululu Huang",
+      "teamId": "17480534"
     }
   ],
-  "fingerprint": "b9dc83438bf71f42e66639a0a0201425638bdc979c334dc5144ee88359ede03f",
+  "fingerprint": "531de3519dcd068dd6b049ea8b3360428a173150f6ac787917d66b3484fcea22",
   "people": [
     {
       "accounts": [
@@ -22087,6 +22124,50 @@
         }
       ],
       "name": "Nikolay Falaleev"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-21T18:09:45.109893+00:00",
+          "handle": "lululuhuang",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/lululuhuang",
+          "url": "https://www.kaggle.com/lululuhuang"
+        }
+      ],
+      "briefing": "Kaggle account lululuhuang, user 38292138. The grey goose engineer represents the default avatar in Smart Buildings.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-21T13:10:21.789072-05:00",
+          "sourceTitle": "Lululu Huang on Kaggle",
+          "sourceUrl": "https://www.kaggle.com/lululuhuang",
+          "text": "The lululuhuang profile identifies Lululu Huang and supplies the default grey goose avatar at https://storage.googleapis.com/kaggle-avatars/thumbnails/default-thumb.png."
+        },
+        {
+          "checkedAt": "2026-12-21T13:13:33.722910-05:00",
+          "sourceTitle": "Smart Buildings public team roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard?teamId=17480534",
+          "text": "Kaggle lists lululuhuang as the sole account on Smart Buildings entry 17480534, Lululu Huang."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "lululu-huang",
+      "memberships": [
+        {
+          "competition": "neurips-2026-smart-buildings",
+          "competitionId": "neurips-2026-smart-buildings",
+          "firstObservedAt": "2026-12-20T18:04:32Z",
+          "lastObservedAt": "2026-12-21T18:04:22Z",
+          "memberHandle": "lululuhuang",
+          "season": "2026",
+          "sourceTitle": "Kaggle leaderboard export",
+          "sourceUrl": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings/leaderboard?teamId=17480534",
+          "teamId": "17480534",
+          "teamName": "Lululu Huang"
+        }
+      ],
+      "name": "Lululu Huang"
     }
   ],
   "registry": {
@@ -27530,6 +27611,29 @@
         "personId": "nikolay-falaleev",
         "season": "2026",
         "setId": "squares-in-squares-2026"
+      },
+      {
+        "art": {
+          "alt": "Lululu Huang — Smart Buildings controls engineer",
+          "artworkId": "asset-18cdd4a4e2043d9f5356",
+          "commissionedAt": "2026-12-21T18:10:23+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/lululu-huang-smart-buildings.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-18cdd4a4e2043d9f5356.md"
+        ],
+        "biography": "Huang joined Kaggle in November 2026 and took on Smart Buildings under the handle lululuhuang. The challenge is to keep people comfortable in unfamiliar buildings while cutting energy costs and emissions.",
+        "description": "Kaggle account lululuhuang, user 38292138. The grey goose engineer represents the default avatar in Smart Buildings.",
+        "entries": [],
+        "id": "person-lululu-huang-neurips-2026-smart-buildings-2026",
+        "issuedAt": "2026-12-21T18:09:47+00:00",
+        "kind": "person",
+        "name": "Lululu Huang",
+        "personId": "lululu-huang",
+        "season": "2026",
+        "setId": "neurips-2026-smart-buildings-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -27747,6 +27851,18 @@
         "publisher": "The Loose Goose",
         "season": "2026",
         "setName": "Squares in Squares 2026",
+        "timeZone": "UTC"
+      },
+      {
+        "competitionIds": [
+          "neurips-2026-smart-buildings"
+        ],
+        "id": "neurips-2026-smart-buildings-2026",
+        "look": "topps86",
+        "name": "Smart Buildings Competition",
+        "publisher": "The Loose Goose",
+        "season": "2026",
+        "setName": "Smart Buildings Competition 2026",
         "timeZone": "UTC"
       }
     ],
