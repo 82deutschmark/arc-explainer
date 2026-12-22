@@ -76,6 +76,7 @@
     "/news-images/cards/2026/konbu17-seaweed-v1.webp": "9bd7c95110225b1eef787b8c43587628dd00941509cdc8bd78296d00e1d9f98e",
     "/news-images/cards/2026/kontext-arc2-team-v1.webp": "ef3f49726a16ccda7ee4519d59c5d8de247f2c93d59486bd56438dd84ead3d53",
     "/news-images/cards/2026/kw0nsi-comic-v1.webp": "e4a42090da9932a29a2336ae613031d58ff48e9555b20b2fab9bf7d1c042c059",
+    "/news-images/cards/2026/kwa-arcade.webp": "6ecbab4db44bbe65af47b04e4338713c5230eeb7b177264895bea12261583d66",
     "/news-images/cards/2026/len8487-comic-v1.webp": "54f02354291f38330d9297c54cb8766ce9352a8327bf03c4aaf8422d8f4cb14c",
     "/news-images/cards/2026/locbaop-comic-v1.webp": "21708fa54a584a551d7aa9d94b18f62c5d8a2e922f0c3fc660f32dba02b57f11",
     "/news-images/cards/2026/lohit-siriki-goose-v1.webp": "425559659b45c8b9f49bf7e256d4643731797863bfa2c60f994e2132ce87a4aa",
@@ -89,6 +90,7 @@
     "/news-images/cards/2026/meni-david-gottesman-name-that-llm.webp": "855528e681a4f819f492f93dcce0a867f435c8ba8aa72df54868ba452e5075a7",
     "/news-images/cards/2026/michael-poluektov-comic-v1.webp": "acc82d3660e5a270756bae96defdd3085e630bc80aca12613d6eac27153fddc2",
     "/news-images/cards/2026/michal-tesnar-tufa-card-v1.webp": "33f0dd19d41045b90b3171ccb34916bdcc07e71aff69dd1bb6c44fa4744ef125",
+    "/news-images/cards/2026/milkcoffee-arcade.webp": "f372448a2f3f8f9478337d5c46b4e27bcb6a1de296a42dfb4eabeca6e58d4939",
     "/news-images/cards/2026/minhtu123-comic-v1.webp": "d4aacf6e67bcbbe95272b3871488bc782c1272de6f9ed8647bdec8c263398cd9",
     "/news-images/cards/2026/mithil-a-vakde-arc2-v4.webp": "b2a0c2cc5988a1a316758892117177df88e116957748982031d9086a468b8391",
     "/news-images/cards/2026/muhammad-yassir-comic-v1.webp": "28e8e219c6c52b8d37a98519f2e32cde94192f44e4c891dbb346819d1568030b",
@@ -109,6 +111,7 @@
     "/news-images/cards/2026/osaka-maciej-natalia-team-v1.webp": "f1b53fac0950f948e1b3843be0f20b4f96bcfbe964cd36514218f684c4cf94e2",
     "/news-images/cards/2026/pensukesan-comic-v1.webp": "43d4f17a62bb715b35ee15d1203bd4d365bf2e63a0fbc2fdd4b7aa2e45a90d41",
     "/news-images/cards/2026/pompom555-orca-v2.webp": "e094c9a997444e04c97ee9744c574a72130a52e29198dcdb21f0e19304d76a6e",
+    "/news-images/cards/2026/preferred-gaming-agent-arcade.webp": "0e58e5bf44dea27b5cea89d74b2736e6947b578fa5dc3f7cc2a743f53ca0b168",
     "/news-images/cards/2026/rabbithole-team-v1.webp": "049fbb27bbc5794af4ae545b0f735eef71dc7d8fcb582d5fdf1efa85d506a6fc",
     "/news-images/cards/2026/ravi-teja-comic-v1.webp": "8f61d7b12dab20d3ffa8e9b706061a3dbe91ed3e21a76a6492457625ccebf617",
     "/news-images/cards/2026/refv00-solo-v2.webp": "02df2a5dc3c580ccd4d1ab399d7de63badbd289560455a0e8c499b91dfa79e70",
@@ -4389,6 +4392,21 @@
       ],
       "tier": "Expert"
     },
+    "kwa": {
+      "checkedAt": "2026-12-22T18:09:55+00:00",
+      "joinedYear": 2018,
+      "location": "Japan",
+      "medals": {
+        "bronze": 4,
+        "gold": 1,
+        "silver": 7
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/ikaroskaggle",
+      "rank": null,
+      "rows": [],
+      "tier": "Master"
+    },
     "lohit-siriki": {
       "checkedAt": "2026-10-30T12:15:00Z",
       "joinedYear": 2022,
@@ -5027,6 +5045,21 @@
       "rows": [],
       "tier": null
     },
+    "milkcoffee": {
+      "checkedAt": "2026-12-22T18:09:55+00:00",
+      "joinedYear": 2021,
+      "location": "Japan",
+      "medals": {
+        "bronze": 1,
+        "gold": 1,
+        "silver": 3
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/milkcoffeen",
+      "rank": null,
+      "rows": [],
+      "tier": "Master"
+    },
     "mithil-a-vakde": {
       "checkedAt": "2026-10-30T14:33:20Z",
       "joinedYear": 2019,
@@ -5277,6 +5310,21 @@
         }
       ],
       "tier": null
+    },
+    "naoism": {
+      "checkedAt": "2026-12-22T18:09:55+00:00",
+      "joinedYear": 2018,
+      "location": "Japan",
+      "medals": {
+        "bronze": 4,
+        "gold": 4,
+        "silver": 7
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/naoism",
+      "rank": null,
+      "rows": [],
+      "tier": "Master"
     },
     "nikolay-falaleev": {
       "checkedAt": "2026-12-20T18:10:35.331183+00:00",
@@ -12770,17 +12818,28 @@
       "teamId": "17434745"
     },
     {
-      "aliases": [],
-      "briefing": "The Generalist Gaming Agent entry with naoism as its only listed account in the dated published board.",
+      "aliases": [
+        "Naoism"
+      ],
+      "briefing": "Entry 17523007 carried the name Naoism with one account on 7 December and all three accounts by 10 December. The same trio appears as Preferred Gaming Agent on 22 December.",
       "competition": "generalist-gaming-agent",
-      "facts": [],
+      "facts": [
+        {
+          "checkedAt": "2026-12-22T18:14:31+00:00",
+          "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "Generalist Gaming Agent entry 17523007 listed naoism alone on 7 December 2026. By 10 December at 18:00 UTC it listed ikaroskaggle, milkcoffeen and naoism under Naoism. The same three accounts were listed under Preferred Gaming Agent on 22 December."
+        }
+      ],
       "firstObservedAt": "2026-12-07T17:30:07Z",
       "id": "generalist-gaming-agent-17523007",
-      "lastObservedAt": "2026-12-07T18:00:04Z",
+      "lastObservedAt": "2026-12-22T18:00:06Z",
       "members": [
+        "ikaroskaggle",
+        "milkcoffeen",
         "naoism"
       ],
-      "name": "Naoism",
+      "name": "Preferred Gaming Agent",
       "teamId": "17523007"
     },
     {
@@ -12943,7 +13002,7 @@
       "teamId": "17480534"
     }
   ],
-  "fingerprint": "531de3519dcd068dd6b049ea8b3360428a173150f6ac787917d66b3484fcea22",
+  "fingerprint": "c560811aed49a6e4d3015bff70a6c957aa8abc3b1ec540c6dfb72fe233b76455",
   "people": [
     {
       "accounts": [
@@ -21884,15 +21943,35 @@
           "sourceTitle": "Official Kaggle profile",
           "sourceUrl": "https://www.kaggle.com/naoism",
           "url": "https://www.kaggle.com/naoism"
+        },
+        {
+          "checkedAt": "2026-12-22T18:15:35+00:00",
+          "handle": "naoism00",
+          "platform": "x",
+          "sourceTitle": "Profile links to the verified Kaggle account naoism",
+          "sourceUrl": "https://x.com/naoism00",
+          "url": "https://x.com/naoism00"
         }
       ],
-      "briefing": "Naoism competes on Kaggle as naoism and is the only listed account on the Generalist Gaming Agent entry of the same name in the dated board read.",
+      "briefing": "naoism on Kaggle. Naoism raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and milkcoffee on Preferred Gaming Agent. The 7 December one-account appearance belongs to the same entry.",
       "facts": [
         {
           "checkedAt": "2026-12-07T18:00:04Z",
           "sourceTitle": "Official Kaggle profile",
           "sourceUrl": "https://www.kaggle.com/naoism",
           "text": "The official profile links a cartoon avatar with a black swept fringe, narrow eyes and a small smile. The avatar is the Arcade character reference."
+        },
+        {
+          "checkedAt": "2026-12-22T18:00:06Z",
+          "sourceTitle": "Generalist Gaming Agent roster",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The same Generalist Gaming Agent entry was listed under Naoism on 7 December with one account, and under Preferred Gaming Agent on 22 December with three."
+        },
+        {
+          "checkedAt": "2026-12-22T18:14:31+00:00",
+          "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "Generalist Gaming Agent entry 17523007 listed naoism alone on 7 December 2026. By 10 December at 18:00 UTC it listed ikaroskaggle, milkcoffeen and naoism under Naoism. The same three accounts were listed under Preferred Gaming Agent on 22 December."
         }
       ],
       "hallOfFame": [],
@@ -21902,13 +21981,13 @@
           "competition": "generalist-gaming-agent",
           "competitionId": "generalist-gaming-agent",
           "firstObservedAt": "2026-12-07T17:30:07Z",
-          "lastObservedAt": "2026-12-07T18:00:04Z",
+          "lastObservedAt": "2026-12-22T18:00:06Z",
           "memberHandle": "naoism",
           "season": "2026",
-          "sourceTitle": "Autoresearch Arena’s published Generalist Gaming board",
+          "sourceTitle": "Generalist Gaming Agent roster",
           "sourceUrl": "https://garc.logarb.com/api/v1/board",
           "teamId": "17523007",
-          "teamName": "Naoism"
+          "teamName": "Preferred Gaming Agent"
         }
       ],
       "name": "Naoism"
@@ -22168,6 +22247,90 @@
         }
       ],
       "name": "Lululu Huang"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-22T18:09:55+00:00",
+          "handle": "ikaroskaggle",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/ikaroskaggle",
+          "url": "https://www.kaggle.com/ikaroskaggle"
+        }
+      ],
+      "briefing": "ikaroskaggle on Kaggle. kwa raced for Preferred ARC in the 2026 ARC Prize and shares the controls with milkcoffee and Naoism on Preferred Gaming Agent.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-22T18:14:31+00:00",
+          "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "Generalist Gaming Agent entry 17523007 listed naoism alone on 7 December 2026. By 10 December at 18:00 UTC it listed ikaroskaggle, milkcoffeen and naoism under Naoism. The same three accounts were listed under Preferred Gaming Agent on 22 December."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "kwa",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-10T18:00:05Z",
+          "lastObservedAt": "2026-12-22T18:00:06Z",
+          "memberHandle": "ikaroskaggle",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming Agent roster",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17523007",
+          "teamName": "Preferred Gaming Agent"
+        }
+      ],
+      "name": "kwa"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-22T18:09:55+00:00",
+          "handle": "milkcoffeen",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/milkcoffeen",
+          "url": "https://www.kaggle.com/milkcoffeen"
+        },
+        {
+          "checkedAt": "2026-12-22T18:15:35+00:00",
+          "handle": "milkcoffeen",
+          "platform": "x",
+          "sourceTitle": "Kaggle profile names its X account",
+          "sourceUrl": "https://www.kaggle.com/milkcoffeen",
+          "url": "https://x.com/milkcoffeen"
+        }
+      ],
+      "briefing": "milkcoffeen on Kaggle. milkcoffee raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and Naoism on Preferred Gaming Agent.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-22T18:14:31+00:00",
+          "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "Generalist Gaming Agent entry 17523007 listed naoism alone on 7 December 2026. By 10 December at 18:00 UTC it listed ikaroskaggle, milkcoffeen and naoism under Naoism. The same three accounts were listed under Preferred Gaming Agent on 22 December."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "milkcoffee",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-10T18:00:05Z",
+          "lastObservedAt": "2026-12-22T18:00:06Z",
+          "memberHandle": "milkcoffeen",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming Agent roster",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17523007",
+          "teamName": "Preferred Gaming Agent"
+        }
+      ],
+      "name": "milkcoffee"
     }
   ],
   "registry": {
@@ -27228,7 +27391,8 @@
         "artNotes": [
           "Approval and scene conditions: wiki/artwork/asset-f07a22396b8c578c187e.md"
         ],
-        "description": "Naoism competes on Kaggle as naoism and is the only listed account on the Generalist Gaming Agent entry of the same name in the dated board read.",
+        "biography": "Naoism raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and milkcoffee on Preferred Gaming Agent.",
+        "description": "naoism on Kaggle. Naoism raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and milkcoffee on Preferred Gaming Agent. The 7 December one-account appearance belongs to the same entry.",
         "entries": [],
         "id": "person-naoism-generalist-gaming-agent-2026",
         "issuedAt": "2026-12-07T18:03:12+00:00",
@@ -27240,17 +27404,18 @@
       },
       {
         "art": {
-          "alt": "Naoism’s reframed Arcade team portrait",
-          "artworkId": "asset-fc922b56330f12014ff5",
-          "commissionedAt": "2026-12-07T23:54:25+00:00",
+          "alt": "Preferred Gaming Agent at the wheel",
+          "artworkId": "asset-0e58e5bf44dea27b5cea",
+          "commissionedAt": "2026-12-22T18:10:43+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
-          "src": "/news-images/cards/2026/naoism-arcade-team-front-v2.webp"
+          "src": "/news-images/cards/2026/preferred-gaming-agent-arcade.webp"
         },
         "artFallback": "none",
         "artNotes": [
-          "Approval and scene conditions: wiki/artwork/asset-fc922b56330f12014ff5.md"
+          "Approval and scene conditions: wiki/artwork/asset-0e58e5bf44dea27b5cea.md"
         ],
-        "description": "The Generalist Gaming Agent entry with naoism as its only listed account in the dated published board.",
+        "biography": "Three Preferred ARC teammates take on unfamiliar games together. Naoism, kwa and milkcoffee race under the name Preferred Gaming Agent.",
+        "description": "Entry 17523007 carried the name Naoism with one account on 7 December and all three accounts by 10 December. The same trio appears as Preferred Gaming Agent on 22 December.",
         "entries": [
           {
             "competition": "generalist-gaming-agent",
@@ -27261,7 +27426,7 @@
         "id": "team-generalist-gaming-agent--17523007-generalist-gaming-agent-2026",
         "issuedAt": "2026-12-07T18:03:12+00:00",
         "kind": "team",
-        "name": "Naoism",
+        "name": "Preferred Gaming Agent",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
       },
@@ -27634,6 +27799,52 @@
         "personId": "lululu-huang",
         "season": "2026",
         "setId": "neurips-2026-smart-buildings-2026"
+      },
+      {
+        "art": {
+          "alt": "kwa at the arcade controls",
+          "artworkId": "asset-6ecbab4db44bbe65af47",
+          "commissionedAt": "2026-12-22T18:10:38+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/kwa-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-6ecbab4db44bbe65af47.md"
+        ],
+        "biography": "kwa raced for Preferred ARC in the 2026 ARC Prize and shares the controls with milkcoffee and Naoism on Preferred Gaming Agent.",
+        "description": "ikaroskaggle on Kaggle. kwa raced for Preferred ARC in the 2026 ARC Prize and shares the controls with milkcoffee and Naoism on Preferred Gaming Agent.",
+        "entries": [],
+        "id": "person-kwa-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-22T18:10:37+00:00",
+        "kind": "person",
+        "name": "kwa",
+        "personId": "kwa",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "milkcoffee at the arcade controls",
+          "artworkId": "asset-f372448a2f3f8f947833",
+          "commissionedAt": "2026-12-22T18:10:41+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/milkcoffee-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-f372448a2f3f8f947833.md"
+        ],
+        "biography": "milkcoffee raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and Naoism on Preferred Gaming Agent.",
+        "description": "milkcoffeen on Kaggle. milkcoffee raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and Naoism on Preferred Gaming Agent.",
+        "entries": [],
+        "id": "person-milkcoffee-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-22T18:10:41+00:00",
+        "kind": "person",
+        "name": "milkcoffee",
+        "personId": "milkcoffee",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",

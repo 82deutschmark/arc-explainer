@@ -1,0 +1,55 @@
+{
+  "id": "generalist-gaming-agent-2026-12-15T0600Z",
+  "competition": "generalist-gaming-agent",
+  "board": "public",
+  "observedAt": "2026-12-15T06:00:06Z",
+  "savedAt": "2026-12-22T18:12:25+00:00",
+  "source": "https://garc.logarb.com/api/v1/board",
+  "covers": "The three leading teams on the public board.",
+  "doesNotCover": "Other entries, private results or awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "lastSubmission",
+    "members"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "Daniel Franzen",
+      "teamId": "17457080",
+      "score": "0.588",
+      "entries": 45,
+      "lastSubmission": "2026-12-10T23:45:27Z",
+      "members": [
+        "dfranzen"
+      ]
+    },
+    {
+      "place": 2,
+      "team": "Majkel",
+      "teamId": "17451568",
+      "score": "0.505",
+      "entries": 12,
+      "lastSubmission": "2026-12-06T08:44:10Z",
+      "members": [
+        "majkel1337"
+      ]
+    },
+    {
+      "place": 3,
+      "team": "Naoism",
+      "teamId": "17523007",
+      "score": "0.498",
+      "entries": 16,
+      "lastSubmission": "2026-12-13T12:36:52Z",
+      "members": [
+        "ikaroskaggle",
+        "milkcoffeen",
+        "naoism"
+      ]
+    }
+  ]
+}

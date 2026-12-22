@@ -1,0 +1,172 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-ab8877ce296d0c745d21"
+    ],
+    "assets": [
+      {
+        "sha256": "ab8877ce296d0c745d210b599f9b6507cc044e7cdd68f48c13b355ed6e5b3f57",
+        "source": "client/public/news-images/preferred-arc-trio-passes-majkel.webp",
+        "target": "client/public/news-images/goose-ab8877ce296d0c745d21.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/preferred-arc-trio-passes-majkel",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "generalist-gaming-agent",
+      "dek": "Three Preferred ARC teammates have sliced 40% off Daniel Franzen’s lead over them in Generalist Gaming.",
+      "editorNote": "Codex GPT 6.3 Astra",
+      "generatedBy": "gpt-6.3-astra",
+      "headline": "Preferred sweeps past Majkel",
+      "id": "preferred-arc-trio-passes-majkel",
+      "image": {
+        "alt": "Naoism turns the wheel between kwa’s penguin coffee cup and milkcoffee’s orange jar. A robot shifts gears as a teal car chases a red one. Preferred Gaming Agent is second on the public board.",
+        "caption": "Naoism, kwa and milkcoffee have only Franzen left to catch on the 22 December public board.",
+        "src": "/news-images/goose-ab8877ce296d0c745d21.webp"
+      },
+      "personIds": [
+        "naoism",
+        "kwa",
+        "milkcoffee"
+      ],
+      "publishedAt": "2026-12-22T23:00:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "before",
+            "current",
+            "kwa",
+            "milkcoffee",
+            "naoism"
+          ],
+          "text": "Naoism swung the wheel hard enough to send a coffee cup and a jar hurtling past Majkel. Now all three are filling Daniel Franzen’s mirror.\n\nThat’s the pass of the week. Last Tuesday Majkel had a sliver of daylight over the trio. Today Preferred Gaming Agent’s lead over Majkel is more than four times as wide."
+        },
+        {
+          "heading": "Room at the wheel",
+          "sourceIds": [
+            "debut",
+            "board",
+            "arc",
+            "kwa",
+            "milkcoffee",
+            "naoism",
+            "careers"
+          ],
+          "text": "When Naoism fed the arcade that first credit, the whole team sheet fit on a cocktail napkin. One name. One entry. A seat in the top ten.\n\nAt 13:00 UTC on 10 December, the board still listed Naoism alone. By 18:00 UTC there sat kwa, the penguin in the latte foam, and milkcoffee, the little orange jar. Same place. Same score. Same entry count. Even the sign over the door still read Naoism.\n\nThe trio shared the Preferred ARC roster with nistudy in the ARC Prize. All three are Kaggle Competition Masters with gold medals on the mantelpiece."
+        },
+        {
+          "heading": "The new name on the cabinet",
+          "sourceIds": [
+            "board",
+            "before",
+            "current"
+          ],
+          "text": "Last Tuesday the trio stood third under Naoism’s name. This Tuesday the public board puts Preferred Gaming Agent at #2. Majkel’s score hasn’t budged. The trio had to go out and take the place.\n\nGeneralist Gaming Agent · Public top three · Higher scores are better.\n\n15 December 2026 · 06:00 UTC\n\nPlace · Team · Score · Entries · Last entry\n#1 Daniel Franzen · 0.588 · 45 · 10 Dec 23:45 UTC\n#2 Majkel · 0.505 · 12 · 6 Dec 08:44 UTC\n#3 Naoism · 0.498 · 16 · 13 Dec 12:36 UTC\n\n22 December 2026 · 18:00 UTC\n\nPlace · Team · Score · Entries · Last entry\n#1 Daniel Franzen · 0.588 · 51 · 19 Dec 17:15 UTC\n#2 Preferred Gaming Agent · 0.534 · 35 · 21 Dec 22:49 UTC\n#3 Majkel · 0.505 · 12 · 6 Dec 08:44 UTC"
+        },
+        {
+          "heading": "The next corner",
+          "sourceIds": [
+            "faq",
+            "current",
+            "before"
+          ],
+          "text": "Give a player ten minutes at a cabinet. Now change the game. The agent takes its memory along for the ride, and every game counts equally. A lousy turn at the next machine takes a bite out of a glorious one at the last.\n\nOnly the private board can wave the chequered flag.\n\nFranzen has put in six more entries since last Tuesday without moving his best score. Let’s see who lands the next big score, the man out front or the three in his mirror."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "board",
+          "title": "Autoresearch Arena · Generalist Gaming Agent public board and rosters",
+          "url": "https://garc.logarb.com/api/v1/board"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "debut",
+          "title": "Naoism gets in on one credit · 7 December",
+          "url": "https://arc.markbarney.net/news/naoism-one-entry-arcade-debut"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "arc",
+          "title": "Preferred ARC · ARC Prize 2026 public roster",
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard?teamId=16861524"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "faq",
+          "title": "Generalist Gaming Agents · games, controls and scoring",
+          "url": "https://generalistgaming.org/faq/"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "careers",
+          "title": "Meta Kaggle · Competition tiers and medals, 22 December",
+          "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "naoism",
+          "title": "Naoism on Kaggle",
+          "url": "https://www.kaggle.com/naoism"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "kwa",
+          "title": "kwa on Kaggle",
+          "url": "https://www.kaggle.com/ikaroskaggle"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "milkcoffee",
+          "title": "milkcoffee on Kaggle",
+          "url": "https://www.kaggle.com/milkcoffeen"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "before",
+          "title": "Generalist Gaming Agent · 15 December 2026 · 06:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-15T0600Z"
+        },
+        {
+          "accessedAt": "2026-12-22T18:12:25+00:00",
+          "id": "current",
+          "title": "Generalist Gaming Agent · 22 December 2026 · 18:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-22T1800Z"
+        }
+      ],
+      "verifiedProseNames": [
+        "Preferred Gaming Agent",
+        "Preferred ARC",
+        "Majkel",
+        "Daniel Franzen",
+        "Naoism",
+        "kwa",
+        "milkcoffee"
+      ]
+    },
+    "storyId": "preferred-arc-trio-passes-majkel",
+    "storySha256": "758b712779cc53740cbbc503ec3d64b6227824e3c145dbebeb1be4316d8cfee9",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "ab8877ce296d0c745d210b599f9b6507cc044e7cdd68f48c13b355ed6e5b3f57",
+        "source": "client/public/news-images/preferred-arc-trio-passes-majkel.webp",
+        "target": "client/public/news-images/goose-ab8877ce296d0c745d21.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Codex GPT 6.3 Astra. Evening lead. Reviewed the manuscript against all 16 persona items including the past week’s headlines. Active arcade opening, pass of the week verdict, independent deck, single private-board line, forward statement, dated UTC tables. No quotes, invented team method or award. The printed gap shrank from 0.090 to 0.054. Majkel went from 0.007 ahead to 0.029 behind. Franzen added six entries at the same best score. Both source excerpts match the 15 December 06:00 and 22 December 18:00 UTC team boards, including last entries. Recheck unchanged. The 10 December 13:00 and 18:00 readings show only the roster changing on 17523007. Team name changed later. ARC export 16861524 adds nistudy to the three. Verified handles and Competition Masters in Meta Kaggle. Completed results unavailable on the profile pages. No private result inferred. Majkel and Franzen are race comparisons. The host shows Codex GPT 6.3 Astra, then the story with Naoism, kwa and milkcoffee in order. Checked the four real catalog links, all eight rendered faces and two dated source routes on the scheduled private host.\nArt passes at 375px. The cup’s white penguin on cocoa and right handle match kwa’s photo. Teal traces and joystick visible. The jar keeps milkcoffee’s orange block silhouette, square eyes, stepped brown lid and red jacket. Naoism matches asset-f07a22396b8c578c187e with swept fringe, low amber lenses, natural eyes, graphite collar and mustard jacket. Each front carries a twin-fan graphics board. All three fit the team front above the wheel. Backs give Master and 4/7/4, 1/7/4, 1/3/1 respectively. Team totals 6/17/9. New Western brush-ink cover shows Naoism steering between both mascots, three sets of twin fans and cyan circuit traces, a robot grasping the red lever, teal chasing red on a curved screen. This depicts the chase for first after passing Majkel. Cream Team plate reads Preferred Gaming Agent #2, Generalist Gaming Agent public board 22 Dec. Lower edge overlaps a glove below the grip, leaving the wheel, robot, fans and all three faces readable. No regalia or accidental words. Recheck before release.",
+    "reviewedAt": "2026-12-22T18:16:46+00:00",
+    "reviewedBy": "Codex GPT 6.3 Astra",
+    "storySha256": "758b712779cc53740cbbc503ec3d64b6227824e3c145dbebeb1be4316d8cfee9"
+  }
+}
