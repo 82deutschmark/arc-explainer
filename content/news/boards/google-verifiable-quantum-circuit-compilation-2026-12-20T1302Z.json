@@ -1,0 +1,106 @@
+{
+  "id": "google-verifiable-quantum-circuit-compilation-2026-12-20T1302Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "board": "public",
+  "observedAt": "2026-12-20T13:02:24Z",
+  "savedAt": "2026-12-24T18:14:13Z",
+  "source": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/2026-12-20-pitch-final-google-verifiable-quantum-circuit-compilation/google-verifiable-quantum-circuit-compilation.zip",
+    "sha256": "0a2040c41ef987406c35cf751ca82cbefcee07a9a66c4aeb1f6a0f5ad00782e8"
+  },
+  "covers": "First ten places plus Cong Lu and Isaiah @ Tufa Labs when outside the top ten.",
+  "doesNotCover": "Other entries outside the top ten, private standings or awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "Entangled Team",
+      "teamId": "17180610",
+      "score": "36.97325",
+      "entries": 163
+    },
+    {
+      "place": 2,
+      "team": "Z³C¹onverG¹ence",
+      "teamId": "17182480",
+      "score": "36.71392",
+      "entries": 111
+    },
+    {
+      "place": 3,
+      "team": "Md Boktiar Mahbub Murad",
+      "teamId": "17212718",
+      "score": "36.23979",
+      "entries": 40
+    },
+    {
+      "place": 4,
+      "team": "VAGO Superposition",
+      "teamId": "17188282",
+      "score": "36.19938",
+      "entries": 49
+    },
+    {
+      "place": 5,
+      "team": "Qitsune",
+      "teamId": "17191153",
+      "score": "36.07067",
+      "entries": 36
+    },
+    {
+      "place": 6,
+      "team": "Ali Shirvani",
+      "teamId": "17437463",
+      "score": "36.04259",
+      "entries": 6
+    },
+    {
+      "place": 7,
+      "team": "makerY",
+      "teamId": "17610007",
+      "score": "35.42030",
+      "entries": 16
+    },
+    {
+      "place": 8,
+      "team": "Slow and Steady",
+      "teamId": "17180426",
+      "score": "35.40328",
+      "entries": 105
+    },
+    {
+      "place": 9,
+      "team": "insane in the m-brane",
+      "teamId": "17588315",
+      "score": "35.34156",
+      "entries": 6
+    },
+    {
+      "place": 10,
+      "team": "Yicheng Guang & Taiseiu",
+      "teamId": "17234112",
+      "score": "35.24141",
+      "entries": 144
+    },
+    {
+      "place": 25,
+      "team": "Isaiah @ Tufa Labs",
+      "teamId": "17306534",
+      "score": "34.76258",
+      "entries": 3
+    },
+    {
+      "place": 4603,
+      "team": "Cong Lu",
+      "teamId": "17600665",
+      "score": "3.71061",
+      "entries": 6
+    }
+  ]
+}

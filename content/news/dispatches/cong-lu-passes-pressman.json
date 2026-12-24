@@ -1,0 +1,174 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "dek": "Seven more entries took a Google Quantum newcomer from 4,791st to eighth. Then Slow and Steady came flying past.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "Cong Lu roars past Pressman",
+  "id": "cong-lu-passes-pressman",
+  "image": {
+    "alt": "CL’s white goose in a cyan visor steers a brass racer past Isaiah Pressman’s Canada goose in red. Cong Lu is ninth on the Google Quantum public board.",
+    "caption": "CL gets the jump on Isaiah Pressman. Slow and Steady came through next.",
+    "src": "/news-images/goose-5aae04d576ffa3a55384.webp"
+  },
+  "personIds": [
+    "congluml",
+    "isaiahp"
+  ],
+  "publishedAt": "2026-12-24T23:02:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "pass",
+        "board",
+        "entry",
+        "cl",
+        "isaiah",
+        "tufa",
+        "career",
+        "late"
+      ],
+      "text": "CL plants a wing on the brass wheel and blows the doors off Isaiah Pressman. That white goose is ninth now. The Tufa Labs Grandmaster has a lovely view of its tail feathers.\n\nThe name on the car is Cong Lu. CL, the only account on the team sheet, joined Kaggle this month."
+    },
+    {
+      "heading": "Going the wrong way",
+      "sourceIds": [
+        "sunday",
+        "start",
+        "pass",
+        "board",
+        "arc",
+        "team",
+        "tufa",
+        "prizes",
+        "late"
+      ],
+      "text": "On Sunday, Pressman was outside the top twenty. By Wednesday the Grandmaster was one place short of the money. A fine bit of driving from a member of the Tufa Labs team that won this year’s ARC Prize games contest.\n\nOver the same stretch CL improved the score and went backwards. Then came the charge. The score shot up nearly tenfold.\n\nThat’s the drive of the week. The cheekiest move belongs to Slow and Steady. First it barged past Pressman. Two entries later it swept past CL for eighth.\n\nPressman has slipped from seventh to tenth without dropping a digit."
+    },
+    {
+      "heading": "The passing lane",
+      "sourceIds": [
+        "sunday",
+        "start",
+        "pass",
+        "board",
+        "scoring",
+        "late"
+      ],
+      "text": "Google Quantum public board · December 2026 · Higher is better.\n\n20 December · 13:02 UTC\n\nIsaiah @ Tufa Labs · Place #25 · Score 34.76258 · Entries 3.\n\nCong Lu · Place #4,603 · Score 3.71061 · Entries 6.\n\n23 December · 22:59 UTC\n\nIsaiah @ Tufa Labs · Place #7 · Score 35.88186 · Entries 4.\n\nCong Lu · Place #4,791 · Score 3.71624 · Entries 16.\n\n24 December · 13:03 UTC\n\nCong Lu · Place #8 · Score 35.98041 · Entries 23.\n\nIsaiah @ Tufa Labs · Place #9 · Score 35.88186 · Entries 4.\n\nSlow and Steady · Place #10 · Score 35.85556 · Entries 115.\n\n24 December · 18:02 UTC\n\nQitsune · Place #6 · Score 36.17419 · Entries 43.\n\nCong Lu · Place #8 · Score 35.98041 · Entries 23.\n\nSlow and Steady · Place #9 · Score 35.94731 · Entries 117.\n\nIsaiah @ Tufa Labs · Place #10 · Score 35.88186 · Entries 4.\n\n24 December · 22:57 UTC\n\nYicheng/Taisei/Angus/Thembones · Place #6 · Score 36.17498 · Entries 244.\n\nQitsune · Place #7 · Score 36.17419 · Entries 43.\n\nSlow and Steady · Place #8 · Score 36.07432 · Entries 119.\n\nCong Lu · Place #9 · Score 35.98041 · Entries 23.\n\nIsaiah @ Tufa Labs · Place #10 · Score 35.88186 · Entries 4."
+    },
+    {
+      "heading": "The last paying place",
+      "sourceIds": [
+        "board",
+        "scoring",
+        "prizes",
+        "rules",
+        "late"
+      ],
+      "text": "Google wants cheaper quantum circuits for fusion, optimisation and chemistry. Here’s the beauty of the scoring. Cut the cost of one circuit in half and double the cost of another. Leave the third alone. Your score goes precisely nowhere.\n\nUp the road, Yicheng/Taisei/Angus/Thembones squeezed past Qitsune for sixth. Less than a thousandth of a point separates them. Sixth pays $5,000.\n\nOnly the private board can put that money in a pocket.\n\nCan CL reel Slow and Steady back in before Pressman gets a wing alongside?"
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-20T13:02:24Z",
+      "id": "sunday",
+      "title": "Google Quantum public board, 20 December 2026 at 13:02 UTC",
+      "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-20T1302Z"
+    },
+    {
+      "accessedAt": "2026-12-23T22:59:03Z",
+      "id": "start",
+      "title": "Google Quantum public board, 23 December 2026 at 22:59 UTC",
+      "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-23T2259Z"
+    },
+    {
+      "accessedAt": "2026-12-24T13:03:03Z",
+      "id": "pass",
+      "title": "Google Quantum public board, 24 December 2026 at 13:03 UTC",
+      "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-24T1303Z"
+    },
+    {
+      "accessedAt": "2026-12-24T18:02:52Z",
+      "id": "board",
+      "title": "Google Quantum public board, 24 December 2026 at 18:02 UTC",
+      "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-24T1802Z"
+    },
+    {
+      "accessedAt": "2026-12-24T22:57:32Z",
+      "id": "late",
+      "title": "Google Quantum public board, 24 December 2026 at 22:57 UTC",
+      "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-24T2257Z"
+    },
+    {
+      "accessedAt": "2026-12-24T22:57:32Z",
+      "id": "entry",
+      "title": "Cong Lu roster",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17600665"
+    },
+    {
+      "accessedAt": "2026-12-24T18:04:02Z",
+      "id": "cl",
+      "title": "CL on Kaggle",
+      "url": "https://www.kaggle.com/congluml"
+    },
+    {
+      "accessedAt": "2026-12-24T18:04:02Z",
+      "id": "isaiah",
+      "title": "Isaiah Pressman on Kaggle",
+      "url": "https://www.kaggle.com/pressman1"
+    },
+    {
+      "accessedAt": "2026-12-24T22:57:32Z",
+      "id": "tufa",
+      "title": "Isaiah @ Tufa Labs roster",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17306534"
+    },
+    {
+      "accessedAt": "2026-12-24T13:02:02Z",
+      "id": "career",
+      "title": "Kaggle membership and competition medals",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-24T13:03:03Z",
+      "id": "arc",
+      "title": "ARC Prize 2026 results",
+      "url": "https://arcprize.org/competitions/2026"
+    },
+    {
+      "accessedAt": "2026-12-23T12:59:42Z",
+      "id": "team",
+      "title": "Tufa Labs in ARC-AGI-3",
+      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard?teamId=15486995"
+    },
+    {
+      "accessedAt": "2026-12-24T18:06:24Z",
+      "id": "prizes",
+      "title": "Google Quantum leaderboard prizes",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview/prizes"
+    },
+    {
+      "accessedAt": "2026-12-24T18:06:24Z",
+      "id": "scoring",
+      "title": "How Google scores the circuits",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview/evaluation"
+    },
+    {
+      "accessedAt": "2026-12-24T18:06:24Z",
+      "id": "rules",
+      "title": "Final standings and awards",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/rules"
+    }
+  ],
+  "verifiedProseNames": [
+    "CL",
+    "Cong Lu",
+    "Isaiah Pressman",
+    "Isaiah @ Tufa Labs",
+    "Slow and Steady",
+    "Qitsune",
+    "Tufa Labs",
+    "Yicheng/Taisei/Angus/Thembones"
+  ]
+}

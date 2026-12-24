@@ -1,0 +1,99 @@
+{
+  "id": "google-verifiable-quantum-circuit-compilation-2026-12-23T2259Z",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "board": "public",
+  "observedAt": "2026-12-23T22:59:03Z",
+  "savedAt": "2026-12-24T18:14:13Z",
+  "source": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/2026-12-23/release/google-verifiable-quantum-circuit-compilation.zip",
+    "sha256": "73573d125a733bca4b9d5cf8a7430a9ef00c13204aec64118b22085de7398d86"
+  },
+  "covers": "First ten places plus Cong Lu and Isaiah @ Tufa Labs when outside the top ten.",
+  "doesNotCover": "Other entries outside the top ten, private standings or awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "Entangled Team",
+      "teamId": "17180610",
+      "score": "37.20466",
+      "entries": 164
+    },
+    {
+      "place": 2,
+      "team": "Z³C¹onverG¹ence",
+      "teamId": "17182480",
+      "score": "37.02816",
+      "entries": 113
+    },
+    {
+      "place": 3,
+      "team": "VAGO Superposition",
+      "teamId": "17188282",
+      "score": "36.73840",
+      "entries": 59
+    },
+    {
+      "place": 4,
+      "team": "Md Boktiar Mahbub Murad",
+      "teamId": "17212718",
+      "score": "36.23979",
+      "entries": 40
+    },
+    {
+      "place": 5,
+      "team": "Ali Shirvani",
+      "teamId": "17437463",
+      "score": "36.23539",
+      "entries": 8
+    },
+    {
+      "place": 6,
+      "team": "Qitsune",
+      "teamId": "17191153",
+      "score": "36.17419",
+      "entries": 43
+    },
+    {
+      "place": 7,
+      "team": "Isaiah @ Tufa Labs",
+      "teamId": "17306534",
+      "score": "35.88186",
+      "entries": 4
+    },
+    {
+      "place": 8,
+      "team": "YichengG & Taiseiu & Angus",
+      "teamId": "17234112",
+      "score": "35.85364",
+      "entries": 156
+    },
+    {
+      "place": 9,
+      "team": "Slow and Steady",
+      "teamId": "17180426",
+      "score": "35.84860",
+      "entries": 114
+    },
+    {
+      "place": 10,
+      "team": "QUANTUM ARTIS",
+      "teamId": "17191404",
+      "score": "35.70406",
+      "entries": 17
+    },
+    {
+      "place": 4791,
+      "team": "Cong Lu",
+      "teamId": "17600665",
+      "score": "3.71624",
+      "entries": 16
+    }
+  ]
+}

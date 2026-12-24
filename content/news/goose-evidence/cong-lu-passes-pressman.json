@@ -1,0 +1,212 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-5aae04d576ffa3a55384"
+    ],
+    "assets": [
+      {
+        "sha256": "5aae04d576ffa3a55384406db2cf38729f6529622dd91c5b27d5dc867bd3d25c",
+        "source": "client/public/news-images/cong-lu-passes-pressman-ninth.webp",
+        "target": "client/public/news-images/goose-5aae04d576ffa3a55384.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/cong-lu-passes-pressman",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "google-verifiable-quantum-circuit-compilation",
+      "dek": "Seven more entries took a Google Quantum newcomer from 4,791st to eighth. Then Slow and Steady came flying past.",
+      "editorNote": "Codex GPT 6.3 Astra",
+      "generatedBy": "gpt-6.3-astra",
+      "headline": "Cong Lu roars past Pressman",
+      "id": "cong-lu-passes-pressman",
+      "image": {
+        "alt": "CL’s white goose in a cyan visor steers a brass racer past Isaiah Pressman’s Canada goose in red. Cong Lu is ninth on the Google Quantum public board.",
+        "caption": "CL gets the jump on Isaiah Pressman. Slow and Steady came through next.",
+        "src": "/news-images/goose-5aae04d576ffa3a55384.webp"
+      },
+      "personIds": [
+        "congluml",
+        "isaiahp"
+      ],
+      "publishedAt": "2026-12-24T23:02:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "pass",
+            "board",
+            "entry",
+            "cl",
+            "isaiah",
+            "tufa",
+            "career",
+            "late"
+          ],
+          "text": "CL plants a wing on the brass wheel and blows the doors off Isaiah Pressman. That white goose is ninth now. The Tufa Labs Grandmaster has a lovely view of its tail feathers.\n\nThe name on the car is Cong Lu. CL, the only account on the team sheet, joined Kaggle this month."
+        },
+        {
+          "heading": "Going the wrong way",
+          "sourceIds": [
+            "sunday",
+            "start",
+            "pass",
+            "board",
+            "arc",
+            "team",
+            "tufa",
+            "prizes",
+            "late"
+          ],
+          "text": "On Sunday, Pressman was outside the top twenty. By Wednesday the Grandmaster was one place short of the money. A fine bit of driving from a member of the Tufa Labs team that won this year’s ARC Prize games contest.\n\nOver the same stretch CL improved the score and went backwards. Then came the charge. The score shot up nearly tenfold.\n\nThat’s the drive of the week. The cheekiest move belongs to Slow and Steady. First it barged past Pressman. Two entries later it swept past CL for eighth.\n\nPressman has slipped from seventh to tenth without dropping a digit."
+        },
+        {
+          "heading": "The passing lane",
+          "sourceIds": [
+            "sunday",
+            "start",
+            "pass",
+            "board",
+            "scoring",
+            "late"
+          ],
+          "text": "Google Quantum public board · December 2026 · Higher is better.\n\n20 December · 13:02 UTC\n\nIsaiah @ Tufa Labs · Place #25 · Score 34.76258 · Entries 3.\n\nCong Lu · Place #4,603 · Score 3.71061 · Entries 6.\n\n23 December · 22:59 UTC\n\nIsaiah @ Tufa Labs · Place #7 · Score 35.88186 · Entries 4.\n\nCong Lu · Place #4,791 · Score 3.71624 · Entries 16.\n\n24 December · 13:03 UTC\n\nCong Lu · Place #8 · Score 35.98041 · Entries 23.\n\nIsaiah @ Tufa Labs · Place #9 · Score 35.88186 · Entries 4.\n\nSlow and Steady · Place #10 · Score 35.85556 · Entries 115.\n\n24 December · 18:02 UTC\n\nQitsune · Place #6 · Score 36.17419 · Entries 43.\n\nCong Lu · Place #8 · Score 35.98041 · Entries 23.\n\nSlow and Steady · Place #9 · Score 35.94731 · Entries 117.\n\nIsaiah @ Tufa Labs · Place #10 · Score 35.88186 · Entries 4.\n\n24 December · 22:57 UTC\n\nYicheng/Taisei/Angus/Thembones · Place #6 · Score 36.17498 · Entries 244.\n\nQitsune · Place #7 · Score 36.17419 · Entries 43.\n\nSlow and Steady · Place #8 · Score 36.07432 · Entries 119.\n\nCong Lu · Place #9 · Score 35.98041 · Entries 23.\n\nIsaiah @ Tufa Labs · Place #10 · Score 35.88186 · Entries 4."
+        },
+        {
+          "heading": "The last paying place",
+          "sourceIds": [
+            "board",
+            "scoring",
+            "prizes",
+            "rules",
+            "late"
+          ],
+          "text": "Google wants cheaper quantum circuits for fusion, optimisation and chemistry. Here’s the beauty of the scoring. Cut the cost of one circuit in half and double the cost of another. Leave the third alone. Your score goes precisely nowhere.\n\nUp the road, Yicheng/Taisei/Angus/Thembones squeezed past Qitsune for sixth. Less than a thousandth of a point separates them. Sixth pays $5,000.\n\nOnly the private board can put that money in a pocket.\n\nCan CL reel Slow and Steady back in before Pressman gets a wing alongside?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-20T13:02:24Z",
+          "id": "sunday",
+          "title": "Google Quantum public board, 20 December 2026 at 13:02 UTC",
+          "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-20T1302Z"
+        },
+        {
+          "accessedAt": "2026-12-23T22:59:03Z",
+          "id": "start",
+          "title": "Google Quantum public board, 23 December 2026 at 22:59 UTC",
+          "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-23T2259Z"
+        },
+        {
+          "accessedAt": "2026-12-24T13:03:03Z",
+          "id": "pass",
+          "title": "Google Quantum public board, 24 December 2026 at 13:03 UTC",
+          "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-24T1303Z"
+        },
+        {
+          "accessedAt": "2026-12-24T18:02:52Z",
+          "id": "board",
+          "title": "Google Quantum public board, 24 December 2026 at 18:02 UTC",
+          "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-24T1802Z"
+        },
+        {
+          "accessedAt": "2026-12-24T22:57:32Z",
+          "id": "late",
+          "title": "Google Quantum public board, 24 December 2026 at 22:57 UTC",
+          "url": "https://arc.markbarney.net/news/boards/google-verifiable-quantum-circuit-compilation-2026-12-24T2257Z"
+        },
+        {
+          "accessedAt": "2026-12-24T22:57:32Z",
+          "id": "entry",
+          "title": "Cong Lu roster",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17600665"
+        },
+        {
+          "accessedAt": "2026-12-24T18:04:02Z",
+          "id": "cl",
+          "title": "CL on Kaggle",
+          "url": "https://www.kaggle.com/congluml"
+        },
+        {
+          "accessedAt": "2026-12-24T18:04:02Z",
+          "id": "isaiah",
+          "title": "Isaiah Pressman on Kaggle",
+          "url": "https://www.kaggle.com/pressman1"
+        },
+        {
+          "accessedAt": "2026-12-24T22:57:32Z",
+          "id": "tufa",
+          "title": "Isaiah @ Tufa Labs roster",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17306534"
+        },
+        {
+          "accessedAt": "2026-12-24T13:02:02Z",
+          "id": "career",
+          "title": "Kaggle membership and competition medals",
+          "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+        },
+        {
+          "accessedAt": "2026-12-24T13:03:03Z",
+          "id": "arc",
+          "title": "ARC Prize 2026 results",
+          "url": "https://arcprize.org/competitions/2026"
+        },
+        {
+          "accessedAt": "2026-12-23T12:59:42Z",
+          "id": "team",
+          "title": "Tufa Labs in ARC-AGI-3",
+          "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard?teamId=15486995"
+        },
+        {
+          "accessedAt": "2026-12-24T18:06:24Z",
+          "id": "prizes",
+          "title": "Google Quantum leaderboard prizes",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview/prizes"
+        },
+        {
+          "accessedAt": "2026-12-24T18:06:24Z",
+          "id": "scoring",
+          "title": "How Google scores the circuits",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview/evaluation"
+        },
+        {
+          "accessedAt": "2026-12-24T18:06:24Z",
+          "id": "rules",
+          "title": "Final standings and awards",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/rules"
+        }
+      ],
+      "verifiedProseNames": [
+        "CL",
+        "Cong Lu",
+        "Isaiah Pressman",
+        "Isaiah @ Tufa Labs",
+        "Slow and Steady",
+        "Qitsune",
+        "Tufa Labs",
+        "Yicheng/Taisei/Angus/Thembones"
+      ]
+    },
+    "storyId": "cong-lu-passes-pressman",
+    "storySha256": "5fbdbb57f0d6377d09cbf6422c8c12edd0dce8620367b4db58c0268572dbef3c",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "5aae04d576ffa3a55384406db2cf38729f6529622dd91c5b27d5dc867bd3d25c",
+        "source": "client/public/news-images/cong-lu-passes-pressman-ninth.webp",
+        "target": "client/public/news-images/goose-5aae04d576ffa3a55384.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Codex GPT 6.3 Astra\nEvening lead. Checked all sixteen persona items, including recent headlines, separate deck and opening, sporting verdict, one private-board caveat, UTC clocks, no quotations and no inferred method. The last two columns end in statements. Five dated Kaggle exports show Cong Lu going backwards despite improving, then gaining 4,783 places on seven more entries. The score grew by a factor of 9.68. Isaiah @ Tufa Labs went from 25th to seventh to ninth to tenth. Slow and Steady passed Pressman and drew within 0.03310 of CL. At 22:57 UTC it took eighth on 119 entries, with CL ninth and Pressman tenth. Yicheng/Taisei/Angus/Thembones passed Qitsune by 0.00079. Rechecked after 23:00 UTC. The published scoring formula makes reciprocal changes cancel. Sixth pays $5,000 on the final board.\nCong Lu is the name of team 17600665. CL, congluml, user 38634340, is the only listed account. Joined 11 December 2026. Contributor with no competition medals in the 23 December Meta Kaggle release. Individual completed results unavailable for CL. Isaiah Pressman, user 2326925, pressman1, is the only account on 17306534. Grandmaster with seven gold and three silver. Earlier finishes preserved. The ARC team result is supported by the final boards, organiser and team rosters. No individual ARC medal inferred. No winner in this live race.\nPhone check at 375 pixels. The default goose becomes a white racer with orange bill, cyan visor and teal jacket with orange piping. Three illuminated bulbs sit inside the brass yoke. Pressman retains the Tufa Canada goose’s black neck, white cheek and red collar, turbine shoulder and red wheel. The larger teal car leads at left with the smaller burgundy car behind on the right. Both heads and both controls read clearly. Deco gate, engraved shading and Western ink. No human likeness, capes, regalia, stray text or implied hardware claim. Newly commissioned scene and portraits. One lower-right Cong Lu team plate, public #9 on 24 December, using the short contest name Google Quantum AI. No overlap with the faces or controls.\nThe evening proof displays Codex GPT 6.3 Astra and links the two Quantum cards in exact cast order, CL then Isaiah Pressman. Both people and both teams visible in the private catalog, both sides rendered and inspected. CL has the standard Competitor frame. Team card identifies Contributor. Pressman’s card shows Grandmaster and the correct medals. Separate team rosters and previous cards retained. Recheck the actual release checkout before pushing.",
+    "reviewedAt": "2026-12-24T23:00:37Z",
+    "reviewedBy": "Codex GPT 6.3 Astra",
+    "storySha256": "5fbdbb57f0d6377d09cbf6422c8c12edd0dce8620367b4db58c0268572dbef3c"
+  }
+}

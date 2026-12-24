@@ -40,6 +40,7 @@
     "/news-images/cards/2026/christophercameron-comic-v1.webp": "7d76827df14194ed0f0d5a36e05265011f202541c889f543421752941077a2b8",
     "/news-images/cards/2026/cmechevalier-goose-v1.webp": "1da5dd0d93db844e46fe08abd427d74ba3218730a16659a2457727019ba0d076",
     "/news-images/cards/2026/common-people-library-v1.webp": "ba8d86af5184c79befa7d7022d44a0b73c6bb5378f0d0db5b10be32c800870bb",
+    "/news-images/cards/2026/congluml-quantum.webp": "b43274446efe0e6ff7aa5831aebeb51fd67d42e9187288f62a14282646d8d310",
     "/news-images/cards/2026/cookize-song-comic-v1.webp": "b6564e738d42d5d928b631881af354bd6ae65aa9b0adb2bfca710d77f28877dd",
     "/news-images/cards/2026/cranberry128-comic-v1.webp": "23e274cef81e7d9dafe1e6b0138824b44b067347a48598288ed78110bf2d1fe2",
     "/news-images/cards/2026/daniel-franzen-career-robot-gear.webp": "4b9e5cea9e52a395f76c03602aae720d932eea1decea88a3842d442b5277d57c",
@@ -67,6 +68,7 @@
     "/news-images/cards/2026/ichnia-team-v1.webp": "eea52ea59996d638b3539a41ffdf349baddd88efe919daf29257933d67a29e46",
     "/news-images/cards/2026/insuperabile-comic-v1.webp": "0f3aefb19f76dc3d717be40300241638f2e8f350c5eb50f7af58b7c2370faf1d",
     "/news-images/cards/2026/isaiah-pressman-tufa-card-v1.webp": "85a4708c7f477bcb52c7ab5ddcbd83e751bc7e08abed2573f9971f5be23c643b",
+    "/news-images/cards/2026/isaiahp-quantum.webp": "97b1bc749c8701c37a33a9207a054a1e2acf84254efad493c9ebac60f1c531e3",
     "/news-images/cards/2026/itsu-comic-v1.webp": "48fe5026f7d4ba573392aa982f06ae5839bac3f1579765e0cc1abcd7e4fe65a1",
     "/news-images/cards/2026/jan-disselhoff-hero-v1.png": "7df540894412366d9b21bf5f56692a82fccd4561c528da6eaf77789455792051",
     "/news-images/cards/2026/jiaxibi0220-goose-v1.webp": "bedcad0a0e67619f30e1882fbd79f2fb481fd4ca3ed0cc454bc56c3c2545288a",
@@ -928,6 +930,21 @@
         }
       ],
       "tier": "Expert"
+    },
+    "congluml": {
+      "checkedAt": "2026-12-24T18:07:44Z",
+      "joinedYear": 2026,
+      "location": null,
+      "medals": {
+        "bronze": 0,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/congluml",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
     },
     "daniel-franzen": {
       "checkedAt": "2026-10-30T11:39:34Z",
@@ -2879,20 +2896,20 @@
       "tier": "Master"
     },
     "isaiahp": {
-      "checkedAt": "2026-10-30T11:48:32Z",
+      "checkedAt": "2026-12-24T18:07:45Z",
       "joinedYear": 2018,
       "location": "Cleveland, Ohio, United States",
       "medals": {
         "bronze": 0,
-        "gold": 5,
+        "gold": 7,
         "silver": 3
       },
       "organisation": "Tufa Labs",
       "profileUrl": "https://www.kaggle.com/pressman1",
       "rank": {
-        "best": 8,
-        "current": 14,
-        "outOf": 225021
+        "best": 6,
+        "current": 6,
+        "outOf": null
       },
       "rows": [
         {
@@ -13032,9 +13049,51 @@
       ],
       "name": "Disk-I/O Crazed SherLLM Holmes",
       "teamId": "17109393"
+    },
+    {
+      "aliases": [],
+      "briefing": "Google Quantum entry listing only pressman1 on 23 and 24 December 2026.",
+      "competition": "google-verifiable-quantum-circuit-compilation",
+      "facts": [
+        {
+          "checkedAt": "2026-12-24T18:11:51Z",
+          "sourceTitle": "Google Quantum public team roster, 24 December 2026",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17306534",
+          "text": "The Google Quantum entry Isaiah @ Tufa Labs lists only pressman1, the existing Isaiah Pressman account. The ARC Prize team has a separate roster."
+        }
+      ],
+      "firstObservedAt": "2026-12-23T22:59:03Z",
+      "id": "google-verifiable-quantum-circuit-compilation-17306534",
+      "lastObservedAt": "2026-12-24T18:02:52Z",
+      "members": [
+        "pressman1"
+      ],
+      "name": "Isaiah @ Tufa Labs",
+      "teamId": "17306534"
+    },
+    {
+      "aliases": [],
+      "briefing": "Google Quantum entry listing only congluml on 23 and 24 December 2026.",
+      "competition": "google-verifiable-quantum-circuit-compilation",
+      "facts": [
+        {
+          "checkedAt": "2026-12-24T18:11:51Z",
+          "sourceTitle": "Google Quantum public team roster, 24 December 2026",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17600665",
+          "text": "The Google Quantum entry Cong Lu lists the single handle congluml. The profile displays CL and the default goose. Treat Cong Lu as the team name."
+        }
+      ],
+      "firstObservedAt": "2026-12-23T22:59:03Z",
+      "id": "google-verifiable-quantum-circuit-compilation-17600665",
+      "lastObservedAt": "2026-12-24T18:02:52Z",
+      "members": [
+        "congluml"
+      ],
+      "name": "Cong Lu",
+      "teamId": "17600665"
     }
   ],
-  "fingerprint": "72584d974affe8572ccbeb4a142c4ce6d1b5ad29eae9ad91235e3b79e26d87ce",
+  "fingerprint": "02b6e9db2dba017a412095c0484b9ec857f2242b698fabee44ee3c7e794aefdc",
   "people": [
     {
       "accounts": [
@@ -16149,6 +16208,12 @@
           "sourceTitle": "IsaiahP — archived Hall of Fame card",
           "sourceUrl": "https://arc.markbarney.net/hall-of-fame#contributor-27",
           "text": "ARC-Explainer’s Hall of Fame records: 3rd Place ARC Prize 2025 with MindsAI & Tufa Labs"
+        },
+        {
+          "checkedAt": "2026-12-24T18:11:51Z",
+          "sourceTitle": "Google Quantum public team roster, 24 December 2026",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17306534",
+          "text": "The Google Quantum entry Isaiah @ Tufa Labs lists only pressman1, the existing Isaiah Pressman account. The ARC Prize team has a separate roster."
         }
       ],
       "hallOfFame": [
@@ -16185,6 +16250,18 @@
           "sourceUrl": "https://arc.markbarney.net/api/kaggle/arc-prize-2026-arc-agi-2/board",
           "teamId": "16756524",
           "teamName": "Tufa Labs"
+        },
+        {
+          "competition": "google-verifiable-quantum-circuit-compilation",
+          "competitionId": "google-verifiable-quantum-circuit-compilation",
+          "firstObservedAt": "2026-12-23T22:59:03Z",
+          "lastObservedAt": "2026-12-24T18:02:52Z",
+          "memberHandle": "pressman1",
+          "season": "2026",
+          "sourceTitle": "Google Quantum public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17306534",
+          "teamId": "17306534",
+          "teamName": "Isaiah @ Tufa Labs"
         }
       ],
       "name": "Isaiah Pressman",
@@ -22375,6 +22452,44 @@
         }
       ],
       "name": "milkcoffee"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-24T18:02:52Z",
+          "handle": "congluml",
+          "platform": "kaggle",
+          "sourceTitle": "Public Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/congluml",
+          "url": "https://www.kaggle.com/congluml"
+        }
+      ],
+      "briefing": "CL is Kaggle user 38634340. Cong Lu is the name of the Google Quantum entry. It does not identify a legal name.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-24T18:11:51Z",
+          "sourceTitle": "Google Quantum public team roster, 24 December 2026",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17600665",
+          "text": "The Google Quantum entry Cong Lu lists the single handle congluml. The profile displays CL and the default goose. Treat Cong Lu as the team name."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "congluml",
+      "memberships": [
+        {
+          "competition": "google-verifiable-quantum-circuit-compilation",
+          "competitionId": "google-verifiable-quantum-circuit-compilation",
+          "firstObservedAt": "2026-12-23T22:59:03Z",
+          "lastObservedAt": "2026-12-24T18:02:52Z",
+          "memberHandle": "congluml",
+          "season": "2026",
+          "sourceTitle": "Google Quantum public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17600665",
+          "teamId": "17600665",
+          "teamName": "Cong Lu"
+        }
+      ],
+      "name": "CL"
     }
   ],
   "registry": {
@@ -27940,6 +28055,108 @@
         "name": "Disk-I/O Crazed SherLLM Holmes",
         "season": "2026",
         "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "CL at the quantum controls",
+          "artworkId": "asset-b43274446efe0e6ff7aa",
+          "commissionedAt": "2026-12-24T18:07:58+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/congluml-quantum.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-b43274446efe0e6ff7aa.md"
+        ],
+        "biography": "CL joined Kaggle in December 2026. In Google Quantum the account races under the team name Cong Lu. The white goose in the cyan visor takes its cue from the default avatar.",
+        "description": "CL is Kaggle user 38634340. Cong Lu is the name of the Google Quantum entry. It does not identify a legal name.",
+        "entries": [],
+        "id": "person-congluml-google-verifiable-quantum-circuit-compilation-2026",
+        "issuedAt": "2026-12-24T18:07:27+00:00",
+        "kind": "person",
+        "name": "CL",
+        "personId": "congluml",
+        "season": "2026",
+        "setId": "google-verifiable-quantum-circuit-compilation-2026"
+      },
+      {
+        "art": {
+          "alt": "Isaiah Pressman at the red wheel",
+          "artworkId": "asset-97b1bc749c8701c37a33",
+          "commissionedAt": "2026-12-24T18:08:00+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/isaiahp-quantum.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-97b1bc749c8701c37a33.md"
+        ],
+        "biography": "An Orbit Wars winner and a member of the Tufa Labs side that won ARC-AGI-3 in 2026, Isaiah Pressman takes on Google Quantum under a single account.",
+        "description": "ARC Prize’s 2025 results list MindsAI third; the final Kaggle leaderboard lists pressman1 (displayed as IsaiahP) on that MindsAI & Tufa Labs team with jcole75, driessmit1, moeosman and michaelhodel.",
+        "entries": [],
+        "id": "person-isaiahp-google-verifiable-quantum-circuit-compilation-2026",
+        "issuedAt": "2026-12-24T18:07:45+00:00",
+        "kind": "person",
+        "name": "Isaiah Pressman",
+        "personId": "isaiahp",
+        "season": "2026",
+        "setId": "google-verifiable-quantum-circuit-compilation-2026"
+      },
+      {
+        "art": {
+          "alt": "Isaiah Pressman at the red wheel",
+          "artworkId": "asset-97b1bc749c8701c37a33",
+          "commissionedAt": "2026-12-24T18:08:00+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/isaiahp-quantum.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-97b1bc749c8701c37a33.md"
+        ],
+        "biography": "Isaiah @ Tufa Labs lists Isaiah Pressman (pressman1) alone in Google’s contest to cut the cost of quantum circuits.",
+        "description": "Google Quantum entry listing only pressman1 on 23 and 24 December 2026.",
+        "entries": [
+          {
+            "competition": "google-verifiable-quantum-circuit-compilation",
+            "competitionId": "google-verifiable-quantum-circuit-compilation",
+            "teamId": "17306534"
+          }
+        ],
+        "id": "team-google-verifiable-quantum-circuit-compilation--17306534-google-verifiabl-18b88a5f5cf1",
+        "issuedAt": "2026-12-24T18:07:45+00:00",
+        "kind": "team",
+        "name": "Isaiah @ Tufa Labs",
+        "season": "2026",
+        "setId": "google-verifiable-quantum-circuit-compilation-2026"
+      },
+      {
+        "art": {
+          "alt": "CL at the quantum controls",
+          "artworkId": "asset-b43274446efe0e6ff7aa",
+          "commissionedAt": "2026-12-24T18:07:59+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/congluml-quantum.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-b43274446efe0e6ff7aa.md"
+        ],
+        "biography": "Cong Lu lists CL (congluml) alone in Google’s contest to cut the cost of quantum circuits.",
+        "description": "Google Quantum entry listing only congluml on 23 and 24 December 2026.",
+        "entries": [
+          {
+            "competition": "google-verifiable-quantum-circuit-compilation",
+            "competitionId": "google-verifiable-quantum-circuit-compilation",
+            "teamId": "17600665"
+          }
+        ],
+        "id": "team-google-verifiable-quantum-circuit-compilation--17600665-google-verifiabl-b0aebf79805d",
+        "issuedAt": "2026-12-24T18:07:28+00:00",
+        "kind": "team",
+        "name": "Cong Lu",
+        "season": "2026",
+        "setId": "google-verifiable-quantum-circuit-compilation-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
@@ -28032,6 +28249,50 @@
       "status": "private-preliminary",
       "supersedesId": "carson-burke-enveda-final",
       "teamId": "17016393"
+    },
+    {
+      "awards": [],
+      "competition": "arc-2",
+      "competitionId": "arc-prize-2026-arc-agi-2",
+      "confirmedAt": "2026-12-04T21:06:41+00:00",
+      "creditedHandles": [
+        "driessmit1",
+        "jeroencottaar",
+        "pressman1",
+        "stefano1283"
+      ],
+      "id": "tufa-labs-arc-2-2026-final",
+      "medal": null,
+      "rank": 2,
+      "score": 90.0,
+      "season": "2026",
+      "sourceTitle": "ARC Prize 2026 results and final Kaggle roster",
+      "sourceUrl": "https://arcprize.org/competitions/2026",
+      "status": "official-final",
+      "teamId": "16756524"
+    },
+    {
+      "awards": [],
+      "competition": "arc-3",
+      "competitionId": "arc-prize-2026-arc-agi-3",
+      "confirmedAt": "2026-12-04T21:06:41+00:00",
+      "creditedHandles": [
+        "dlorah",
+        "driessmit1",
+        "infinitecreativity",
+        "jeroencottaar",
+        "pressman1",
+        "stefano1283"
+      ],
+      "id": "tufa-labs-arc-3-2026-final",
+      "medal": null,
+      "rank": 1,
+      "score": 72.56,
+      "season": "2026",
+      "sourceTitle": "ARC Prize 2026 results and final Kaggle roster",
+      "sourceUrl": "https://arcprize.org/competitions/2026",
+      "status": "official-final",
+      "teamId": "15486995"
     }
   ],
   "series": {
