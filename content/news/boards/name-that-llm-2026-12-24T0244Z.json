@@ -1,0 +1,99 @@
+{
+  "id": "name-that-llm-2026-12-24T0244Z",
+  "competition": "name-that-llm",
+  "board": "public",
+  "observedAt": "2026-12-24T02:44:18Z",
+  "savedAt": "2026-12-24T02:50:49Z",
+  "source": "https://www.kaggle.com/competitions/name-that-llm/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/2026-12-23/manual-c/name-that-llm.zip",
+    "sha256": "eb256ee9873f22441721898e7a7c0964c083cbc5efc1f63f1c211bfede17c90a"
+  },
+  "covers": "First eleven places on the public leaderboard, including the prize boundary.",
+  "doesNotCover": "Private standings or awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "NguyenThanhNhan",
+      "teamId": "17167595",
+      "score": "0.844",
+      "entries": 39
+    },
+    {
+      "place": 2,
+      "team": "UC Berkeley",
+      "teamId": "17144027",
+      "score": "0.842",
+      "entries": 217
+    },
+    {
+      "place": 3,
+      "team": "Ngo Dinh Luan",
+      "teamId": "17158247",
+      "score": "0.840",
+      "entries": 209
+    },
+    {
+      "place": 4,
+      "team": "Ser Nicshant",
+      "teamId": "17210512",
+      "score": "0.838",
+      "entries": 298
+    },
+    {
+      "place": 5,
+      "team": "Disk-I/O Crazed SherLLM Holmes",
+      "teamId": "17109393",
+      "score": "0.838",
+      "entries": 111
+    },
+    {
+      "place": 6,
+      "team": "YK",
+      "teamId": "17184108",
+      "score": "0.837",
+      "entries": 193
+    },
+    {
+      "place": 7,
+      "team": "刘子小分队",
+      "teamId": "17415283",
+      "score": "0.837",
+      "entries": 47
+    },
+    {
+      "place": 8,
+      "team": "Dat Nguyen",
+      "teamId": "17520089",
+      "score": "0.836",
+      "entries": 7
+    },
+    {
+      "place": 9,
+      "team": "Xiaoh",
+      "teamId": "17187123",
+      "score": "0.835",
+      "entries": 166
+    },
+    {
+      "place": 10,
+      "team": "My Name Is... Gemini 3.7?",
+      "teamId": "17330972",
+      "score": "0.835",
+      "entries": 287
+    },
+    {
+      "place": 11,
+      "team": "kuma-s",
+      "teamId": "17386351",
+      "score": "0.832",
+      "entries": 116
+    }
+  ]
+}

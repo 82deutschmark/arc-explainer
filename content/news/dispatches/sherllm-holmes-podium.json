@@ -1,0 +1,129 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "name-that-llm",
+  "dek": "From ninth to third to fifth in Name That LLM. The solo detective lost two places without giving up a single digit on the scoreboard.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "SherLLM Holmes slips off the podium",
+  "id": "sherllm-holmes-podium",
+  "image": {
+    "alt": "A silver-haired detective in a blue scarf holds two red-sealed envelopes up to a gas lamp. wsc-MISX is fifth on the Name That LLM public board.",
+    "caption": "SherLLM Holmes and Ser Nicshant have swapped order. Good luck telling their scores apart.",
+    "src": "/news-images/goose-269b7df6a67230fb49c6.webp"
+  },
+  "personIds": [
+    "wscmisx"
+  ],
+  "publishedAt": "2026-12-24T02:54:30Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "podium",
+        "board"
+      ],
+      "text": "SherLLM Holmes holds the envelopes up to the gaslight. Same paper. Same red seal. A perfect pair, right down to the last decimal place.\n\nSer Nicshant used to be the name just below Holmes. Now it’s the name just above. Both slips still read 0.838."
+    },
+    {
+      "heading": "One chair in the agency",
+      "sourceIds": [
+        "start",
+        "podium",
+        "late",
+        "board",
+        "profile",
+        "roster",
+        "career"
+      ],
+      "text": "On Tuesday the team was plain SherLLM Holmes. By Wednesday it had sprouted a prefix, Disk-I/O Crazed, and vaulted six places. The entire staff of this detective agency still fits in one chair. Take a bow, wsc-MISX.\n\nThen Ngo Dinh Luan charged from seventh onto the podium. Ser Nicshant got past Holmes too. By 22:59 UTC on Wednesday, the detective was down to fifth.\n\nI’ll take that trade. The Kaggle Master went from the edge of the paying places to the middle of the money."
+    },
+    {
+      "heading": "The paper trail",
+      "sourceIds": [
+        "start",
+        "podium",
+        "board",
+        "scoring"
+      ],
+      "text": "Name That LLM public board · December 2026 · Balanced accuracy, higher is better.\n\n22 December · 12:57 UTC\n\nSherLLM Holmes · Place #9 · Score 0.831.\n\n23 December · 12:57 UTC\n\nDisk-I/O Crazed SherLLM Holmes · Place #3 · Score 0.838.\n\nSer Nicshant · Place #4 · Score 0.838.\n\nNgo Dinh Luan · Place #7 · Score 0.835.\n\n24 December · 02:44 UTC\n\nNgo Dinh Luan · Place #3 · Score 0.840.\n\nSer Nicshant · Place #4 · Score 0.838.\n\nDisk-I/O Crazed SherLLM Holmes · Place #5 · Score 0.838."
+    },
+    {
+      "heading": "What the podium pays",
+      "sourceIds": [
+        "scoring",
+        "prizes",
+        "rules",
+        "board"
+      ],
+      "text": "The job is to pick the author of a paragraph from a line-up of eighteen large language models. Some suspects turn up far more often than others. Each gets an equal vote in the score. Miss half the passages by the rarest author and it hurts just as much as missing half by the busiest.\n\nAnd here’s the lovely bit for Holmes. First prize is $5,000. So is fifth. So is tenth.\n\nOnly the private board signs the cheques.\n\nLet the crowd watch third. The real cliff is one step below tenth."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-22T12:57:29Z",
+      "id": "start",
+      "title": "Name That LLM public board, 22 December 2026 at 12:57 UTC",
+      "url": "https://arc.markbarney.net/news/boards/name-that-llm-2026-12-22T1257Z"
+    },
+    {
+      "accessedAt": "2026-12-23T12:57:41Z",
+      "id": "podium",
+      "title": "Name That LLM public board, 23 December 2026 at 12:57 UTC",
+      "url": "https://arc.markbarney.net/news/boards/name-that-llm-2026-12-23T1257Z"
+    },
+    {
+      "accessedAt": "2026-12-23T22:59:03Z",
+      "id": "late",
+      "title": "Name That LLM public board, 23 December 2026 at 22:59 UTC",
+      "url": "https://arc.markbarney.net/news/boards/name-that-llm-2026-12-23T2259Z"
+    },
+    {
+      "accessedAt": "2026-12-24T02:44:18Z",
+      "id": "board",
+      "title": "Name That LLM public board, 24 December 2026 at 02:44 UTC",
+      "url": "https://arc.markbarney.net/news/boards/name-that-llm-2026-12-24T0244Z"
+    },
+    {
+      "accessedAt": "2026-12-24T02:44:18Z",
+      "id": "roster",
+      "title": "Kaggle team roster",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17109393"
+    },
+    {
+      "accessedAt": "2026-12-24T02:45:00Z",
+      "id": "profile",
+      "title": "wsc-MISX on Kaggle",
+      "url": "https://www.kaggle.com/wscmisx"
+    },
+    {
+      "accessedAt": "2026-12-23T12:59:15Z",
+      "id": "career",
+      "title": "Kaggle competition medals and tier",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-24T02:49:58Z",
+      "id": "prizes",
+      "title": "Name That LLM prizes",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/overview/prizes"
+    },
+    {
+      "accessedAt": "2026-12-24T02:49:58Z",
+      "id": "scoring",
+      "title": "How the passages are scored",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/overview/evaluation"
+    },
+    {
+      "accessedAt": "2026-12-24T02:49:58Z",
+      "id": "rules",
+      "title": "Final standings and awards",
+      "url": "https://www.kaggle.com/competitions/name-that-llm/rules"
+    }
+  ],
+  "verifiedProseNames": [
+    "wsc-MISX",
+    "Disk-I/O Crazed SherLLM Holmes",
+    "SherLLM Holmes",
+    "Ser Nicshant",
+    "Ngo Dinh Luan"
+  ]
+}

@@ -142,6 +142,7 @@
     "/news-images/cards/2026/unk-team-v1.webp": "ab3c9d69a2359b41b5ae0150f857e9fd8c8aa4a126772a0a761abfaff1cefe7f",
     "/news-images/cards/2026/vam-team-v1.webp": "7d2597121f3eb03514d4fdd7435511adaf55e63e17e36532aa7e6d1b66a61cc5",
     "/news-images/cards/2026/vineethsaivs-comic-v1.webp": "f1b668687d495df0ae0e01e7dc5d622c1213e9532ef5d7b0fa30a353480beece",
+    "/news-images/cards/2026/wscmisx-detective.webp": "cbe8b0b4163dc9b15912144d4306697a0b462b1cff64ff057a10fe2b0197a8a6",
     "/news-images/cards/2026/xie-zejian-dinosaur-v1.webp": "9965c792a3de8f4153cb9f7ff3887970e5759de86abd58f007680ec678ea3b93",
     "/news-images/cards/2026/xinhao642-comic-v1.webp": "17607e21ad217fec41827463ebb442aea366a73c56b6fbfa493420499e827804",
     "/news-images/cards/2026/xinyuanzhu-comic-v1.webp": "7bc1148cc276fa469ea6c1f0d0ac15596d66204e1ec38b5c9ba79bfa93b44db5",
@@ -6607,6 +6608,21 @@
       ],
       "tier": null
     },
+    "wscmisx": {
+      "checkedAt": "2026-12-24T02:48:04Z",
+      "joinedYear": 2024,
+      "location": null,
+      "medals": {
+        "bronze": 4,
+        "gold": 2,
+        "silver": 6
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/wscmisx",
+      "rank": null,
+      "rows": [],
+      "tier": "Master"
+    },
     "xz": {
       "checkedAt": "2026-10-30T13:15:19Z",
       "joinedYear": 2023,
@@ -13000,9 +13016,25 @@
       ],
       "name": "Lululu Huang",
       "teamId": "17480534"
+    },
+    {
+      "aliases": [
+        "SherLLM Holmes"
+      ],
+      "briefing": "SherLLM Holmes on 22 December and Disk-I/O Crazed SherLLM Holmes on 23 December 2026 share the same team ID and sole account.",
+      "competition": "name-that-llm",
+      "facts": [],
+      "firstObservedAt": "2026-12-22T12:57:29Z",
+      "id": "name-that-llm-17109393",
+      "lastObservedAt": "2026-12-24T02:44:18Z",
+      "members": [
+        "wscmisx"
+      ],
+      "name": "Disk-I/O Crazed SherLLM Holmes",
+      "teamId": "17109393"
     }
   ],
-  "fingerprint": "c560811aed49a6e4d3015bff70a6c957aa8abc3b1ec540c6dfb72fe233b76455",
+  "fingerprint": "72584d974affe8572ccbeb4a142c4ce6d1b5ad29eae9ad91235e3b79e26d87ce",
   "people": [
     {
       "accounts": [
@@ -21252,7 +21284,7 @@
           "url": "https://www.kaggle.com/wscmisx"
         }
       ],
-      "briefing": "wsc-MISX is listed on the M.J. entry in Generalist Gaming Agent.",
+      "briefing": "wsc-MISX is listed on the M.J. entry in Generalist Gaming Agent. wsc-MISX goes solo as Disk-I/O Crazed SherLLM Holmes. The detective’s job is to tell which language model wrote a passage.",
       "facts": [],
       "hallOfFame": [],
       "id": "wscmisx",
@@ -21268,6 +21300,18 @@
           "sourceUrl": "https://www.kaggle.com/competitions/generalist-gaming-agent/leaderboard",
           "teamId": "17432755",
           "teamName": "M.J."
+        },
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-22T12:57:29Z",
+          "lastObservedAt": "2026-12-24T02:44:18Z",
+          "memberHandle": "wscmisx",
+          "season": "2026",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17109393",
+          "teamId": "17109393",
+          "teamName": "Disk-I/O Crazed SherLLM Holmes"
         }
       ],
       "name": "wsc-MISX"
@@ -27845,6 +27889,57 @@
         "personId": "milkcoffee",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "wsc-MISX examines the seal",
+          "artworkId": "asset-cbe8b0b4163dc9b15912",
+          "commissionedAt": "2026-12-24T02:49:08+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/wscmisx-detective.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-cbe8b0b4163dc9b15912.md"
+        ],
+        "biography": "Kaggle Master wsc-MISX hunts for the tell in a single paragraph as SherLLM Holmes. In Generalist Gaming the same competitor has raced as M.J.",
+        "description": "wsc-MISX is listed on the M.J. entry in Generalist Gaming Agent. wsc-MISX goes solo as Disk-I/O Crazed SherLLM Holmes. The detective’s job is to tell which language model wrote a passage.",
+        "entries": [],
+        "id": "person-wscmisx-name-that-llm-2026",
+        "issuedAt": "2026-12-24T02:48:04+00:00",
+        "kind": "person",
+        "name": "wsc-MISX",
+        "personId": "wscmisx",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "wsc-MISX examines the seal",
+          "artworkId": "asset-cbe8b0b4163dc9b15912",
+          "commissionedAt": "2026-12-24T02:49:08+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/wscmisx-detective.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-cbe8b0b4163dc9b15912.md"
+        ],
+        "biography": "wsc-MISX goes solo as Disk-I/O Crazed SherLLM Holmes. The detective’s job is to tell which language model wrote a passage.",
+        "description": "SherLLM Holmes on 22 December and Disk-I/O Crazed SherLLM Holmes on 23 December 2026 share the same team ID and sole account.",
+        "entries": [
+          {
+            "competition": "name-that-llm",
+            "competitionId": "name-that-llm",
+            "teamId": "17109393"
+          }
+        ],
+        "id": "team-name-that-llm--17109393-name-that-llm-2026",
+        "issuedAt": "2026-12-24T02:48:05+00:00",
+        "kind": "team",
+        "name": "Disk-I/O Crazed SherLLM Holmes",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
