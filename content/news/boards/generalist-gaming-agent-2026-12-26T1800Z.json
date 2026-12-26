@@ -1,0 +1,39 @@
+{
+  "id": "generalist-gaming-agent-2026-12-26T1800Z",
+  "competition": "generalist-gaming-agent",
+  "board": "public",
+  "observedAt": "2026-12-26T18:00:06Z",
+  "savedAt": "2026-12-26T18:07:21Z",
+  "source": "https://garc.logarb.com/api/v1/board",
+  "covers": "Majkel and Lebxgue. in Generalist Gaming Agent.",
+  "doesNotCover": "Other teams, private standings and awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "members"
+  ],
+  "rows": [
+    {
+      "place": 3,
+      "team": "Majkel",
+      "teamId": "17451568",
+      "score": "0.505",
+      "entries": 13,
+      "members": [
+        "majkel1337"
+      ]
+    },
+    {
+      "place": 4,
+      "team": "Lebxgue.",
+      "teamId": "17443123",
+      "score": "0.504",
+      "entries": 73,
+      "members": [
+        "yukieja"
+      ]
+    }
+  ]
+}

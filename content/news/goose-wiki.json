@@ -84,6 +84,7 @@
     "/news-images/cards/2026/lohit-siriki-goose-v1.webp": "425559659b45c8b9f49bf7e256d4643731797863bfa2c60f994e2132ce87a4aa",
     "/news-images/cards/2026/lululu-huang-smart-buildings.webp": "18cdd4a4e2043d9f53564325ff3a58071ff44e90ca1f673f7cf45780b50628ec",
     "/news-images/cards/2026/maciej-bird-v1.webp": "f022e10244cbb23e6d30b7849cf00e1014e7c158c3aeb5e9f5f91c7ecb7e3d95",
+    "/news-images/cards/2026/majkel1337-arcade.webp": "bad99c6f81cb4f1c650e8381dbba0711d1fcf66091bcbccad8283c5ec6901d5e",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-back.webp": "c951cb2600f024e51b715cd7671477fe211b9c2db669007f06f83e198ad473de",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-person-full-bleed.webp": "cc4290817728a86a118c8d3f2f25bf1a6b8f3eefe3216523a989df8edd9174ca",
     "/news-images/cards/2026/marvintmb-enveda-private-board-reversal-team-full-bleed.webp": "5806e739009d9f4ffa7299652c33e8115a913b1d76d2cf05b0957e5e6ccaeb6c",
@@ -154,6 +155,7 @@
     "/news-images/cards/2026/yi-chia-chen-arc-2-throne-card.webp": "ed2ff7ed3bad4bb0250ed253638f05b4ff5ce9a8c0501dea01bac114af9cd2ff",
     "/news-images/cards/2026/yi-chia-chen-arc-3-throne-card.webp": "fa3f39ea2f7d8d0029967d7062ade336285b14cd6ef45740af131f1ae54f2ca2",
     "/news-images/cards/2026/yuhua-ke-goose-v1.webp": "e4814872326cca9dc827775397375e1f51ed891a6ca991a684b9503420b71a21",
+    "/news-images/cards/2026/yukieja-arcade.webp": "1fedbf09fd0611a9eeab4df157b4c2ea98f93c7ed439dfee5719e31e6eeb38e3",
     "/news-images/cards/2026/yuritosci-otter-v1.webp": "73c84bcb9cba1166869955afb4f62c1f5aa8660f6b53206ead5058ced9f162dd",
     "/news-images/cards/2026/yuto0712-whale-v1.webp": "2d0df4aba7ce20dee6a1536b984feb1ad8254b56c3c6ddec5ee3bea489b27f4f",
     "/news-images/cards/2026/zhang-songxin-comic-v1.webp": "0ee14db199e1772d663e4a24aa7669ed04a8ad14c97ce105b717bbc9d3dad8b7",
@@ -4997,21 +4999,17 @@
       "tier": null
     },
     "michal-gromadzki": {
-      "checkedAt": "2026-10-30T14:11:54Z",
+      "checkedAt": "2026-12-26T18:04:17Z",
       "joinedYear": 2021,
       "location": null,
       "medals": {
         "bronze": 0,
-        "gold": 2,
+        "gold": 4,
         "silver": 1
       },
       "organisation": null,
       "profileUrl": "https://www.kaggle.com/majkel1337",
-      "rank": {
-        "best": 274,
-        "current": 290,
-        "outOf": 225021
-      },
+      "rank": null,
       "rows": [
         {
           "competition": "The Pokémon Company - PTCG AI Battle Challenge Simulation",
@@ -7268,6 +7266,17 @@
         }
       ],
       "tier": "Expert"
+    },
+    "yukieja": {
+      "checkedAt": "2026-12-26T18:04:14Z",
+      "joinedYear": 2025,
+      "location": null,
+      "medals": null,
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/yukieja",
+      "rank": null,
+      "rows": [],
+      "tier": null
     },
     "yuto0712": {
       "checkedAt": "2026-10-30T13:57:09Z",
@@ -13091,9 +13100,51 @@
       ],
       "name": "Cong Lu",
       "teamId": "17600665"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Generalist Gaming board lists yukieja alone on this entry on 25 and 26 December 2026.",
+      "competition": "generalist-gaming-agent",
+      "facts": [
+        {
+          "checkedAt": "2026-12-26T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Lebxgue. lists only yukieja on 25 and 26 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-25T22:30:05Z",
+      "id": "generalist-gaming-agent-17443123",
+      "lastObservedAt": "2026-12-26T18:00:06Z",
+      "members": [
+        "yukieja"
+      ],
+      "name": "Lebxgue.",
+      "teamId": "17443123"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Generalist Gaming board lists majkel1337 alone on this entry on 25 and 26 December 2026.",
+      "competition": "generalist-gaming-agent",
+      "facts": [
+        {
+          "checkedAt": "2026-12-26T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Majkel lists only majkel1337 on 25 and 26 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-25T22:30:05Z",
+      "id": "generalist-gaming-agent-17451568",
+      "lastObservedAt": "2026-12-26T18:00:06Z",
+      "members": [
+        "majkel1337"
+      ],
+      "name": "Majkel",
+      "teamId": "17451568"
     }
   ],
-  "fingerprint": "02b6e9db2dba017a412095c0484b9ec857f2242b698fabee44ee3c7e794aefdc",
+  "fingerprint": "41bbc0db49f90033659afb92664dc4e4a9b82f245ac2920c6d766a9f22d0f0a4",
   "people": [
     {
       "accounts": [
@@ -18433,6 +18484,18 @@
           "sourceTitle": "Michał Gromadzki — own professional biography",
           "sourceUrl": "https://github.com/Michal1337",
           "text": "Own GitHub biography describes an ML Engineer at Samsung R&D Institute Poland."
+        },
+        {
+          "checkedAt": "2026-12-26T18:05:13Z",
+          "sourceTitle": "Majkel overtakes Tyser at the arcade",
+          "sourceUrl": "https://arc.markbarney.net/news/majkel-arcade-podium-jump",
+          "text": "The Generalist Gaming illustration for Majkel uses the copper fox with peach brow tiles and a charcoal suit with coloured square lapels. The fictional mascot follows artwork/2026-10-29-majkel1337-avatar-v1-base."
+        },
+        {
+          "checkedAt": "2026-12-26T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Majkel lists only majkel1337 on 25 and 26 December 2026."
         }
       ],
       "hallOfFame": [],
@@ -18461,6 +18524,18 @@
           "sourceUrl": "https://arc.markbarney.net/api/kaggle/arc-prize-2026-arc-agi-3/board",
           "teamId": "16958599",
           "teamName": "Majkel1337"
+        },
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-25T22:30:05Z",
+          "lastObservedAt": "2026-12-26T18:00:06Z",
+          "memberHandle": "majkel1337",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17451568",
+          "teamName": "Majkel"
         }
       ],
       "name": "Michał Gromadzki"
@@ -22490,6 +22565,44 @@
         }
       ],
       "name": "CL"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-26T18:00:06Z",
+          "handle": "yukieja",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/yukieja",
+          "url": "https://www.kaggle.com/yukieja"
+        }
+      ],
+      "briefing": "Kaggle user 26705741. The final period belongs to the display name. Use the shadow profile as a fictional avatar.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-26T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Lebxgue. lists only yukieja on 25 and 26 December 2026."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "yukieja",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-25T22:30:05Z",
+          "lastObservedAt": "2026-12-26T18:00:06Z",
+          "memberHandle": "yukieja",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17443123",
+          "teamName": "Lebxgue."
+        }
+      ],
+      "name": "Lebxgue."
     }
   ],
   "registry": {
@@ -28157,6 +28270,108 @@
         "name": "Cong Lu",
         "season": "2026",
         "setId": "google-verifiable-quantum-circuit-compilation-2026"
+      },
+      {
+        "art": {
+          "alt": "Majkel’s copper fox with a cyan lens at the joystick",
+          "artworkId": "asset-bad99c6f81cb4f1c650e",
+          "commissionedAt": "2026-12-26T18:05:17+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/majkel1337-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-bad99c6f81cb4f1c650e.md"
+        ],
+        "biography": "Michał Gromadzki took twelfth in the Pokémon card battle and eighteenth in Kaggriculture. The copper fox plays Generalist Gaming as Majkel.",
+        "description": "Michał Gromadzki competes on Kaggle as @majkel1337. Background, earlier coverage and artwork are linked here; the Kaggle profile provides current rankings and medal totals.",
+        "entries": [],
+        "id": "person-michal-gromadzki-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-26T18:04:18+00:00",
+        "kind": "person",
+        "name": "Michał Gromadzki",
+        "personId": "michal-gromadzki",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Lebxgue. with a violet eyepiece at the joystick",
+          "artworkId": "asset-1fedbf09fd0611a9eeab",
+          "commissionedAt": "2026-12-26T18:05:16+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/yukieja-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-1fedbf09fd0611a9eeab.md"
+        ],
+        "biography": "Lebxgue. joined Kaggle in May 2025 as yukieja. The dark silhouette and amber ring come straight from the account avatar.",
+        "description": "Kaggle user 26705741. The final period belongs to the display name. Use the shadow profile as a fictional avatar.",
+        "entries": [],
+        "id": "person-yukieja-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-26T18:04:15+00:00",
+        "kind": "person",
+        "name": "Lebxgue.",
+        "personId": "yukieja",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Lebxgue. with a violet eyepiece at the joystick",
+          "artworkId": "asset-1fedbf09fd0611a9eeab",
+          "commissionedAt": "2026-12-26T18:05:16+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/yukieja-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-1fedbf09fd0611a9eeab.md"
+        ],
+        "biography": "The shadow at the cabinet belongs to yukieja, the sole account on the arcade team sheet.",
+        "description": "The Generalist Gaming board lists yukieja alone on this entry on 25 and 26 December 2026.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17443123"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17443123-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-26T18:04:15+00:00",
+        "kind": "team",
+        "name": "Lebxgue.",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Majkel’s copper fox with a cyan lens at the joystick",
+          "artworkId": "asset-bad99c6f81cb4f1c650e",
+          "commissionedAt": "2026-12-26T18:05:17+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/majkel1337-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-bad99c6f81cb4f1c650e.md"
+        ],
+        "biography": "Majkel entered Generalist Gaming Agent with a single account, majkel1337.",
+        "description": "The Generalist Gaming board lists majkel1337 alone on this entry on 25 and 26 December 2026.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17451568"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17451568-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-26T18:04:18+00:00",
+        "kind": "team",
+        "name": "Majkel",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",

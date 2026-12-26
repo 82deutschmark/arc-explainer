@@ -1,0 +1,130 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "generalist-gaming-agent",
+  "dek": "Lebxgue. stormed from 43rd to fourth in Generalist Gaming with one more entry. A thousandth separates the challenger from the podium.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "Majkel has a shadow",
+  "id": "lebxgue-chases-majkel",
+  "image": {
+    "alt": "Lebxgue. in silhouette lunges for a red joystick beside Majkel’s copper fox. Both wear twin-fan graphics cards. The public board puts Lebxgue. fourth.",
+    "caption": "A violet flash at the fox’s shoulder. Majkel still has third.",
+    "src": "/news-images/goose-b5230011fad73e254b14.webp"
+  },
+  "personIds": [
+    "yukieja",
+    "michal-gromadzki"
+  ],
+  "publishedAt": "2026-12-26T23:02:29Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "before",
+        "current",
+        "shadow",
+        "fox",
+        "mascot",
+        "board"
+      ],
+      "text": "The copper fox leans over the joystick. Right over his shoulder, a sliver of violet lights up under a mop of black hair. There’s the shadow from the Kaggle page of Lebxgue.\n\nGive me this chase over the race for first. Yesterday you could fit a crowd between these two. Today you’d have trouble slipping a playing card between them."
+    },
+    {
+      "heading": "A day and a second",
+      "sourceIds": [
+        "before",
+        "current",
+        "board",
+        "opening",
+        "preferred"
+      ],
+      "text": "Look at the clock on the last two entries from Lebxgue. A day and a single second apart. The gap was 64 thousandths. The challenger ate up all but one.\n\nMajkel knows how fast a seat goes in this arcade. A trio took second away from the fox earlier this month. Now the next elbow in the ribs belongs to somebody who sat third on 25 November."
+    },
+    {
+      "heading": "The chase for third",
+      "sourceIds": [
+        "before",
+        "current"
+      ],
+      "text": "Generalist Gaming Agent · Public board · Higher scores are better.\n\n25 December 2026 · 22:30 UTC\n\nMajkel · Place #3 · Score 0.505 · Entries 13.\n\nLebxgue. · Place #43 · Score 0.441 · Entries 72.\n\n26 December 2026 · 18:00 UTC\n\nMajkel · Place #3 · Score 0.505 · Entries 13.\n\nLebxgue. · Place #4 · Score 0.504 · Entries 73."
+    },
+    {
+      "heading": "The fox has company",
+      "sourceIds": [
+        "shadow",
+        "fox",
+        "career",
+        "board",
+        "games",
+        "current"
+      ],
+      "text": "Give an agent ten minutes at a cabinet, then move it along. It takes its memory with it. Every game counts equally, so a clever trick at a single cabinet has to pay for every dud down the row.\n\nMichał Gromadzki, the Kaggle Master who plays as Majkel, has four competition golds. His handle, majkel1337, fills the entire team sheet. Same deal at the next cabinet. Just yukieja on the entry for Lebxgue.\n\nThe private board gets the last word.\n\nNow let’s see whether the fox can open a little daylight before the shadow draws level."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-25T22:30:05Z",
+      "id": "before",
+      "title": "Generalist Gaming public board, 25 December 2026 at 22:30 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-25T2230Z"
+    },
+    {
+      "accessedAt": "2026-12-26T18:00:06Z",
+      "id": "current",
+      "title": "Generalist Gaming public board, 26 December 2026 at 18:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-26T1800Z"
+    },
+    {
+      "accessedAt": "2026-12-26T18:01:40Z",
+      "id": "board",
+      "title": "Generalist Gaming Agent public standings and rosters",
+      "url": "https://garc.logarb.com/api/v1/board"
+    },
+    {
+      "accessedAt": "2026-12-26T12:57:20Z",
+      "id": "shadow",
+      "title": "Lebxgue. on Kaggle",
+      "url": "https://www.kaggle.com/yukieja"
+    },
+    {
+      "accessedAt": "2026-12-26T12:57:20Z",
+      "id": "fox",
+      "title": "Majkel on Kaggle",
+      "url": "https://www.kaggle.com/majkel1337"
+    },
+    {
+      "accessedAt": "2026-12-26T12:57:43Z",
+      "id": "career",
+      "title": "Meta Kaggle competition medals",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-26T18:03:17Z",
+      "id": "opening",
+      "title": "The opening week in the arcade",
+      "url": "https://arc.markbarney.net/news/generalist-gaming-opening-board"
+    },
+    {
+      "accessedAt": "2026-12-26T18:03:17Z",
+      "id": "preferred",
+      "title": "Preferred sweeps past Majkel",
+      "url": "https://arc.markbarney.net/news/preferred-arc-trio-passes-majkel"
+    },
+    {
+      "accessedAt": "2026-12-26T18:03:17Z",
+      "id": "games",
+      "title": "How the games are played and scored",
+      "url": "https://generalistgaming.org/faq/"
+    },
+    {
+      "accessedAt": "2026-12-26T18:05:13Z",
+      "id": "mascot",
+      "title": "Majkel overtakes Tyser at the arcade",
+      "url": "https://arc.markbarney.net/news/majkel-arcade-podium-jump"
+    }
+  ],
+  "verifiedProseNames": [
+    "Lebxgue.",
+    "Majkel",
+    "Michał Gromadzki"
+  ]
+}
