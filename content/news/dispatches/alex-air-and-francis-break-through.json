@@ -1,0 +1,151 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "generalist-gaming-agent",
+  "dek": "Majkel and Francis show the same score in Generalist Gaming. The prize list puts $6,000 on one side of that line and nothing on the other.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "Alex Air holds third as Francis slips out of the money",
+  "id": "alex-air-and-francis-break-through",
+  "image": {
+    "alt": "The yellow cat of Alex Air pulls a red joystick. The child from Francis’s profile presses a gold button across the aisle. Twin fans cool each shoulder rig. Alex Air is third on the public board.",
+    "caption": "Claret and navy at the stick, a floral print at the buttons. Alex Air and Francis take over the arcade.",
+    "src": "/news-images/goose-908f2109a78901796357.webp"
+  },
+  "personIds": [
+    "alexrodrguezr",
+    "dabblingfrancis",
+    "yukieja",
+    "michal-gromadzki"
+  ],
+  "publishedAt": "2026-12-27T23:06:30Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "alex",
+        "francis",
+        "before",
+        "current",
+        "afternoon"
+      ],
+      "text": "The grinning yellow cat of Alex Air hauls the red joystick sideways. At the next cabinet, the kid in Francis’s profile picture brings one finger down on a gold button.\n\nGive the cat the podium. Give Francis the play of the day. Run that climb from 43rd again."
+    },
+    {
+      "heading": "Two scores you can’t tell apart",
+      "sourceIds": [
+        "previous",
+        "before",
+        "current",
+        "prizes",
+        "shadow",
+        "fox",
+        "board",
+        "afternoon"
+      ],
+      "text": "Last night we left Lebxgue. breathing down Majkel’s neck. A thousandth of a point stood between the shadow and third. Neither score budged.\n\nAlex Air tore past the pair from seventh. Francis parked right between them. For a glorious moment, fifth belonged to the kid at the gold button.\n\nThen yeonggon grabbed fourth. Majkel slid into the last paying seat and Francis fell off the end of the bench. Try picking the two apart on the public board. Read all three decimal places. You can’t."
+    },
+    {
+      "heading": "The fight for five seats",
+      "sourceIds": [
+        "before",
+        "afternoon",
+        "current"
+      ],
+      "text": "Generalist Gaming Agent · Public board · Higher scores are better.\n\n26 December 2026 · 23:00 UTC\n\nMajkel · Place #3 · Score 0.505 · Entries 13.\n\nLebxgue. · Place #4 · Score 0.504 · Entries 73.\n\nAlex Air · Place #7 · Score 0.490 · Entries 56.\n\nFrancis · Place #43 · Score 0.443 · Entries 16.\n\n27 December 2026 · 18:00 UTC\n\nAlex Air · Place #3 · Score 0.512 · Entries 57.\n\nMajkel · Place #4 · Score 0.505 · Entries 13.\n\nFrancis · Place #5 · Score 0.505 · Entries 17.\n\nLebxgue. · Place #6 · Score 0.504 · Entries 73.\n\n27 December 2026 · 23:00 UTC\n\nAlex Air · Place #3 · Score 0.512 · Entries 57.\n\nyeonggon · Place #4 · Score 0.508 · Entries 33.\n\nMajkel · Place #5 · Score 0.505 · Entries 13.\n\nFrancis · Place #6 · Score 0.505 · Entries 17.\n\nLebxgue. · Place #7 · Score 0.504 · Entries 74."
+    },
+    {
+      "heading": "One more turn apiece",
+      "sourceIds": [
+        "games",
+        "alex",
+        "francis",
+        "career",
+        "board",
+        "before",
+        "current",
+        "prizes"
+      ],
+      "text": "An agent gets ten minutes to crack a game before the arcade moves it along. Every game carries the same weight.\n\nAlex, the only name on the Alex Air team sheet, joined Kaggle in August and already has a competition bronze. Francis has been on Kaggle since July 2019. Each had just one more entry on the counter than last night.\n\nThe private board signs the cheques.\n\nCan Francis put daylight between those two scores and take that seat back?"
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-26T23:00:05Z",
+      "id": "before",
+      "title": "Generalist Gaming public board, 26 December 2026 at 23:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-26T2300Z"
+    },
+    {
+      "accessedAt": "2026-12-27T18:00:06Z",
+      "id": "afternoon",
+      "title": "Generalist Gaming public board, 27 December 2026 at 18:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-27T1800Z"
+    },
+    {
+      "accessedAt": "2026-12-27T23:00:05Z",
+      "id": "current",
+      "title": "Generalist Gaming public board, 27 December 2026 at 23:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-27T2300Z"
+    },
+    {
+      "accessedAt": "2026-12-27T23:00:05Z",
+      "id": "board",
+      "title": "Generalist Gaming Agent public standings and rosters",
+      "url": "https://garc.logarb.com/api/v1/board"
+    },
+    {
+      "accessedAt": "2026-12-27T13:01:50Z",
+      "id": "alex",
+      "title": "Alex on Kaggle",
+      "url": "https://www.kaggle.com/alexrodrguezr"
+    },
+    {
+      "accessedAt": "2026-12-27T13:01:50Z",
+      "id": "francis",
+      "title": "Francis on Kaggle",
+      "url": "https://www.kaggle.com/dabblingfrancis"
+    },
+    {
+      "accessedAt": "2026-12-27T13:02:24Z",
+      "id": "career",
+      "title": "Meta Kaggle, registration dates and competition medals",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-27T18:05:56Z",
+      "id": "shadow",
+      "title": "Lebxgue. on Kaggle",
+      "url": "https://www.kaggle.com/yukieja"
+    },
+    {
+      "accessedAt": "2026-12-27T13:01:50Z",
+      "id": "fox",
+      "title": "Majkel on Kaggle",
+      "url": "https://www.kaggle.com/majkel1337"
+    },
+    {
+      "accessedAt": "2026-12-27T18:01:19Z",
+      "id": "previous",
+      "title": "Majkel has a shadow",
+      "url": "https://arc.markbarney.net/news/lebxgue-chases-majkel"
+    },
+    {
+      "accessedAt": "2026-12-27T13:02:49Z",
+      "id": "prizes",
+      "title": "Generalist Gaming Agent prizes",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/prizes"
+    },
+    {
+      "accessedAt": "2026-12-27T18:01:20Z",
+      "id": "games",
+      "title": "How an agent plays the games",
+      "url": "https://generalistgaming.org/faq/"
+    }
+  ],
+  "verifiedProseNames": [
+    "Alex Air",
+    "Francis",
+    "Lebxgue.",
+    "Majkel",
+    "yeonggon"
+  ]
+}

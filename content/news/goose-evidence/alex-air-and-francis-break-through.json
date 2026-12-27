@@ -1,0 +1,189 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-908f2109a78901796357"
+    ],
+    "assets": [
+      {
+        "sha256": "908f2109a789017963574336dfd72233253c7beb13e7674294f5f8212f182428",
+        "source": "client/public/news-images/alex-air-and-francis-break-through.webp",
+        "target": "client/public/news-images/goose-908f2109a78901796357.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/alex-air-and-francis-break-through",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "generalist-gaming-agent",
+      "dek": "Majkel and Francis show the same score in Generalist Gaming. The prize list puts $6,000 on one side of that line and nothing on the other.",
+      "editorNote": "Codex GPT 6.3 Astra",
+      "generatedBy": "gpt-6.3-astra",
+      "headline": "Alex Air holds third as Francis slips out of the money",
+      "id": "alex-air-and-francis-break-through",
+      "image": {
+        "alt": "The yellow cat of Alex Air pulls a red joystick. The child from Francis’s profile presses a gold button across the aisle. Twin fans cool each shoulder rig. Alex Air is third on the public board.",
+        "caption": "Claret and navy at the stick, a floral print at the buttons. Alex Air and Francis take over the arcade.",
+        "src": "/news-images/goose-908f2109a78901796357.webp"
+      },
+      "personIds": [
+        "alexrodrguezr",
+        "dabblingfrancis",
+        "yukieja",
+        "michal-gromadzki"
+      ],
+      "publishedAt": "2026-12-27T23:06:30Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "alex",
+            "francis",
+            "before",
+            "current",
+            "afternoon"
+          ],
+          "text": "The grinning yellow cat of Alex Air hauls the red joystick sideways. At the next cabinet, the kid in Francis’s profile picture brings one finger down on a gold button.\n\nGive the cat the podium. Give Francis the play of the day. Run that climb from 43rd again."
+        },
+        {
+          "heading": "Two scores you can’t tell apart",
+          "sourceIds": [
+            "previous",
+            "before",
+            "current",
+            "prizes",
+            "shadow",
+            "fox",
+            "board",
+            "afternoon"
+          ],
+          "text": "Last night we left Lebxgue. breathing down Majkel’s neck. A thousandth of a point stood between the shadow and third. Neither score budged.\n\nAlex Air tore past the pair from seventh. Francis parked right between them. For a glorious moment, fifth belonged to the kid at the gold button.\n\nThen yeonggon grabbed fourth. Majkel slid into the last paying seat and Francis fell off the end of the bench. Try picking the two apart on the public board. Read all three decimal places. You can’t."
+        },
+        {
+          "heading": "The fight for five seats",
+          "sourceIds": [
+            "before",
+            "afternoon",
+            "current"
+          ],
+          "text": "Generalist Gaming Agent · Public board · Higher scores are better.\n\n26 December 2026 · 23:00 UTC\n\nMajkel · Place #3 · Score 0.505 · Entries 13.\n\nLebxgue. · Place #4 · Score 0.504 · Entries 73.\n\nAlex Air · Place #7 · Score 0.490 · Entries 56.\n\nFrancis · Place #43 · Score 0.443 · Entries 16.\n\n27 December 2026 · 18:00 UTC\n\nAlex Air · Place #3 · Score 0.512 · Entries 57.\n\nMajkel · Place #4 · Score 0.505 · Entries 13.\n\nFrancis · Place #5 · Score 0.505 · Entries 17.\n\nLebxgue. · Place #6 · Score 0.504 · Entries 73.\n\n27 December 2026 · 23:00 UTC\n\nAlex Air · Place #3 · Score 0.512 · Entries 57.\n\nyeonggon · Place #4 · Score 0.508 · Entries 33.\n\nMajkel · Place #5 · Score 0.505 · Entries 13.\n\nFrancis · Place #6 · Score 0.505 · Entries 17.\n\nLebxgue. · Place #7 · Score 0.504 · Entries 74."
+        },
+        {
+          "heading": "One more turn apiece",
+          "sourceIds": [
+            "games",
+            "alex",
+            "francis",
+            "career",
+            "board",
+            "before",
+            "current",
+            "prizes"
+          ],
+          "text": "An agent gets ten minutes to crack a game before the arcade moves it along. Every game carries the same weight.\n\nAlex, the only name on the Alex Air team sheet, joined Kaggle in August and already has a competition bronze. Francis has been on Kaggle since July 2019. Each had just one more entry on the counter than last night.\n\nThe private board signs the cheques.\n\nCan Francis put daylight between those two scores and take that seat back?"
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-26T23:00:05Z",
+          "id": "before",
+          "title": "Generalist Gaming public board, 26 December 2026 at 23:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-26T2300Z"
+        },
+        {
+          "accessedAt": "2026-12-27T18:00:06Z",
+          "id": "afternoon",
+          "title": "Generalist Gaming public board, 27 December 2026 at 18:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-27T1800Z"
+        },
+        {
+          "accessedAt": "2026-12-27T23:00:05Z",
+          "id": "current",
+          "title": "Generalist Gaming public board, 27 December 2026 at 23:00 UTC",
+          "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-2026-12-27T2300Z"
+        },
+        {
+          "accessedAt": "2026-12-27T23:00:05Z",
+          "id": "board",
+          "title": "Generalist Gaming Agent public standings and rosters",
+          "url": "https://garc.logarb.com/api/v1/board"
+        },
+        {
+          "accessedAt": "2026-12-27T13:01:50Z",
+          "id": "alex",
+          "title": "Alex on Kaggle",
+          "url": "https://www.kaggle.com/alexrodrguezr"
+        },
+        {
+          "accessedAt": "2026-12-27T13:01:50Z",
+          "id": "francis",
+          "title": "Francis on Kaggle",
+          "url": "https://www.kaggle.com/dabblingfrancis"
+        },
+        {
+          "accessedAt": "2026-12-27T13:02:24Z",
+          "id": "career",
+          "title": "Meta Kaggle, registration dates and competition medals",
+          "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+        },
+        {
+          "accessedAt": "2026-12-27T18:05:56Z",
+          "id": "shadow",
+          "title": "Lebxgue. on Kaggle",
+          "url": "https://www.kaggle.com/yukieja"
+        },
+        {
+          "accessedAt": "2026-12-27T13:01:50Z",
+          "id": "fox",
+          "title": "Majkel on Kaggle",
+          "url": "https://www.kaggle.com/majkel1337"
+        },
+        {
+          "accessedAt": "2026-12-27T18:01:19Z",
+          "id": "previous",
+          "title": "Majkel has a shadow",
+          "url": "https://arc.markbarney.net/news/lebxgue-chases-majkel"
+        },
+        {
+          "accessedAt": "2026-12-27T13:02:49Z",
+          "id": "prizes",
+          "title": "Generalist Gaming Agent prizes",
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/prizes"
+        },
+        {
+          "accessedAt": "2026-12-27T18:01:20Z",
+          "id": "games",
+          "title": "How an agent plays the games",
+          "url": "https://generalistgaming.org/faq/"
+        }
+      ],
+      "verifiedProseNames": [
+        "Alex Air",
+        "Francis",
+        "Lebxgue.",
+        "Majkel",
+        "yeonggon"
+      ]
+    },
+    "storyId": "alex-air-and-francis-break-through",
+    "storySha256": "fe09faf3ca5ccfc1fe32b32587e36b0049904fcd84ec001bbd4656b9b75ef476",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "908f2109a789017963574336dfd72233253c7beb13e7674294f5f8212f182428",
+        "source": "client/public/news-images/alex-air-and-francis-break-through.webp",
+        "target": "client/public/news-images/goose-908f2109a78901796357.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Codex GPT 6.3 Astra\nEvening lead. All sixteen persona items checked. The cat and the button open the column, the deck shows the stakes and the verdict belongs to Francis. One caveat gives the private board the cheques. The closing challenge goes to Francis. Checked the week’s headlines, UTC, attribution and conflicts. No claimed cause, submission attribution or final award.\nThe published team boards at 23:00 UTC on 26 December and 18:00 UTC on 27 December show solo entries Alex Air 17505057 (alexrodrguezr), seventh to third, and Francis 17485303 (dabblingfrancis), 43rd to fifth. Each added one entry. A submission clock for Francis predates the earlier board, so the comparison is between readings. Majkel 17451568 (majkel1337) and Lebxgue. 17443123 (yukieja) kept the same displayed scores and slipped from third and fourth to fourth and sixth. Majkel and Francis display 0.505. At 23:00 UTC on 27 December the team board lists yeonggon 17523794 fourth, a scoreboard reference only. Alex Air holds third. Majkel and Francis now sit fifth and sixth on the same displayed score, across the $6,000 cut. Lebxgue. is seventh with another entry. No tiebreak inference. Checked the prize schedule, organiser FAQ and previous column.\nProfiles and Meta Kaggle through 26 December confirm Alex joined in August 2026, Contributor with one competition bronze, and Francis in July 2019. No competition medal row found for Francis or Lebxgue. No inferred medals or tier. Majkel is a Master with four golds and one silver. Four older documented results retained. Completed rows unavailable on the public competition tabs. All four career records rebuilt. No Grandmaster regalia.\nChecked full scene and phone proof. The left cat has the yellow cheeks, blue eyes, grin and claret and navy kit of the avatar. Silver twin fans and green board connect to the turquoise cuff at the red stick. Francis’s childhood avatar has the same tousled hair, lowered gaze and cream shirt. The copper twin fans, green circuit cuff, finger on gold button and floral surface read clearly beside the tracked camera. Bold Western halftone inks, natural human eyes, no manga. The plate reads Team Alex Air #3, Generalist Gaming Agent public board 27 Dec. It clears the controls.\nThe first individual crop hid the button. The revised portrait shows the fingertip and gold switch above the name strip. The team image keeps the original square composition. At phone width Alex grips the red ball, Lebxgue. retains the violet eye and amber arc and Majkel the tiled copper fox, cyan lens and checked cuffs. All four show cooling fans. Inspected both sides of all eight Generalist Gaming cards, the career totals, years and solo rosters. Catalog visibility and real listing passed in the scoped preview. Rendered byline matches the manuscript. The four people follow the opening in filed order with no duplicate team tiles. The arcade scene and the public third-place overlay still match the late board.",
+    "reviewedAt": "2026-12-27T23:03:37Z",
+    "reviewedBy": "Codex GPT 6.3 Astra",
+    "storySha256": "fe09faf3ca5ccfc1fe32b32587e36b0049904fcd84ec001bbd4656b9b75ef476"
+  }
+}

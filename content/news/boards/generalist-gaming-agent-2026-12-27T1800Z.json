@@ -1,0 +1,59 @@
+{
+  "id": "generalist-gaming-agent-2026-12-27T1800Z",
+  "competition": "generalist-gaming-agent",
+  "board": "public",
+  "observedAt": "2026-12-27T18:00:06Z",
+  "savedAt": "2026-12-27T18:06:40Z",
+  "source": "https://garc.logarb.com/api/v1/board",
+  "covers": "Alex Air, Francis, Majkel and Lebxgue. in Generalist Gaming Agent.",
+  "doesNotCover": "Other teams, private standings and awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "members"
+  ],
+  "rows": [
+    {
+      "place": 3,
+      "team": "Alex Air",
+      "teamId": "17505057",
+      "score": "0.512",
+      "entries": 57,
+      "members": [
+        "alexrodrguezr"
+      ]
+    },
+    {
+      "place": 4,
+      "team": "Majkel",
+      "teamId": "17451568",
+      "score": "0.505",
+      "entries": 13,
+      "members": [
+        "majkel1337"
+      ]
+    },
+    {
+      "place": 5,
+      "team": "Francis",
+      "teamId": "17485303",
+      "score": "0.505",
+      "entries": 17,
+      "members": [
+        "dabblingfrancis"
+      ]
+    },
+    {
+      "place": 6,
+      "team": "Lebxgue.",
+      "teamId": "17443123",
+      "score": "0.504",
+      "entries": 73,
+      "members": [
+        "yukieja"
+      ]
+    }
+  ]
+}

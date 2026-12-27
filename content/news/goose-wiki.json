@@ -25,6 +25,7 @@
     "/news-images/cards/2026/2026-11-04-david-sarrat-gemma-v1.webp": "1c6b5d87866ea4eb8434e03331f29bc63c5c89f99f7e2737311970924c88cda7",
     "/news-images/cards/2026/ac-team-arc2-v1.webp": "0b0021d634555ff99e2b053f6b225e3469df4af372637595ab44d048c98f1cb1",
     "/news-images/cards/2026/albert-ruehlman-comic-v1.webp": "2ad8ddc5fa1eb72072a47fa07349bf34071472a186ff7a251becdcade22de09f",
+    "/news-images/cards/2026/alexrodrguezr-arcade.webp": "d303365c4fba5c76cf7254ae95319aedee72d7711dd65f22d4ec91e0a3e08085",
     "/news-images/cards/2026/ali-shirvani-name-that-llm.webp": "95187eb1df30689cb20c58be29e0f3106812169f4d0b655dea5661e189049f7c",
     "/news-images/cards/2026/ali-shirvani-quantum.webp": "cf0385795c973393ffc916e82355236efe6a68efc0eb01fbe6d5b428beb88e4c",
     "/news-images/cards/2026/alwin-theodoric-comic-v1.webp": "9c5bfceccf2b247de18748595c2cc4e8928cb2809903620efd08af5ff284526b",
@@ -43,6 +44,8 @@
     "/news-images/cards/2026/congluml-quantum.webp": "b43274446efe0e6ff7aa5831aebeb51fd67d42e9187288f62a14282646d8d310",
     "/news-images/cards/2026/cookize-song-comic-v1.webp": "b6564e738d42d5d928b631881af354bd6ae65aa9b0adb2bfca710d77f28877dd",
     "/news-images/cards/2026/cranberry128-comic-v1.webp": "23e274cef81e7d9dafe1e6b0138824b44b067347a48598288ed78110bf2d1fe2",
+    "/news-images/cards/2026/dabblingfrancis-arcade-portrait.webp": "3874272ba68ee7bc3cc0c21d62eed04b2ea59e6d29965f879d8d61f95de3510b",
+    "/news-images/cards/2026/dabblingfrancis-arcade.webp": "620f23574c59189932ca8065210112af9f7d4d0f4c5861af4a479f6a71ba0c31",
     "/news-images/cards/2026/daniel-franzen-career-robot-gear.webp": "4b9e5cea9e52a395f76c03602aae720d932eea1decea88a3842d442b5277d57c",
     "/news-images/cards/2026/daniel-franzen-career-visor.webp": "19f66beea25be7222e008c546ceb9b754da71e082b3dee5f93f218a0e41256ea",
     "/news-images/cards/2026/daniel-franzen-duck-solo-v1.png": "d357afec2acc70794bf17154be42bbeca9e7b96b09fd740c9d72c9b4436b6b28",
@@ -242,6 +245,21 @@
     "/news-images/whale-feature-lab-v1.webp": "654ae6ca1812a89d511755b6c07c08525f1049daf88e2567b5c6ad063da33324"
   },
   "careers": {
+    "alexrodrguezr": {
+      "checkedAt": "2026-12-27T18:01:36Z",
+      "joinedYear": 2026,
+      "location": null,
+      "medals": {
+        "bronze": 1,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/alexrodrguezr",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
+    },
     "ali-shirvani": {
       "checkedAt": "2026-12-18T18:10:00Z",
       "joinedYear": 2026,
@@ -947,6 +965,17 @@
       "rank": null,
       "rows": [],
       "tier": "Contributor"
+    },
+    "dabblingfrancis": {
+      "checkedAt": "2026-12-27T18:01:40Z",
+      "joinedYear": 2019,
+      "location": null,
+      "medals": null,
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/dabblingfrancis",
+      "rank": null,
+      "rows": [],
+      "tier": null
     },
     "daniel-franzen": {
       "checkedAt": "2026-10-30T11:39:34Z",
@@ -4999,7 +5028,7 @@
       "tier": null
     },
     "michal-gromadzki": {
-      "checkedAt": "2026-12-26T18:04:17Z",
+      "checkedAt": "2026-12-27T18:06:38Z",
       "joinedYear": 2021,
       "location": null,
       "medals": {
@@ -7268,7 +7297,7 @@
       "tier": "Expert"
     },
     "yukieja": {
-      "checkedAt": "2026-12-26T18:04:14Z",
+      "checkedAt": "2026-12-27T18:06:38Z",
       "joinedYear": 2025,
       "location": null,
       "medals": null,
@@ -13142,9 +13171,51 @@
       ],
       "name": "Majkel",
       "teamId": "17451568"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Generalist Gaming board lists dabblingfrancis alone on this entry on 26 and 27 December 2026.",
+      "competition": "generalist-gaming-agent",
+      "facts": [
+        {
+          "checkedAt": "2026-12-27T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Francis lists only dabblingfrancis on 26 and 27 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-26T23:00:05Z",
+      "id": "generalist-gaming-agent-17485303",
+      "lastObservedAt": "2026-12-27T18:00:06Z",
+      "members": [
+        "dabblingfrancis"
+      ],
+      "name": "Francis",
+      "teamId": "17485303"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Generalist Gaming board lists alexrodrguezr alone on this entry on 26 and 27 December 2026.",
+      "competition": "generalist-gaming-agent",
+      "facts": [
+        {
+          "checkedAt": "2026-12-27T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Alex Air lists only alexrodrguezr on 26 and 27 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-26T23:00:05Z",
+      "id": "generalist-gaming-agent-17505057",
+      "lastObservedAt": "2026-12-27T18:00:06Z",
+      "members": [
+        "alexrodrguezr"
+      ],
+      "name": "Alex Air",
+      "teamId": "17505057"
     }
   ],
-  "fingerprint": "41bbc0db49f90033659afb92664dc4e4a9b82f245ac2920c6d766a9f22d0f0a4",
+  "fingerprint": "be87acd74f4c5c3217b454ff8e9dc6a8bf6e7a0fc7ad9506f9874ad68c63d0d6",
   "people": [
     {
       "accounts": [
@@ -22603,6 +22674,82 @@
         }
       ],
       "name": "Lebxgue."
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-27T18:00:06Z",
+          "handle": "alexrodrguezr",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/alexrodrguezr",
+          "url": "https://www.kaggle.com/alexrodrguezr"
+        }
+      ],
+      "briefing": "Kaggle user 36032709. Use the public avatar for this arcade appearance. It does not establish the player’s present appearance.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-27T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Alex Air lists only alexrodrguezr on 26 and 27 December 2026."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "alexrodrguezr",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-26T23:00:05Z",
+          "lastObservedAt": "2026-12-27T18:00:06Z",
+          "memberHandle": "alexrodrguezr",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17505057",
+          "teamName": "Alex Air"
+        }
+      ],
+      "name": "Alex"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-27T18:00:06Z",
+          "handle": "dabblingfrancis",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/dabblingfrancis",
+          "url": "https://www.kaggle.com/dabblingfrancis"
+        }
+      ],
+      "briefing": "Kaggle user 3443415. Use the public avatar for this arcade appearance. It does not establish the player’s present appearance.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-27T18:00:06Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Francis lists only dabblingfrancis on 26 and 27 December 2026."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "dabblingfrancis",
+      "memberships": [
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-26T23:00:05Z",
+          "lastObservedAt": "2026-12-27T18:00:06Z",
+          "memberHandle": "dabblingfrancis",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17485303",
+          "teamName": "Francis"
+        }
+      ],
+      "name": "Francis"
     }
   ],
   "registry": {
@@ -28370,6 +28517,108 @@
         "issuedAt": "2026-12-26T18:04:18+00:00",
         "kind": "team",
         "name": "Majkel",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Alex Air takes the red joystick",
+          "artworkId": "asset-d303365c4fba5c76cf72",
+          "commissionedAt": "2026-12-27T18:03:08+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/alexrodrguezr-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-d303365c4fba5c76cf72.md"
+        ],
+        "biography": "Alex joined Kaggle in August 2026. The grinning cat in claret and navy plays under the name Alex Air.",
+        "description": "Kaggle user 36032709. Use the public avatar for this arcade appearance. It does not establish the player’s present appearance.",
+        "entries": [],
+        "id": "person-alexrodrguezr-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-27T18:01:37+00:00",
+        "kind": "person",
+        "name": "Alex",
+        "personId": "alexrodrguezr",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Francis at the floral cabinet, portrait framing",
+          "artworkId": "asset-3874272ba68ee7bc3cc0",
+          "commissionedAt": "2026-12-27T18:06:40+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/dabblingfrancis-arcade-portrait.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-3874272ba68ee7bc3cc0.md"
+        ],
+        "biography": "Francis joined Kaggle in July 2019. The childhood picture on the profile follows dabblingfrancis into the arcade.",
+        "description": "Kaggle user 3443415. Use the public avatar for this arcade appearance. It does not establish the player’s present appearance.",
+        "entries": [],
+        "id": "person-dabblingfrancis-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-27T18:01:40+00:00",
+        "kind": "person",
+        "name": "Francis",
+        "personId": "dabblingfrancis",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Francis presses the gold button",
+          "artworkId": "asset-620f23574c59189932ca",
+          "commissionedAt": "2026-12-27T18:03:11+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/dabblingfrancis-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-620f23574c59189932ca.md"
+        ],
+        "biography": "Francis entered Generalist Gaming Agent with a single account, dabblingfrancis.",
+        "description": "The Generalist Gaming board lists dabblingfrancis alone on this entry on 26 and 27 December 2026.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17485303"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17485303-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-27T18:01:41+00:00",
+        "kind": "team",
+        "name": "Francis",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Alex Air takes the red joystick",
+          "artworkId": "asset-d303365c4fba5c76cf72",
+          "commissionedAt": "2026-12-27T18:03:09+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/alexrodrguezr-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-d303365c4fba5c76cf72.md"
+        ],
+        "biography": "Alex Air entered Generalist Gaming Agent with a single account, alexrodrguezr.",
+        "description": "The Generalist Gaming board lists alexrodrguezr alone on this entry on 26 and 27 December 2026.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17505057"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17505057-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-27T18:01:37+00:00",
+        "kind": "team",
+        "name": "Alex Air",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
       }
