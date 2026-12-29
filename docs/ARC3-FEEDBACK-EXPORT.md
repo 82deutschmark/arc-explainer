@@ -9,6 +9,12 @@ SRP/DRY check: Pass — no existing doc describes this pipeline end to end.
 
 # ARC-3 player feedback → autoresearch-arena, daily
 
+> **RETIRED 29-Dec-2026.** ARC-3 is over (Mark Barney), so the daily job on the Mac Mini is off: unloaded, disabled,
+> and its installed plist renamed `com.markbarney.arc3-feedback-export.plist.off-20261229`. Do not reinstall it, and
+> do not renew the Railway sign-in for it. The last export was 21-Nov-2026; later runs failed on an expired Railway
+> sign-in. The exported files stay in autoresearch-arena, and nothing in the site's own database was touched. The rest of
+> this page is history. (Claude Opus 5.6 Low, on behalf of Mark Barney)
+
 ## The gap this closes
 
 Players leave feedback (checkboxes + a free-text note) on ARC-3 tasks through
