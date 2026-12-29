@@ -73,6 +73,7 @@
     "/news-images/cards/2026/isaiah-pressman-tufa-card-v1.webp": "85a4708c7f477bcb52c7ab5ddcbd83e751bc7e08abed2573f9971f5be23c643b",
     "/news-images/cards/2026/isaiahp-quantum.webp": "97b1bc749c8701c37a33a9207a054a1e2acf84254efad493c9ebac60f1c531e3",
     "/news-images/cards/2026/itsu-comic-v1.webp": "48fe5026f7d4ba573392aa982f06ae5839bac3f1579765e0cc1abcd7e4fe65a1",
+    "/news-images/cards/2026/jacob-rudolph-name-that-llm.webp": "06fb75bf534af214b51d19a2594556a22046fa987aca47280096d4f4b31a48fd",
     "/news-images/cards/2026/jan-disselhoff-hero-v1.png": "7df540894412366d9b21bf5f56692a82fccd4561c528da6eaf77789455792051",
     "/news-images/cards/2026/jiaxibi0220-goose-v1.webp": "bedcad0a0e67619f30e1882fbd79f2fb481fd4ca3ed0cc454bc56c3c2545288a",
     "/news-images/cards/2026/k0mbat-goose-v1.webp": "42bdd058402ddc3f204037e86c81a5bf3568eb104438cc2d8bdb3f8968d152a2",
@@ -128,6 +129,7 @@
     "/news-images/cards/2026/rohanajwani-comic-v1.webp": "d505bd05485bd2d29197f79ba40840963bd98596ef50f75d15a4f16cc56c98a3",
     "/news-images/cards/2026/romainfabre-comic-v1.webp": "a49a41bd22814550f0659bd3b156f4e694760e4e660b548b26cc102911607c33",
     "/news-images/cards/2026/ronen-herminator-v1.webp": "6c2f00ee94d05ff8cbbc913e2692653ce42c24249f8e86bf439e867b57d4e84e",
+    "/news-images/cards/2026/rudolph-quayside.webp": "09a23927fb8560a10d64c40269121a2b2e3b0711745622edaabf4e694b59755e",
     "/news-images/cards/2026/salah-ibrahiemu-arcade-person.webp": "0364a7e2b05ad2cc44a01a328fed9ff9227acfa2b0a2ac0de7fe9abc8cd8aa3f",
     "/news-images/cards/2026/salah-ibrahiemu-arcade.webp": "175352406704b42673a51bd11839575337c0e39d269a5e8ce0b8da1b503ae33f",
     "/news-images/cards/2026/sebastian-brodehl-mouse-v1.webp": "d9478aa5ff1183f5bddc08953e28a13c78d8e2c9aa7292b351ebf5dddb493521",
@@ -157,6 +159,7 @@
     "/news-images/cards/2026/yeyin-zhu-goose-v1.webp": "5f7b8501ec8d78f9786ca2da17204bf3fa36f3e93440ae77acee37a66292266c",
     "/news-images/cards/2026/yi-chia-chen-arc-2-throne-card.webp": "ed2ff7ed3bad4bb0250ed253638f05b4ff5ce9a8c0501dea01bac114af9cd2ff",
     "/news-images/cards/2026/yi-chia-chen-arc-3-throne-card.webp": "fa3f39ea2f7d8d0029967d7062ade336285b14cd6ef45740af131f1ae54f2ca2",
+    "/news-images/cards/2026/yinqi-sun-name-that-llm.webp": "9c9bd289273e4145b255fdab9d8d45dfcb4adaeff2ffae0190b950c63b1636f3",
     "/news-images/cards/2026/yuhua-ke-goose-v1.webp": "e4814872326cca9dc827775397375e1f51ed891a6ca991a684b9503420b71a21",
     "/news-images/cards/2026/yukieja-arcade.webp": "1fedbf09fd0611a9eeab4df157b4c2ea98f93c7ed439dfee5719e31e6eeb38e3",
     "/news-images/cards/2026/yuritosci-otter-v1.webp": "73c84bcb9cba1166869955afb4f62c1f5aa8660f6b53206ead5058ced9f162dd",
@@ -261,7 +264,7 @@
       "tier": "Contributor"
     },
     "ali-shirvani": {
-      "checkedAt": "2026-12-18T18:10:00Z",
+      "checkedAt": "2026-12-29T18:19:35Z",
       "joinedYear": 2026,
       "location": "United States",
       "medals": {
@@ -3585,6 +3588,21 @@
       ],
       "tier": "Expert"
     },
+    "jacob-rudolph": {
+      "checkedAt": "2026-12-29T18:19:35Z",
+      "joinedYear": 2024,
+      "location": null,
+      "medals": {
+        "bronze": 0,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/elemperor1",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
+    },
     "jan-disselhoff": {
       "checkedAt": "2026-10-30T11:34:45Z",
       "joinedYear": 2017,
@@ -5002,15 +5020,15 @@
       "tier": "Expert"
     },
     "meni-david-gottesman": {
-      "checkedAt": "2026-12-18T18:10:00Z",
+      "checkedAt": "2026-12-29T18:19:36Z",
       "joinedYear": 2026,
-      "location": "United States",
+      "location": null,
       "medals": {
         "bronze": 0,
         "gold": 0,
         "silver": 0
       },
-      "organisation": "UC Berkeley (student)",
+      "organisation": null,
       "profileUrl": "https://www.kaggle.com/menidavidgottesman",
       "rank": null,
       "rows": [],
@@ -7095,6 +7113,21 @@
         }
       ],
       "tier": "Master"
+    },
+    "yinqi-sun": {
+      "checkedAt": "2026-12-29T18:19:35Z",
+      "joinedYear": 2017,
+      "location": null,
+      "medals": {
+        "bronze": 0,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/billsun",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
     },
     "yktori": {
       "checkedAt": "2026-10-30T14:16:00Z",
@@ -12989,9 +13022,16 @@
       "aliases": [
         "Ali Shirvani"
       ],
-      "briefing": "UC Berkeley competes in Name That LLM.",
+      "briefing": "Ali Shirvani and Meni David Gottesman joined forces under the UC Berkeley name to identify the authors of machine-written passages.",
       "competition": "name-that-llm",
-      "facts": [],
+      "facts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17144027",
+          "text": "The Name That LLM public roster for UC Berkeley lists alishirvani and menidavidgottesman on 28 and 29 December 2026."
+        }
+      ],
       "firstObservedAt": "2026-12-18T18:06:26Z",
       "id": "name-that-llm-17144027",
       "lastObservedAt": "2026-12-18T18:06:26Z",
@@ -13213,9 +13253,51 @@
       ],
       "name": "Alex Air",
       "teamId": "17505057"
+    },
+    {
+      "aliases": [],
+      "briefing": "Yinqi Sun entered Name That LLM under the account billsun.",
+      "competition": "name-that-llm",
+      "facts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17121498",
+          "text": "The Name That LLM public roster for Yinqi Sun lists billsun on 28 and 29 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-28T13:08:23Z",
+      "id": "name-that-llm-17121498",
+      "lastObservedAt": "2026-12-29T18:03:44Z",
+      "members": [
+        "billsun"
+      ],
+      "name": "Yinqi Sun",
+      "teamId": "17121498"
+    },
+    {
+      "aliases": [],
+      "briefing": "Jacob Rudolph entered Name That LLM under the account elemperor1.",
+      "competition": "name-that-llm",
+      "facts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17136396",
+          "text": "The Name That LLM public roster for Jacob Rudolph lists elemperor1 on 28 and 29 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-28T13:08:23Z",
+      "id": "name-that-llm-17136396",
+      "lastObservedAt": "2026-12-29T18:03:44Z",
+      "members": [
+        "elemperor1"
+      ],
+      "name": "Jacob Rudolph",
+      "teamId": "17136396"
     }
   ],
-  "fingerprint": "be87acd74f4c5c3217b454ff8e9dc6a8bf6e7a0fc7ad9506f9874ad68c63d0d6",
+  "fingerprint": "db6a4514bac6fa99964ec543b4f51b9e360654153ba9be107304d0890840cfe8",
   "people": [
     {
       "accounts": [
@@ -22373,10 +22455,10 @@
       "briefing": "Ali Shirvani competes in Name That LLM and Google Quantum AI’s circuit compilation contest.",
       "facts": [
         {
-          "checkedAt": "2026-12-19T22:58:28Z",
-          "sourceTitle": "Official Google Quantum AI leaderboard export and team roster",
-          "sourceUrl": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard?teamId=17437463",
-          "text": "The official quantum competition public leaderboard export lists alishirvani as the sole listed account on team 17437463 (Ali Shirvani). The same account is listed on UC Berkeley in Name That LLM."
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17144027",
+          "text": "The Name That LLM public roster for UC Berkeley lists alishirvani and menidavidgottesman on 28 and 29 December 2026."
         }
       ],
       "hallOfFame": [],
@@ -22386,7 +22468,7 @@
           "competition": "name-that-llm",
           "competitionId": "name-that-llm",
           "firstObservedAt": "2026-12-18T18:06:26Z",
-          "lastObservedAt": "2026-12-18T18:06:26Z",
+          "lastObservedAt": "2026-12-29T18:03:44Z",
           "memberHandle": "alishirvani",
           "season": "2026",
           "sourceTitle": "Official Kaggle public leaderboard export",
@@ -22421,7 +22503,14 @@
         }
       ],
       "briefing": "Meni David Gottesman competes in Name That LLM.",
-      "facts": [],
+      "facts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17144027",
+          "text": "The Name That LLM public roster for UC Berkeley lists alishirvani and menidavidgottesman on 28 and 29 December 2026."
+        }
+      ],
       "hallOfFame": [],
       "id": "meni-david-gottesman",
       "memberships": [
@@ -22429,7 +22518,7 @@
           "competition": "name-that-llm",
           "competitionId": "name-that-llm",
           "firstObservedAt": "2026-12-18T18:06:26Z",
-          "lastObservedAt": "2026-12-18T18:06:26Z",
+          "lastObservedAt": "2026-12-29T18:03:44Z",
           "memberHandle": "menidavidgottesman",
           "season": "2026",
           "sourceTitle": "Official Kaggle public leaderboard export",
@@ -22750,6 +22839,82 @@
         }
       ],
       "name": "Francis"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "handle": "elemperor1",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/elemperor1",
+          "url": "https://www.kaggle.com/elemperor1"
+        }
+      ],
+      "briefing": "Kaggle user 24299357. Jacob Rudolph joined Kaggle in December 2024. A runner with a black dog on a beach is the calling card of elemperor1.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17136396",
+          "text": "The Name That LLM public roster for Jacob Rudolph lists elemperor1 on 28 and 29 December 2026."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "jacob-rudolph",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-28T13:08:23Z",
+          "lastObservedAt": "2026-12-29T18:03:44Z",
+          "memberHandle": "elemperor1",
+          "season": "2026",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17136396",
+          "teamId": "17136396",
+          "teamName": "Jacob Rudolph"
+        }
+      ],
+      "name": "Jacob Rudolph"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "handle": "billsun",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/billsun",
+          "url": "https://www.kaggle.com/billsun"
+        }
+      ],
+      "briefing": "Kaggle user 921520. Yinqi Sun joined Kaggle in February 2017 and competes in Name That LLM under the handle billsun. The detective’s white bow comes from the account avatar.",
+      "facts": [
+        {
+          "checkedAt": "2026-12-29T18:03:44Z",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17121498",
+          "text": "The Name That LLM public roster for Yinqi Sun lists billsun on 28 and 29 December 2026."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "yinqi-sun",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-28T13:08:23Z",
+          "lastObservedAt": "2026-12-29T18:03:44Z",
+          "memberHandle": "billsun",
+          "season": "2026",
+          "sourceTitle": "Name That LLM public roster",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17121498",
+          "teamId": "17121498",
+          "teamName": "Yinqi Sun"
+        }
+      ],
+      "name": "Yinqi Sun"
     }
   ],
   "registry": {
@@ -28043,7 +28208,7 @@
         "artNotes": [
           "Approval and scene conditions: wiki/artwork/asset-95187eb1df30689cb20c.md"
         ],
-        "description": "Ali Shirvani competes in Name That LLM.",
+        "description": "Ali Shirvani competes in Name That LLM and Google Quantum AI’s circuit compilation contest.",
         "entries": [],
         "id": "person-ali-shirvani-name-that-llm-2026",
         "issuedAt": "2026-12-18T18:10:19+00:00",
@@ -28109,7 +28274,8 @@
         "artNotes": [
           "Approval and scene conditions: wiki/artwork/asset-4ed24057df42b274f2f4.md"
         ],
-        "description": "UC Berkeley competes in Name That LLM.",
+        "biography": "Ali Shirvani and Meni David Gottesman joined forces under the UC Berkeley name to identify the authors of machine-written passages.",
+        "description": "Ali Shirvani and Meni David Gottesman joined forces under the UC Berkeley name to identify the authors of machine-written passages.",
         "entries": [
           {
             "competition": "name-that-llm",
@@ -28621,6 +28787,108 @@
         "name": "Alex Air",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Jacob Rudolph on the quayside",
+          "artworkId": "asset-09a23927fb8560a10d64",
+          "commissionedAt": "2026-12-29T18:23:32+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/rudolph-quayside.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-09a23927fb8560a10d64.md"
+        ],
+        "biography": "Jacob Rudolph joined Kaggle in December 2024. A runner with a black dog on a beach is the calling card of elemperor1.",
+        "description": "Kaggle user 24299357. Jacob Rudolph joined Kaggle in December 2024. A runner with a black dog on a beach is the calling card of elemperor1.",
+        "entries": [],
+        "id": "person-jacob-rudolph-name-that-llm-2026",
+        "issuedAt": "2026-12-29T18:18:40+00:00",
+        "kind": "person",
+        "name": "Jacob Rudolph",
+        "personId": "jacob-rudolph",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "Yinqi Sun in Name That LLM",
+          "artworkId": "asset-9c9bd289273e4145b255",
+          "commissionedAt": "2026-12-29T18:20:06+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/yinqi-sun-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-9c9bd289273e4145b255.md"
+        ],
+        "biography": "Yinqi Sun joined Kaggle in February 2017 and competes in Name That LLM under the handle billsun. The detective’s white bow comes from the account avatar.",
+        "description": "Kaggle user 921520. Yinqi Sun joined Kaggle in February 2017 and competes in Name That LLM under the handle billsun. The detective’s white bow comes from the account avatar.",
+        "entries": [],
+        "id": "person-yinqi-sun-name-that-llm-2026",
+        "issuedAt": "2026-12-29T18:18:39+00:00",
+        "kind": "person",
+        "name": "Yinqi Sun",
+        "personId": "yinqi-sun",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "Yinqi Sun in Name That LLM",
+          "artworkId": "asset-9c9bd289273e4145b255",
+          "commissionedAt": "2026-12-29T18:20:07+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/yinqi-sun-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-9c9bd289273e4145b255.md"
+        ],
+        "biography": "Yinqi Sun entered Name That LLM under the account billsun.",
+        "description": "Yinqi Sun entered Name That LLM under the account billsun.",
+        "entries": [
+          {
+            "competition": "name-that-llm",
+            "competitionId": "name-that-llm",
+            "teamId": "17121498"
+          }
+        ],
+        "id": "team-name-that-llm--17121498-name-that-llm-2026",
+        "issuedAt": "2026-12-29T18:19:37+00:00",
+        "kind": "team",
+        "name": "Yinqi Sun",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "Jacob Rudolph in Name That LLM",
+          "artworkId": "asset-06fb75bf534af214b51d",
+          "commissionedAt": "2026-12-29T18:20:09+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/jacob-rudolph-name-that-llm.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-06fb75bf534af214b51d.md"
+        ],
+        "biography": "Jacob Rudolph entered Name That LLM under the account elemperor1.",
+        "description": "Jacob Rudolph entered Name That LLM under the account elemperor1.",
+        "entries": [
+          {
+            "competition": "name-that-llm",
+            "competitionId": "name-that-llm",
+            "teamId": "17136396"
+          }
+        ],
+        "id": "team-name-that-llm--17136396-name-that-llm-2026",
+        "issuedAt": "2026-12-29T18:19:39+00:00",
+        "kind": "team",
+        "name": "Jacob Rudolph",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",

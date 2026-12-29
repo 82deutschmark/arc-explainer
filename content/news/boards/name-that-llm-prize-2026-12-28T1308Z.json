@@ -1,0 +1,54 @@
+{
+  "id": "name-that-llm-prize-2026-12-28T1308Z",
+  "competition": "name-that-llm",
+  "board": "public",
+  "observedAt": "2026-12-28T13:08:23Z",
+  "savedAt": "2026-12-29T18:20:55Z",
+  "source": "https://www.kaggle.com/competitions/name-that-llm/leaderboard",
+  "savedFrom": {
+    "path": "/Volumes/Team 4TB/loose-goose/outbox/evening-edition/sources/2026-12-28/recheck/name-that-llm.zip",
+    "sha256": "2b211c9f3f2085f3490ee2326f886b726afc03a0c6aa8999d4f8df43fcbbb50e"
+  },
+  "covers": "Yinqi Sun, Jacob Rudolph and UC Berkeley in Name That LLM.",
+  "doesNotCover": "Other teams, private standings and awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "members"
+  ],
+  "rows": [
+    {
+      "place": 7,
+      "team": "UC Berkeley",
+      "teamId": "17144027",
+      "score": "0.848",
+      "entries": 221,
+      "members": [
+        "alishirvani",
+        "menidavidgottesman"
+      ]
+    },
+    {
+      "place": 14,
+      "team": "Jacob Rudolph",
+      "teamId": "17136396",
+      "score": "0.841",
+      "entries": 82,
+      "members": [
+        "elemperor1"
+      ]
+    },
+    {
+      "place": 16,
+      "team": "Yinqi Sun",
+      "teamId": "17121498",
+      "score": "0.841",
+      "entries": 103,
+      "members": [
+        "billsun"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-cf80ee5c20c1e6526c34"
+    ],
+    "assets": [
+      {
+        "sha256": "cf80ee5c20c1e6526c34b1e2d5822cc92738ade15cbe320c52f53ca62a487a54",
+        "source": "client/public/news-images/sun-and-rudolph-pass-berkeley.webp",
+        "target": "client/public/news-images/goose-cf80ee5c20c1e6526c34.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/sun-and-rudolph-pass-berkeley",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "name-that-llm",
+      "dek": "UC Berkeley has a better score than the one that led Name That LLM eleven days ago. Now it buys twelfth place.",
+      "editorNote": "Codex GPT 6.3 Astra",
+      "generatedBy": "gpt-6.3-astra",
+      "headline": "Sun and Rudolph race into the money",
+      "id": "sun-and-rudolph-pass-berkeley",
+      "image": {
+        "alt": "Yinqi Sun’s blonde detective runs with a brass lens and a red file. Jacob Rudolph’s black dog pulls the bowler-hatted runner towards a gaslit library. The plate shows Sun eighth on the public board.",
+        "caption": "Two detectives, separate cases. The white bow belongs to Yinqi Sun’s avatar. The black dog came straight off Jacob Rudolph’s beach.",
+        "src": "/news-images/goose-cf80ee5c20c1e6526c34.webp"
+      },
+      "personIds": [
+        "yinqi-sun",
+        "jacob-rudolph",
+        "ali-shirvani",
+        "meni-david-gottesman"
+      ],
+      "publishedAt": "2026-12-29T23:00:00Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "yinqi-sun",
+            "jacob-rudolph",
+            "before",
+            "current",
+            "prizes",
+            "board"
+          ],
+          "text": "Jacob Rudolph’s black dog hits the cobbles at a gallop. Here comes Yinqi Sun with a case file under one arm and a white bow flying in the wind.\n\nGive the dog a biscuit. Give Sun the race. From sixteenth, Sun swept past Rudolph and into eighth. Rudolph came charging up from fourteenth to take ninth.\n\nThat last stride is for bragging rights. Each of the first ten places pays $5,000."
+        },
+        {
+          "heading": "Berkeley’s old high mark",
+          "sourceIds": [
+            "previous",
+            "ali-shirvani",
+            "meni-david-gottesman",
+            "before",
+            "current",
+            "career"
+          ],
+          "text": "On 18 December, Ali Shirvani and Meni David Gottesman led the field for UC Berkeley with 0.842. On 28 December, Sun and Rudolph were level with each other, a thousandth shy of that old leading mark.\n\nBerkeley had already beaten it. The pair went into this chase in seventh and came out of it five places poorer. Same score. Same number of entries.\n\nSun joined Kaggle in 2017, Rudolph in 2024. Put their entry counts together and the two still come up thirty short of Berkeley."
+        },
+        {
+          "heading": "Through the library doors",
+          "sourceIds": [
+            "before",
+            "current",
+            "board",
+            "scoring"
+          ],
+          "text": "Name That LLM · Public board · Higher scores are better.\n\n28 December 2026 · 13:08 UTC\n\nUC Berkeley · Place #7 · Score 0.848 · Entries 221.\n\nJacob Rudolph · Place #14 · Score 0.841 · Entries 82.\n\nYinqi Sun · Place #16 · Score 0.841 · Entries 103.\n\n29 December 2026 · 18:03 UTC\n\nYinqi Sun · Place #8 · Score 0.852 · Entries 107.\n\nJacob Rudolph · Place #9 · Score 0.851 · Entries 84.\n\nUC Berkeley · Place #12 · Score 0.848 · Entries 221."
+        },
+        {
+          "heading": "The quiet ones count",
+          "sourceIds": [
+            "premise",
+            "scoring",
+            "prizes",
+            "rules",
+            "timeline",
+            "current"
+          ],
+          "text": "Hand the detectives a paragraph and ask which of eighteen large language models wrote it. Some writers get more passages in the bundle than others. Take the hit rate for each writer and average those rates. Miss a passage by one of the quiet ones and it costs you more.\n\nThe private board shuffles the mix and hands out the money.\n\nFinal submissions close at 23:59 UTC on 14 January 2027. Watch Berkeley now. The old leaders need three thousandths just to draw level with Rudolph on the printed scores."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2026-12-28T13:08:23Z",
+          "id": "before",
+          "title": "Name That LLM public board, 28 December 2026 at 13:08 UTC",
+          "url": "https://arc.markbarney.net/news/boards/name-that-llm-prize-2026-12-28T1308Z"
+        },
+        {
+          "accessedAt": "2026-12-29T18:03:44Z",
+          "id": "current",
+          "title": "Name That LLM public board, 29 December 2026 at 18:03 UTC",
+          "url": "https://arc.markbarney.net/news/boards/name-that-llm-prize-2026-12-29T1803Z"
+        },
+        {
+          "accessedAt": "2026-12-29T18:17:33Z",
+          "id": "board",
+          "title": "Name That LLM standings and team sheets",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        },
+        {
+          "accessedAt": "2026-12-29T18:18:03Z",
+          "id": "previous",
+          "title": "Berkeley tips the scales, 18 December 2026",
+          "url": "https://arc.markbarney.net/news/name-that-llm-berkeley-photo-finish"
+        },
+        {
+          "accessedAt": "2026-12-29T12:58:15Z",
+          "id": "premise",
+          "title": "Identifying the author of a passage",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description"
+        },
+        {
+          "accessedAt": "2026-12-29T12:57:31Z",
+          "id": "career",
+          "title": "Meta Kaggle registration records",
+          "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+        },
+        {
+          "accessedAt": "2026-12-29T12:58:15Z",
+          "id": "prizes",
+          "title": "Name That LLM main prizes",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/prizes"
+        },
+        {
+          "accessedAt": "2026-12-29T12:58:15Z",
+          "id": "scoring",
+          "title": "How balanced accuracy works",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/evaluation"
+        },
+        {
+          "accessedAt": "2026-12-29T12:58:15Z",
+          "id": "timeline",
+          "title": "Final submission deadline",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/timeline"
+        },
+        {
+          "accessedAt": "2026-12-29T12:58:15Z",
+          "id": "rules",
+          "title": "Competition rules",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/rules"
+        },
+        {
+          "accessedAt": "2026-12-29T12:57:25Z",
+          "id": "yinqi-sun",
+          "title": "Yinqi Sun on Kaggle",
+          "url": "https://www.kaggle.com/billsun"
+        },
+        {
+          "accessedAt": "2026-12-29T12:57:25Z",
+          "id": "jacob-rudolph",
+          "title": "Jacob Rudolph on Kaggle",
+          "url": "https://www.kaggle.com/elemperor1"
+        },
+        {
+          "accessedAt": "2026-12-29T12:57:24Z",
+          "id": "ali-shirvani",
+          "title": "Ali Shirvani on Kaggle",
+          "url": "https://www.kaggle.com/alishirvani"
+        },
+        {
+          "accessedAt": "2026-12-29T12:57:25Z",
+          "id": "meni-david-gottesman",
+          "title": "Meni David Gottesman on Kaggle",
+          "url": "https://www.kaggle.com/menidavidgottesman"
+        }
+      ],
+      "verifiedProseNames": [
+        "Yinqi Sun",
+        "Sun",
+        "Jacob Rudolph",
+        "Rudolph",
+        "Ali Shirvani",
+        "Shirvani",
+        "Meni David Gottesman",
+        "Gottesman",
+        "UC Berkeley",
+        "Berkeley"
+      ]
+    },
+    "storyId": "sun-and-rudolph-pass-berkeley",
+    "storySha256": "f4d09561574e006fdfcc9b8bbdaa9e2f9465f9d32567611f9bf6b4479450a551",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "cf80ee5c20c1e6526c34b1e2d5822cc92738ade15cbe320c52f53ca62a487a54",
+        "source": "client/public/news-images/sun-and-rudolph-pass-berkeley.webp",
+        "target": "client/public/news-images/goose-cf80ee5c20c1e6526c34.webp"
+      }
+    ],
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Codex GPT 6.3 Astra\nEvening lead. Checked the sixteen filing points, week of headlines and previous endings. The black dog opens, the deck revisits the earlier lead, Sun takes the verdict and Berkeley has the next move. One caveat covers the private mix and payday. No inferred cause, partnership between the two solo accounts, submission attribution or award.\nRead 28 December 13:08 and 29 December 18:03 UTC public exports by stable team ID. Two accounts on UC Berkeley, solo billsun and elemperor1. Both challengers displayed 0.841 in the earlier reading. Sun went from sixteenth to eighth, Rudolph from fourteenth to ninth. The new counts total 191 against 221. Berkeley went from seventh to twelfth unchanged, three thousandths behind Rudolph. All three rows matched again at 18:22 UTC. The 18 December story put Berkeley first with 0.842. Verified ten equal $5,000 prizes, balanced accuracy, changing mix and 14 January deadline in the competition pages.\nAccount 921520 is Yinqi Sun rather than the first loose name match. Checked 2017 and 2024 registrations, profiles and four Meta Kaggle competition rows. All Contributors. Ali Shirvani has a silver, the others have zero competition medals. Completed rows were unavailable. No regalia.\nOn the cover and at 375 pixels Sun’s gold clips, blonde bob, two high loops of white ribbon, green tweed, red folder and brass lens read together. Natural adult eyes and jaw in engraved Western ink replace anime proportions. Rudolph’s dark bowler and back view carry the beach runner into the gaslit set. A red leash reaches one airborne black dog against wet gold reflections. The lower left Team Yinqi Sun #8 public board plate leaves the files, hands, lens and dog clear. The characters represent their account images.\nInspected eight catalog links and sixteen rendered sides. The original runner fills the team front. The narrow person frame grazed a paw and muzzle, corrected with a wider view. Sun’s lens, file and white bow are visible on both fronts. Shirvani’s shades and dark curls and Gottesman’s pale eyes, curls and waistcoat match the original Berkeley detectives. The additional Quantum card has Shirvani’s circuit panel. Verified two solo rosters and the pair, with Shirvani’s silver on the correct backs. Matched the ordered cast after the opening. Exact credit confirmed on the manuscript, dispatch, HTML, PDF and host proof. Rerun on the actual release checkout.",
+    "reviewedAt": "2026-12-29T18:24:04Z",
+    "reviewedBy": "Codex GPT 6.3 Astra",
+    "storySha256": "f4d09561574e006fdfcc9b8bbdaa9e2f9465f9d32567611f9bf6b4479450a551"
+  }
+}
