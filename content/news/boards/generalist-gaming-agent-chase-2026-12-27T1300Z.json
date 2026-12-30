@@ -1,0 +1,43 @@
+{
+  "id": "generalist-gaming-agent-chase-2026-12-27T1300Z",
+  "competition": "generalist-gaming-agent",
+  "board": "public",
+  "observedAt": "2026-12-27T13:00:04Z",
+  "savedAt": "2026-12-30T18:06:02Z",
+  "source": "https://garc.logarb.com/api/v1/board",
+  "covers": "insuperabilehart and Alex Air in Generalist Gaming Agent, with the score in fifth place.",
+  "doesNotCover": "Private standings and awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "members",
+    "lastSubmissionUtc"
+  ],
+  "rows": [
+    {
+      "place": 3,
+      "team": "Alex Air",
+      "teamId": "17505057",
+      "score": "0.512",
+      "entries": 57,
+      "members": [
+        "alexrodrguezr"
+      ],
+      "lastSubmissionUtc": "2026-12-27 00:13:04"
+    },
+    {
+      "place": 2341,
+      "team": "insuperabilehart",
+      "teamId": "17430129",
+      "score": "0.193",
+      "entries": 15,
+      "members": [
+        "insuperabile"
+      ],
+      "lastSubmissionUtc": "2026-12-09 10:31:51"
+    }
+  ],
+  "fifthPlaceScore": "0.505"
+}

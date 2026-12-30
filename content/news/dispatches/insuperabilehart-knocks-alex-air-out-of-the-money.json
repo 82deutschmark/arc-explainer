@@ -1,0 +1,143 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "generalist-gaming-agent",
+  "dek": "The Generalist Gaming challenger stormed from 2,341st to third with just four more entries. The score that put Alex Air on Sunday’s podium now buys nothing.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "insuperabilehart bumps Alex Air off the prize list",
+  "id": "insuperabilehart-knocks-alex-air-out-of-the-money",
+  "image": {
+    "alt": "A one-eyed robot pilots the black HART walker past the yellow cat of Alex Air. Both sport twin-fan graphics cards and turquoise cuffs. The plate puts insuperabilehart third on the public board.",
+    "caption": "Alex Air hangs on to the joystick as the HART machine thunders past.",
+    "src": "/news-images/goose-19812d859fea2377b192.webp"
+  },
+  "personIds": [
+    "insuperabile",
+    "alexrodrguezr"
+  ],
+  "publishedAt": "2026-12-30T23:09:30Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "hart",
+        "alex",
+        "before",
+        "current",
+        "previous"
+      ],
+      "text": "The little tin pilot shoves the red stick forward. A steel foot the size of a pinball table sails past the whiskers of Alex Air.\n\nGive insuperabilehart the drive of the week. On Sunday that machine had to pass a couple of thousand teams just to get a sniff of the cat."
+    },
+    {
+      "heading": "A familiar racket",
+      "sourceIds": [
+        "arc",
+        "puzzles",
+        "hart",
+        "career",
+        "prizes",
+        "tuesday",
+        "current",
+        "board"
+      ],
+      "text": "The puzzle crowd heard those feet in October. In a day on the public ARC-AGI-2 board, insuperabilehart climbed 2,138 places.\n\nOn Tuesday, Alex Air sat in the last paying place. Five rungs down lurked that same puzzle player, a Kaggle competition Expert with five silvers and five bronzes.\n\nEach side added one entry. Alex Air held the same score. The walker sailed over the cat and landed in the $9,000 seat."
+    },
+    {
+      "heading": "The chase",
+      "sourceIds": [
+        "before",
+        "tuesday",
+        "current",
+        "board"
+      ],
+      "text": "Generalist Gaming Agent · Public board · Higher scores are better.\n\n27 December 2026 · 13:00 UTC\n\nAlex Air · Place #3 · Score 0.512 · Entries 57 · Last submission 27 Dec, 00:13:04 UTC.\n\ninsuperabilehart · Place #2,341 · Score 0.193 · Entries 15 · Last submission 09 Dec, 10:31:51 UTC.\n\n29 December 2026 · 13:00 UTC\n\nAlex Air · Place #5 · Score 0.512 · Entries 59 · Last submission 29 Dec, 00:01:08 UTC.\n\ninsuperabilehart · Place #10 · Score 0.502 · Entries 18 · Last submission 29 Dec, 06:26:30 UTC.\n\n30 December 2026 · 18:00 UTC\n\ninsuperabilehart · Place #3 · Score 0.538 · Entries 19 · Last submission 30 Dec, 06:13:50 UTC.\n\nAlex Air · Place #6 · Score 0.512 · Entries 60 · Last submission 30 Dec, 00:01:07 UTC."
+    },
+    {
+      "heading": "The price of a whisker",
+      "sourceIds": [
+        "games",
+        "prizes",
+        "current",
+        "board"
+      ],
+      "text": "Three thousandths of a point stand between Alex Air and fifth. On the prize list that sliver is worth $6,000.\n\nThe arcade keeps half its games for the private board. That’s the half that writes the cheques.\n\nNow we get to see whether Alex Air can claw back the last paying place before the next set of steel feet comes down the aisle."
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-27T13:00:04Z",
+      "id": "before",
+      "title": "Generalist Gaming public board, 27 December 2026 at 13:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-chase-2026-12-27T1300Z"
+    },
+    {
+      "accessedAt": "2026-12-29T13:00:06Z",
+      "id": "tuesday",
+      "title": "Generalist Gaming public board, 29 December 2026 at 13:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-chase-2026-12-29T1300Z"
+    },
+    {
+      "accessedAt": "2026-12-30T18:00:07Z",
+      "id": "current",
+      "title": "Generalist Gaming public board, 30 December 2026 at 18:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-chase-2026-12-30T1800Z"
+    },
+    {
+      "accessedAt": "2026-12-30T18:01:05Z",
+      "id": "board",
+      "title": "Generalist Gaming standings and rosters",
+      "url": "https://garc.logarb.com/api/v1/board"
+    },
+    {
+      "accessedAt": "2026-12-30T12:57:04Z",
+      "id": "hart",
+      "title": "insuperabilehart on Kaggle",
+      "url": "https://www.kaggle.com/insuperabile"
+    },
+    {
+      "accessedAt": "2026-12-30T12:57:04Z",
+      "id": "alex",
+      "title": "Alex on Kaggle",
+      "url": "https://www.kaggle.com/alexrodrguezr"
+    },
+    {
+      "accessedAt": "2026-12-30T12:57:39Z",
+      "id": "career",
+      "title": "Meta Kaggle competition medals",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    },
+    {
+      "accessedAt": "2026-12-30T18:04:37Z",
+      "id": "arc",
+      "title": "The October climb in ARC-AGI-2",
+      "url": "https://raw.githubusercontent.com/82deutschmark/arc-explainer/43e65c83d89127452d406a5b6c6dda3d4dac04ef/content/news/wire/2026-10-26-0004-arc-2-insuperabilehart-surges-to-seventy-second.json"
+    },
+    {
+      "accessedAt": "2026-12-30T12:56:30Z",
+      "id": "puzzles",
+      "title": "The ARC-AGI-2 entry on Kaggle",
+      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard?teamId=16597340"
+    },
+    {
+      "accessedAt": "2026-12-30T18:04:37Z",
+      "id": "previous",
+      "title": "Alex Air on the podium, 27 December",
+      "url": "https://arc.markbarney.net/news/alex-air-and-francis-break-through"
+    },
+    {
+      "accessedAt": "2026-12-30T12:57:19Z",
+      "id": "prizes",
+      "title": "Generalist Gaming Agent prizes",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/prizes"
+    },
+    {
+      "accessedAt": "2026-12-30T12:57:19Z",
+      "id": "games",
+      "title": "How the games are scored",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/evaluation"
+    }
+  ],
+  "verifiedProseNames": [
+    "insuperabilehart",
+    "Alex Air"
+  ]
+}

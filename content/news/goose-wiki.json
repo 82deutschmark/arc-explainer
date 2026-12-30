@@ -69,6 +69,7 @@
     "/news-images/cards/2026/iamkw0n-comic-v1.webp": "56022ac8767668348cd2de12ed5dad21670cfdc3ce5ceb8689d5ea983759e0a9",
     "/news-images/cards/2026/ibyyue-tabby-v1.webp": "bf07a629a80278172bdde4e24911d80f9501c4cc59cb5e416e9272f94ef95fcc",
     "/news-images/cards/2026/ichnia-team-v1.webp": "eea52ea59996d638b3539a41ffdf349baddd88efe919daf29257933d67a29e46",
+    "/news-images/cards/2026/insuperabile-arcade.webp": "a1cf4225a7c56faa3b62492c87cbb7df369b7422199d450ab3db6609d0c83228",
     "/news-images/cards/2026/insuperabile-comic-v1.webp": "0f3aefb19f76dc3d717be40300241638f2e8f350c5eb50f7af58b7c2370faf1d",
     "/news-images/cards/2026/isaiah-pressman-tufa-card-v1.webp": "85a4708c7f477bcb52c7ab5ddcbd83e751bc7e08abed2573f9971f5be23c643b",
     "/news-images/cards/2026/isaiahp-quantum.webp": "97b1bc749c8701c37a33a9207a054a1e2acf84254efad493c9ebac60f1c531e3",
@@ -249,7 +250,7 @@
   },
   "careers": {
     "alexrodrguezr": {
-      "checkedAt": "2026-12-27T18:01:36Z",
+      "checkedAt": "2026-12-30T18:04:16Z",
       "joinedYear": 2026,
       "location": null,
       "medals": {
@@ -2928,6 +2929,21 @@
         }
       ],
       "tier": "Master"
+    },
+    "insuperabile": {
+      "checkedAt": "2026-12-30T18:04:13Z",
+      "joinedYear": 2023,
+      "location": null,
+      "medals": {
+        "bronze": 5,
+        "gold": 0,
+        "silver": 5
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/insuperabile",
+      "rank": null,
+      "rows": [],
+      "tier": "Expert"
     },
     "isaiahp": {
       "checkedAt": "2026-12-24T18:07:45Z",
@@ -13235,9 +13251,15 @@
     },
     {
       "aliases": [],
-      "briefing": "The Generalist Gaming board lists alexrodrguezr alone on this entry on 26 and 27 December 2026.",
+      "briefing": "The Generalist Gaming board lists alexrodrguezr alone on this entry on 26, 27, 29 and 30 December 2026.",
       "competition": "generalist-gaming-agent",
       "facts": [
+        {
+          "checkedAt": "2026-12-30T18:00:07Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Alex Air lists only alexrodrguezr on 27, 29 and 30 December 2026."
+        },
         {
           "checkedAt": "2026-12-27T18:00:06Z",
           "sourceTitle": "Generalist Gaming public board and rosters",
@@ -13295,9 +13317,30 @@
       ],
       "name": "Jacob Rudolph",
       "teamId": "17136396"
+    },
+    {
+      "aliases": [],
+      "briefing": "The Generalist Gaming board lists insuperabile alone on this entry on 27, 29 and 30 December 2026.",
+      "competition": "generalist-gaming-agent",
+      "facts": [
+        {
+          "checkedAt": "2026-12-30T18:00:07Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for insuperabilehart lists only insuperabile on 27, 29 and 30 December 2026."
+        }
+      ],
+      "firstObservedAt": "2026-12-27T13:00:04Z",
+      "id": "generalist-gaming-agent-17430129",
+      "lastObservedAt": "2026-12-30T18:00:07Z",
+      "members": [
+        "insuperabile"
+      ],
+      "name": "insuperabilehart",
+      "teamId": "17430129"
     }
   ],
-  "fingerprint": "db6a4514bac6fa99964ec543b4f51b9e360654153ba9be107304d0890840cfe8",
+  "fingerprint": "46601162975c002452cb72416d206ef9227af7b5487d58ee9644ad07d3562a18",
   "people": [
     {
       "accounts": [
@@ -16331,13 +16374,19 @@
           "url": "https://www.kaggle.com/insuperabile"
         }
       ],
-      "briefing": "insuperabilehart appears on the dated insuperabilehart ARC-3 roster.",
+      "briefing": "Kaggle account insuperabile, user 13311180. Match the HART sculpture across ARC and Generalist Gaming. See the October ARC-AGI-2 climb and the returning solo entry.",
       "facts": [
         {
           "checkedAt": "2026-11-06T03:43:08.062553+00:00",
           "sourceTitle": "Kaggle profile",
           "sourceUrl": "https://www.kaggle.com/insuperabile",
           "text": "Profile displays insuperabilehart. Avatar: Outdoor photograph of a monumental black block-letter HART sculpture."
+        },
+        {
+          "checkedAt": "2026-12-30T18:00:07Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for insuperabilehart lists only insuperabile on 27, 29 and 30 December 2026."
         }
       ],
       "hallOfFame": [],
@@ -16353,6 +16402,18 @@
           "sourceTitle": "Public board cached 3 November 2026",
           "sourceUrl": "https://arc.markbarney.net/api/kaggle/arc-prize-2026-arc-agi-3/board",
           "teamId": "15775532",
+          "teamName": "insuperabilehart"
+        },
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-12-27T13:00:04Z",
+          "lastObservedAt": "2026-12-30T18:00:07Z",
+          "memberHandle": "insuperabile",
+          "season": "2026",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17430129",
           "teamName": "insuperabilehart"
         }
       ],
@@ -22778,6 +22839,12 @@
       "briefing": "Kaggle user 36032709. Use the public avatar for this arcade appearance. It does not establish the player’s present appearance.",
       "facts": [
         {
+          "checkedAt": "2026-12-30T18:00:07Z",
+          "sourceTitle": "Generalist Gaming public board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The Generalist Gaming public roster for Alex Air lists only alexrodrguezr on 27, 29 and 30 December 2026."
+        },
+        {
           "checkedAt": "2026-12-27T18:00:06Z",
           "sourceTitle": "Generalist Gaming public board and rosters",
           "sourceUrl": "https://garc.logarb.com/api/v1/board",
@@ -22791,7 +22858,7 @@
           "competition": "generalist-gaming-agent",
           "competitionId": "generalist-gaming-agent",
           "firstObservedAt": "2026-12-26T23:00:05Z",
-          "lastObservedAt": "2026-12-27T18:00:06Z",
+          "lastObservedAt": "2026-12-30T18:00:07Z",
           "memberHandle": "alexrodrguezr",
           "season": "2026",
           "sourceTitle": "Generalist Gaming public board and rosters",
@@ -26790,7 +26857,8 @@
         "artNotes": [
           "Approval and scene conditions: wiki/artwork/insuperabile-comic-v1.md"
         ],
-        "description": "insuperabilehart appears on the dated insuperabilehart ARC-3 roster.",
+        "biography": "The black HART sculpture on the Kaggle profile walks on metal legs in the arcade. The same handle competed in both ARC Prize tracks for puzzles and games.",
+        "description": "Kaggle account insuperabile, user 13311180. Match the HART sculpture across ARC and Generalist Gaming. See the October ARC-AGI-2 climb and the returning solo entry.",
         "entries": [],
         "id": "person-insuperabile-arc-3-2026",
         "issuedAt": "2026-11-06T03:43:35+00:00",
@@ -28773,7 +28841,7 @@
           "Approval and scene conditions: wiki/artwork/asset-d303365c4fba5c76cf72.md"
         ],
         "biography": "Alex Air entered Generalist Gaming Agent with a single account, alexrodrguezr.",
-        "description": "The Generalist Gaming board lists alexrodrguezr alone on this entry on 26 and 27 December 2026.",
+        "description": "The Generalist Gaming board lists alexrodrguezr alone on this entry on 26, 27, 29 and 30 December 2026.",
         "entries": [
           {
             "competition": "generalist-gaming-agent",
@@ -28889,6 +28957,57 @@
         "name": "Jacob Rudolph",
         "season": "2026",
         "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "insuperabilehart drives the HART walker",
+          "artworkId": "asset-a1cf4225a7c56faa3b62",
+          "commissionedAt": "2026-12-30T18:04:46+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/insuperabile-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-a1cf4225a7c56faa3b62.md"
+        ],
+        "biography": "The black HART sculpture on the Kaggle profile walks on metal legs in the arcade. The same handle competed in both ARC Prize tracks for puzzles and games.",
+        "description": "Kaggle account insuperabile, user 13311180. Match the HART sculpture across ARC and Generalist Gaming. See the October ARC-AGI-2 climb and the returning solo entry.",
+        "entries": [],
+        "id": "person-insuperabile-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-30T18:04:14+00:00",
+        "kind": "person",
+        "name": "insuperabilehart",
+        "personId": "insuperabile",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "insuperabilehart drives the HART walker",
+          "artworkId": "asset-a1cf4225a7c56faa3b62",
+          "commissionedAt": "2026-12-30T18:04:47+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/insuperabile-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-a1cf4225a7c56faa3b62.md"
+        ],
+        "biography": "insuperabilehart entered Generalist Gaming Agent with a single account, insuperabile.",
+        "description": "The Generalist Gaming board lists insuperabile alone on this entry on 27, 29 and 30 December 2026.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17430129"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17430129-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-30T18:04:15+00:00",
+        "kind": "team",
+        "name": "insuperabilehart",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",
