@@ -46,9 +46,11 @@
     "/news-images/cards/2026/cranberry128-comic-v1.webp": "23e274cef81e7d9dafe1e6b0138824b44b067347a48598288ed78110bf2d1fe2",
     "/news-images/cards/2026/dabblingfrancis-arcade-portrait.webp": "3874272ba68ee7bc3cc0c21d62eed04b2ea59e6d29965f879d8d61f95de3510b",
     "/news-images/cards/2026/dabblingfrancis-arcade.webp": "620f23574c59189932ca8065210112af9f7d4d0f4c5861af4a479f6a71ba0c31",
+    "/news-images/cards/2026/daniel-franzen-arcade.webp": "d55cfe966b3b34ef65152cf1a82635bbb408e74def2ebd89aa87e19e1d5d3bc7",
     "/news-images/cards/2026/daniel-franzen-career-robot-gear.webp": "4b9e5cea9e52a395f76c03602aae720d932eea1decea88a3842d442b5277d57c",
     "/news-images/cards/2026/daniel-franzen-career-visor.webp": "19f66beea25be7222e008c546ceb9b754da71e082b3dee5f93f218a0e41256ea",
     "/news-images/cards/2026/daniel-franzen-duck-solo-v1.png": "d357afec2acc70794bf17154be42bbeca9e7b96b09fd740c9d72c9b4436b6b28",
+    "/news-images/cards/2026/daniel-franzen-four-medals.webp": "6ef52b0e321d84938119e2c66e741fdd83f024c37e339c187e59686554d488e4",
     "/news-images/cards/2026/david-hartmann-fox-solo-v1.png": "57c045852053853b659434f7fcf9623f1d7a3eae88dfbb89bf20362c6f5f290e",
     "/news-images/cards/2026/dawid-kopiczko-goose-v1.webp": "5c622a8cca8abad605615afdb0e40088a7e1f33a4797507efad15ac1dbdd946a",
     "/news-images/cards/2026/dipam-chakraborty-comic-v1.webp": "50ee5c2bf003ef41e69d60536957d0adebb0819c1c6b8d538c943cadd89499d4",
@@ -982,21 +984,17 @@
       "tier": null
     },
     "daniel-franzen": {
-      "checkedAt": "2026-10-30T11:39:34Z",
+      "checkedAt": "2026-12-31T18:03:20Z",
       "joinedYear": 2018,
       "location": "Mainz, Rhineland-Palatinate, Germany",
       "medals": {
         "bronze": 0,
-        "gold": 2,
-        "silver": 0
+        "gold": 3,
+        "silver": 1
       },
       "organisation": "University of Mainz",
       "profileUrl": "https://www.kaggle.com/dfranzen",
-      "rank": {
-        "best": 77,
-        "current": 246,
-        "outOf": 225021
-      },
+      "rank": null,
       "rows": [
         {
           "competition": "ARC Prize 2024",
@@ -1044,7 +1042,7 @@
           "year": null
         }
       ],
-      "tier": "Expert"
+      "tier": "Master"
     },
     "darragh-hanley": {
       "checkedAt": "2026-10-30T12:21:41Z",
@@ -4476,7 +4474,7 @@
       "tier": "Expert"
     },
     "kwa": {
-      "checkedAt": "2026-12-22T18:09:55+00:00",
+      "checkedAt": "2026-12-31T18:03:20Z",
       "joinedYear": 2018,
       "location": "Japan",
       "medals": {
@@ -5125,7 +5123,7 @@
       "tier": null
     },
     "milkcoffee": {
-      "checkedAt": "2026-12-22T18:09:55+00:00",
+      "checkedAt": "2026-12-31T18:03:20Z",
       "joinedYear": 2021,
       "location": "Japan",
       "medals": {
@@ -5391,7 +5389,7 @@
       "tier": null
     },
     "naoism": {
-      "checkedAt": "2026-12-22T18:09:55+00:00",
+      "checkedAt": "2026-12-31T18:03:20Z",
       "joinedYear": 2018,
       "location": "Japan",
       "medals": {
@@ -12941,9 +12939,15 @@
       "aliases": [
         "Naoism"
       ],
-      "briefing": "Entry 17523007 carried the name Naoism with one account on 7 December and all three accounts by 10 December. The same trio appears as Preferred Gaming Agent on 22 December.",
+      "briefing": "Naoism appeared alone on 7 December. By 10 December kwa and milkcoffee were on the entry too. The three Preferred ARC teammates raced as Preferred Gaming Agent on 22 and 31 December.",
       "competition": "generalist-gaming-agent",
       "facts": [
+        {
+          "checkedAt": "2026-12-31T18:00:06Z",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The December 22, 30 and 31 Generalist Gaming boards list ikaroskaggle, milkcoffeen and naoism together for Preferred Gaming Agent and dfranzen alone for Daniel Franzen."
+        },
         {
           "checkedAt": "2026-12-22T18:14:31+00:00",
           "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
@@ -12953,7 +12957,7 @@
       ],
       "firstObservedAt": "2026-12-07T17:30:07Z",
       "id": "generalist-gaming-agent-17523007",
-      "lastObservedAt": "2026-12-22T18:00:06Z",
+      "lastObservedAt": "2026-12-31T18:00:06Z",
       "members": [
         "ikaroskaggle",
         "milkcoffeen",
@@ -13338,9 +13342,30 @@
       ],
       "name": "insuperabilehart",
       "teamId": "17430129"
+    },
+    {
+      "aliases": [],
+      "briefing": "Daniel Franzen enters Generalist Gaming Agent as dfranzen. Compare the late November public high score with the December challenge from Preferred Gaming Agent.",
+      "competition": "generalist-gaming-agent",
+      "facts": [
+        {
+          "checkedAt": "2026-12-31T18:00:06Z",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The December 22, 30 and 31 Generalist Gaming boards list ikaroskaggle, milkcoffeen and naoism together for Preferred Gaming Agent and dfranzen alone for Daniel Franzen."
+        }
+      ],
+      "firstObservedAt": "2026-11-28T21:30:06Z",
+      "id": "generalist-gaming-agent-17457080",
+      "lastObservedAt": "2026-12-31T18:00:06Z",
+      "members": [
+        "dfranzen"
+      ],
+      "name": "Daniel Franzen",
+      "teamId": "17457080"
     }
   ],
-  "fingerprint": "46601162975c002452cb72416d206ef9227af7b5487d58ee9644ad07d3562a18",
+  "fingerprint": "57dd37f091dd38c79209e8d44800c66837cd1445b0671a37a9e0673eb8fe61e2",
   "people": [
     {
       "accounts": [
@@ -14335,7 +14360,7 @@
           "url": "https://www.kaggle.com/dfranzen"
         }
       ],
-      "briefing": "Two Kaggle competition golds with the ARChitects. Franzen topped the ARC Prize 2024 high-score competition, returned as runner-up in 2025 and took the ARC-AGI-3 Milestone 2 open-source prize in 2026.",
+      "briefing": "Daniel Franzen of the ARChitects. Use the human grid visor character for Generalist Gaming and keep the historical ARC duck. Check the competition panel for current medals.",
       "facts": [
         {
           "checkedAt": "2026-10-09T21:30:00Z",
@@ -14426,6 +14451,12 @@
           "sourceTitle": "ARChitects 2024 (Franzen, Disselhoff, Hartmann) — archived Hall of Fame card",
           "sourceUrl": "https://arc.markbarney.net/hall-of-fame#contributor-6",
           "text": "ARC-Explainer’s Hall of Fame records: 1st Place ARC Prize 2024 (53.5%)"
+        },
+        {
+          "checkedAt": "2026-12-31T18:00:06Z",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The December 22, 30 and 31 Generalist Gaming boards list ikaroskaggle, milkcoffeen and naoism together for Preferred Gaming Agent and dfranzen alone for Daniel Franzen."
         }
       ],
       "hallOfFame": [
@@ -14489,6 +14520,18 @@
           "sourceUrl": "https://arc.markbarney.net/api/kaggle/arc-prize-2026-arc-agi-3/board",
           "teamId": "16032816",
           "teamName": "The ARChitects"
+        },
+        {
+          "competition": "generalist-gaming-agent",
+          "competitionId": "generalist-gaming-agent",
+          "firstObservedAt": "2026-11-28T21:30:06Z",
+          "lastObservedAt": "2026-12-31T18:00:06Z",
+          "memberHandle": "dfranzen",
+          "season": "2026",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "teamId": "17457080",
+          "teamName": "Daniel Franzen"
         }
       ],
       "name": "Daniel Franzen",
@@ -22378,6 +22421,12 @@
           "text": "The same Generalist Gaming Agent entry was listed under Naoism on 7 December with one account, and under Preferred Gaming Agent on 22 December with three."
         },
         {
+          "checkedAt": "2026-12-31T18:00:06Z",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The December 22, 30 and 31 Generalist Gaming boards list ikaroskaggle, milkcoffeen and naoism together for Preferred Gaming Agent and dfranzen alone for Daniel Franzen."
+        },
+        {
           "checkedAt": "2026-12-22T18:14:31+00:00",
           "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
           "sourceUrl": "https://garc.logarb.com/api/v1/board",
@@ -22391,7 +22440,7 @@
           "competition": "generalist-gaming-agent",
           "competitionId": "generalist-gaming-agent",
           "firstObservedAt": "2026-12-07T17:30:07Z",
-          "lastObservedAt": "2026-12-22T18:00:06Z",
+          "lastObservedAt": "2026-12-31T18:00:06Z",
           "memberHandle": "naoism",
           "season": "2026",
           "sourceTitle": "Generalist Gaming Agent roster",
@@ -22679,6 +22728,12 @@
       "briefing": "ikaroskaggle on Kaggle. kwa raced for Preferred ARC in the 2026 ARC Prize and shares the controls with milkcoffee and Naoism on Preferred Gaming Agent.",
       "facts": [
         {
+          "checkedAt": "2026-12-31T18:00:06Z",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The December 22, 30 and 31 Generalist Gaming boards list ikaroskaggle, milkcoffeen and naoism together for Preferred Gaming Agent and dfranzen alone for Daniel Franzen."
+        },
+        {
           "checkedAt": "2026-12-22T18:14:31+00:00",
           "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
           "sourceUrl": "https://garc.logarb.com/api/v1/board",
@@ -22692,7 +22747,7 @@
           "competition": "generalist-gaming-agent",
           "competitionId": "generalist-gaming-agent",
           "firstObservedAt": "2026-12-10T18:00:05Z",
-          "lastObservedAt": "2026-12-22T18:00:06Z",
+          "lastObservedAt": "2026-12-31T18:00:06Z",
           "memberHandle": "ikaroskaggle",
           "season": "2026",
           "sourceTitle": "Generalist Gaming Agent roster",
@@ -22725,6 +22780,12 @@
       "briefing": "milkcoffeen on Kaggle. milkcoffee raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and Naoism on Preferred Gaming Agent.",
       "facts": [
         {
+          "checkedAt": "2026-12-31T18:00:06Z",
+          "sourceTitle": "Published Generalist Gaming board and rosters",
+          "sourceUrl": "https://garc.logarb.com/api/v1/board",
+          "text": "The December 22, 30 and 31 Generalist Gaming boards list ikaroskaggle, milkcoffeen and naoism together for Preferred Gaming Agent and dfranzen alone for Daniel Franzen."
+        },
+        {
           "checkedAt": "2026-12-22T18:14:31+00:00",
           "sourceTitle": "Autoresearch Arena Generalist Gaming Agent board",
           "sourceUrl": "https://garc.logarb.com/api/v1/board",
@@ -22738,7 +22799,7 @@
           "competition": "generalist-gaming-agent",
           "competitionId": "generalist-gaming-agent",
           "firstObservedAt": "2026-12-10T18:00:05Z",
-          "lastObservedAt": "2026-12-22T18:00:06Z",
+          "lastObservedAt": "2026-12-31T18:00:06Z",
           "memberHandle": "milkcoffeen",
           "season": "2026",
           "sourceTitle": "Generalist Gaming Agent roster",
@@ -23177,8 +23238,8 @@
           "Editor-approved solo adaptation of the established duck avatar from the 2026 ARChitects scene; not a human likeness.",
           "Keep the historical team card separate. Rejected generated human portraits must not be used as this person’s character reference."
         ],
-        "biography": "Mainz symmetry researcher and two-time Kaggle gold medalist. With the ARChitects he took the ARC Prize 2024 high-score title and finished second in 2025. His agent built on Tufa Labs’ Duck harness won the ARC-AGI-3 Milestone 2 prize.",
-        "description": "Two Kaggle competition golds with the ARChitects. Franzen topped the ARC Prize 2024 high-score competition, returned as runner-up in 2025 and took the ARC-AGI-3 Milestone 2 open-source prize in 2026.",
+        "biography": "The Mainz researcher took the ARC Prize high score with the ARChitects in 2024 and finished second in 2025. Now he plays the arcade as dfranzen.",
+        "description": "Daniel Franzen of the ARChitects. Use the human grid visor character for Generalist Gaming and keep the historical ARC duck. Check the competition panel for current medals.",
         "entries": [],
         "id": "person-daniel-franzen-2026",
         "issuedAt": "2026-10-30T00:23:50.049Z",
@@ -27931,25 +27992,25 @@
       },
       {
         "art": {
-          "alt": "Daniel Franzen with two Kaggle gold medals, a grid eyepiece and a harness-mounted graphics card",
-          "artworkId": "asset-19f66beea25be7222e00",
-          "commissionedAt": "2026-11-28T01:50:24+00:00",
+          "alt": "Daniel Franzen with his grid eyepiece, three Kaggle golds and a silver",
+          "artworkId": "asset-6ef52b0e321d84938119",
+          "commissionedAt": "2026-12-31T18:09:57+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
-          "src": "/news-images/cards/2026/daniel-franzen-career-visor.webp"
+          "src": "/news-images/cards/2026/daniel-franzen-four-medals.webp"
         },
         "artFallback": "none",
         "artNotes": [
-          "Approval and scene conditions: wiki/artwork/asset-19f66beea25be7222e00.md"
+          "Approval and scene conditions: wiki/artwork/asset-6ef52b0e321d84938119.md"
         ],
         "backArt": {
-          "alt": "Daniel Franzen with two Kaggle golds and GPU gear, working on his arcade robot",
-          "artworkId": "asset-4b9e5cea9e52a395f76c",
-          "commissionedAt": "2026-11-28T01:50:24+00:00",
+          "alt": "Daniel Franzen adjusts his arcade robot",
+          "artworkId": "asset-d55cfe966b3b34ef6515",
+          "commissionedAt": "2026-12-31T18:09:57+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
-          "src": "/news-images/cards/2026/daniel-franzen-career-robot-gear.webp"
+          "src": "/news-images/cards/2026/daniel-franzen-arcade.webp"
         },
-        "biography": "Mainz symmetry researcher and two-time Kaggle gold medalist. With the ARChitects he took the ARC Prize 2024 high-score title and finished second in 2025. His agent built on Tufa Labs’ Duck harness won the ARC-AGI-3 Milestone 2 prize.",
-        "description": "Two Kaggle competition golds with the ARChitects. Franzen topped the ARC Prize 2024 high-score competition, returned as runner-up in 2025 and took the ARC-AGI-3 Milestone 2 open-source prize in 2026.",
+        "biography": "The Mainz researcher took the ARC Prize high score with the ARChitects in 2024 and finished second in 2025. Now he plays the arcade as dfranzen.",
+        "description": "Daniel Franzen of the ARChitects. Use the human grid visor character for Generalist Gaming and keep the historical ARC duck. Check the competition panel for current medals.",
         "entries": [
           {
             "competition": "arc-3",
@@ -28067,7 +28128,7 @@
           "Approval and scene conditions: wiki/artwork/asset-0e58e5bf44dea27b5cea.md"
         ],
         "biography": "Three Preferred ARC teammates take on unfamiliar games together. Naoism, kwa and milkcoffee race under the name Preferred Gaming Agent.",
-        "description": "Entry 17523007 carried the name Naoism with one account on 7 December and all three accounts by 10 December. The same trio appears as Preferred Gaming Agent on 22 December.",
+        "description": "Naoism appeared alone on 7 December. By 10 December kwa and milkcoffee were on the entry too. The three Preferred ARC teammates raced as Preferred Gaming Agent on 22 and 31 December.",
         "entries": [
           {
             "competition": "generalist-gaming-agent",
@@ -28457,7 +28518,7 @@
         "art": {
           "alt": "kwa at the arcade controls",
           "artworkId": "asset-6ecbab4db44bbe65af47",
-          "commissionedAt": "2026-12-22T18:10:38+00:00",
+          "commissionedAt": "2026-12-31T18:06:25+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
           "src": "/news-images/cards/2026/kwa-arcade.webp"
         },
@@ -28469,7 +28530,7 @@
         "description": "ikaroskaggle on Kaggle. kwa raced for Preferred ARC in the 2026 ARC Prize and shares the controls with milkcoffee and Naoism on Preferred Gaming Agent.",
         "entries": [],
         "id": "person-kwa-generalist-gaming-agent-2026",
-        "issuedAt": "2026-12-22T18:10:37+00:00",
+        "issuedAt": "2026-12-31T18:06:25+00:00",
         "kind": "person",
         "name": "kwa",
         "personId": "kwa",
@@ -28480,7 +28541,7 @@
         "art": {
           "alt": "milkcoffee at the arcade controls",
           "artworkId": "asset-f372448a2f3f8f947833",
-          "commissionedAt": "2026-12-22T18:10:41+00:00",
+          "commissionedAt": "2026-12-31T18:06:26+00:00",
           "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
           "src": "/news-images/cards/2026/milkcoffee-arcade.webp"
         },
@@ -28492,7 +28553,7 @@
         "description": "milkcoffeen on Kaggle. milkcoffee raced for Preferred ARC in the 2026 ARC Prize and shares the controls with kwa and Naoism on Preferred Gaming Agent.",
         "entries": [],
         "id": "person-milkcoffee-generalist-gaming-agent-2026",
-        "issuedAt": "2026-12-22T18:10:41+00:00",
+        "issuedAt": "2026-12-31T18:06:26+00:00",
         "kind": "person",
         "name": "milkcoffee",
         "personId": "milkcoffee",
@@ -29006,6 +29067,57 @@
         "issuedAt": "2026-12-30T18:04:15+00:00",
         "kind": "team",
         "name": "insuperabilehart",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Daniel Franzen adjusts his arcade robot",
+          "artworkId": "asset-d55cfe966b3b34ef6515",
+          "commissionedAt": "2026-12-31T18:06:27+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/daniel-franzen-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-d55cfe966b3b34ef6515.md"
+        ],
+        "biography": "The Mainz researcher took the ARC Prize high score with the ARChitects in 2024 and finished second in 2025. Now he plays the arcade as dfranzen.",
+        "description": "Daniel Franzen of the ARChitects. Use the human grid visor character for Generalist Gaming and keep the historical ARC duck. Check the competition panel for current medals.",
+        "entries": [],
+        "id": "person-daniel-franzen-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-31T18:06:27+00:00",
+        "kind": "person",
+        "name": "Daniel Franzen",
+        "personId": "daniel-franzen",
+        "season": "2026",
+        "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Daniel Franzen adjusts his arcade robot",
+          "artworkId": "asset-d55cfe966b3b34ef6515",
+          "commissionedAt": "2026-12-31T18:06:28+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/daniel-franzen-arcade.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-d55cfe966b3b34ef6515.md"
+        ],
+        "biography": "Daniel Franzen plays the arcade under the same Kaggle handle he used with the ARChitects.",
+        "description": "Daniel Franzen enters Generalist Gaming Agent as dfranzen. Compare the late November public high score with the December challenge from Preferred Gaming Agent.",
+        "entries": [
+          {
+            "competition": "generalist-gaming-agent",
+            "competitionId": "generalist-gaming-agent",
+            "teamId": "17457080"
+          }
+        ],
+        "id": "team-generalist-gaming-agent--17457080-generalist-gaming-agent-2026",
+        "issuedAt": "2026-12-31T18:06:28+00:00",
+        "kind": "team",
+        "name": "Daniel Franzen",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
       }

@@ -1,0 +1,172 @@
+{
+  "commissionedBy": "mark-barney",
+  "competition": "generalist-gaming-agent",
+  "dek": "Daniel Franzen’s high score stood for 33 days. Three Preferred ARC teammates have taken the $16,000 spot in Generalist Gaming.",
+  "editorNote": "Codex GPT 6.3 Astra",
+  "generatedBy": "gpt-6.3-astra",
+  "headline": "Preferred topples Franzen at last",
+  "id": "preferred-ends-franzens-reign",
+  "image": {
+    "alt": "Naoism steadies a brass robot pressing the flipper button. Beside him, kwa grips the rail and milkcoffee punches the air. The plate puts Preferred Gaming Agent first on the public board.",
+    "caption": "A silver ball flies off the flipper and milkcoffee punches the air.",
+    "src": "/news-images/goose-17a4e325408479a8505d.webp"
+  },
+  "personIds": [
+    "naoism",
+    "kwa",
+    "milkcoffee",
+    "daniel-franzen"
+  ],
+  "publishedAt": "2026-12-31T23:00:00Z",
+  "sections": [
+    {
+      "sourceIds": [
+        "naoism",
+        "kwa",
+        "milkcoffee",
+        "board",
+        "current",
+        "history"
+      ],
+      "text": "Naoism lays a hand on the little robot’s head. One brass finger comes down on the red button. Somebody hold on to that coffee cup.\n\nFor the first time this December, Daniel Franzen has to look up to find the high score. And there’s kwa, penguin still afloat in the foam, looking down at him."
+    },
+    {
+      "heading": "The long chase",
+      "sourceIds": [
+        "before",
+        "wednesday",
+        "current",
+        "previous",
+        "board",
+        "arc",
+        "champ",
+        "franzen",
+        "history"
+      ],
+      "text": "Give Preferred Gaming Agent the chase of the month. On 22 December, Naoism, kwa and milkcoffee had just elbowed their way into second. By Wednesday night they’d eaten up more than three quarters of the gap to Franzen.\n\nBy Thursday the board showed one more entry for the trio and two more for Franzen. His best stood still. Theirs went clean over it.\n\nThe trio played the ARC Prize games alongside nistudy for Preferred ARC. In the arcade they’ve just caught a man who took the ARC Prize high score with the ARChitects in 2024."
+    },
+    {
+      "heading": "How the lead changed hands",
+      "sourceIds": [
+        "before",
+        "wednesday",
+        "current",
+        "board"
+      ],
+      "text": "Generalist Gaming Agent · Public board · Higher scores are better.\n\n22 December 2026 · 18:00 UTC\n\nDaniel Franzen · Place #1 · Score 0.588 · Entries 51 · Last submission 19 Dec, 17:15:05 UTC.\n\nPreferred Gaming Agent · Place #2 · Score 0.534 · Entries 35 · Last submission 21 Dec, 22:49:38 UTC.\n\n30 December 2026 · 23:00 UTC\n\nDaniel Franzen · Place #1 · Score 0.588 · Entries 51 · Last submission 19 Dec, 17:15:05 UTC.\n\nPreferred Gaming Agent · Place #2 · Score 0.575 · Entries 41 · Last submission 29 Dec, 13:06:15 UTC.\n\n31 December 2026 · 18:00 UTC\n\nPreferred Gaming Agent · Place #1 · Score 0.598 · Entries 42 · Last submission 30 Dec, 22:09:14 UTC.\n\nDaniel Franzen · Place #2 · Score 0.588 · Entries 53 · Last submission 31 Dec, 00:04:58 UTC."
+    },
+    {
+      "heading": "The price of second",
+      "sourceIds": [
+        "current",
+        "prizes",
+        "games",
+        "career",
+        "franzen",
+        "kwa"
+      ],
+      "text": "A hundredth of a point separates the two machines. The difference between first and second on the prize list is $4,000.\n\nThe private board has the other half of the games and the only key to the till.\n\nFranzen has three Kaggle competition golds. How long will he let that coffee cup sit on top of his machine?"
+    }
+  ],
+  "sources": [
+    {
+      "accessedAt": "2026-12-22T18:00:06Z",
+      "id": "before",
+      "title": "Generalist Gaming public board, 22 December 2026 at 18:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-high-score-2026-12-22T1800Z"
+    },
+    {
+      "accessedAt": "2026-12-30T23:00:06Z",
+      "id": "wednesday",
+      "title": "Generalist Gaming public board, 30 December 2026 at 23:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-high-score-2026-12-30T2300Z"
+    },
+    {
+      "accessedAt": "2026-12-31T18:00:06Z",
+      "id": "current",
+      "title": "Generalist Gaming public board, 31 December 2026 at 18:00 UTC",
+      "url": "https://arc.markbarney.net/news/boards/generalist-gaming-agent-high-score-2026-12-31T1800Z"
+    },
+    {
+      "accessedAt": "2026-12-31T18:00:16Z",
+      "id": "board",
+      "title": "Generalist Gaming standings and high score history",
+      "url": "https://garc.logarb.com/api/v1/board"
+    },
+    {
+      "accessedAt": "2026-12-31T18:05:12Z",
+      "id": "previous",
+      "title": "Preferred sweeps past Majkel, 22 December",
+      "url": "https://arc.markbarney.net/news/preferred-arc-trio-passes-majkel"
+    },
+    {
+      "accessedAt": "2026-12-31T12:57:59Z",
+      "id": "arc",
+      "title": "Preferred ARC in the 2026 games competition",
+      "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard?teamId=16861524"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:27Z",
+      "id": "franzen",
+      "title": "Daniel Franzen on Kaggle",
+      "url": "https://www.kaggle.com/dfranzen"
+    },
+    {
+      "accessedAt": "2026-12-31T18:05:12Z",
+      "id": "champ",
+      "title": "ARC Prize 2024 high scores",
+      "url": "https://arcprize.org/competitions/2024"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:27Z",
+      "id": "naoism",
+      "title": "Naoism on Kaggle",
+      "url": "https://www.kaggle.com/naoism"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:27Z",
+      "id": "kwa",
+      "title": "kwa on Kaggle",
+      "url": "https://www.kaggle.com/ikaroskaggle"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:27Z",
+      "id": "milkcoffee",
+      "title": "milkcoffee on Kaggle",
+      "url": "https://www.kaggle.com/milkcoffeen"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:27Z",
+      "id": "prizes",
+      "title": "Generalist Gaming Agent prizes",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/prizes"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:27Z",
+      "id": "games",
+      "title": "How the arcade scores a game",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/overview/evaluation"
+    },
+    {
+      "accessedAt": "2026-12-31T18:05:12Z",
+      "id": "history",
+      "title": "Franzen takes the lead in November",
+      "url": "https://arc.markbarney.net/news/daniel-franzen-arcade-entrance"
+    },
+    {
+      "accessedAt": "2026-12-31T12:58:51Z",
+      "id": "career",
+      "title": "Competition medals in Meta Kaggle",
+      "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+    }
+  ],
+  "verifiedProseNames": [
+    "Preferred Gaming Agent",
+    "Preferred ARC",
+    "Daniel Franzen",
+    "the ARChitects",
+    "Naoism",
+    "kwa",
+    "milkcoffee"
+  ]
+}

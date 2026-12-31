@@ -1,0 +1,44 @@
+{
+  "id": "generalist-gaming-agent-high-score-2026-12-30T2300Z",
+  "competition": "generalist-gaming-agent",
+  "board": "public",
+  "observedAt": "2026-12-30T23:00:06Z",
+  "savedAt": "2026-12-31T18:07:16Z",
+  "source": "https://garc.logarb.com/api/v1/board",
+  "covers": "Preferred Gaming Agent and Daniel Franzen in Generalist Gaming Agent.",
+  "doesNotCover": "Private standings and awards.",
+  "columns": [
+    "place",
+    "team",
+    "score",
+    "entries",
+    "members",
+    "lastSubmissionUtc"
+  ],
+  "rows": [
+    {
+      "place": 1,
+      "team": "Daniel Franzen",
+      "teamId": "17457080",
+      "score": "0.588",
+      "entries": 51,
+      "members": [
+        "dfranzen"
+      ],
+      "lastSubmissionUtc": "2026-12-19 17:15:05"
+    },
+    {
+      "place": 2,
+      "team": "Preferred Gaming Agent",
+      "teamId": "17523007",
+      "score": "0.575",
+      "entries": 41,
+      "members": [
+        "ikaroskaggle",
+        "milkcoffeen",
+        "naoism"
+      ],
+      "lastSubmissionUtc": "2026-12-29 13:06:15"
+    }
+  ]
+}
