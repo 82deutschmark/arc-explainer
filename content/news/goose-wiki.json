@@ -59,6 +59,7 @@
     "/news-images/cards/2026/elad-sarafian-flame-v1.webp": "d5d7055789e12b8fabdf3844edd75c66509218e453a4f50e1e6bfb5eb06e3c9c",
     "/news-images/cards/2026/eneskulak-comic-v1.webp": "95baebde50614f820ef1801957ffd8fbcd3cb75e511c846c4d920ea2e9c91d54",
     "/news-images/cards/2026/enveda-leaders-widen-at-close-full-bleed.webp": "bb68cc1bae2bbdf74c70eaa1f3e7bde529a1ced47938713894e6aa724a87f895",
+    "/news-images/cards/2026/filtered-detective.webp": "4809de898aad170e1ee1376223f2b758105dd9b68e3fb477be6e52782d692d6e",
     "/news-images/cards/2026/florencia-goose-v1.webp": "f6e8cba1ea091a293c25a6fe4fa3a9d3710dbb2dc20f5599c7f6df04a99cdcb1",
     "/news-images/cards/2026/florian-sestak-grid-dancer.png": "00564f849263bc1c421418e46aa7995b56a55da1696c0cc97ea3848c6c3b95d8",
     "/news-images/cards/2026/fshindo-comic-v1.webp": "663f5753ef8d0272d6af2231b35b214df1ebe64c8ddcded88e53abb76bd94c08",
@@ -136,6 +137,7 @@
     "/news-images/cards/2026/salah-ibrahiemu-arcade-person.webp": "0364a7e2b05ad2cc44a01a328fed9ff9227acfa2b0a2ac0de7fe9abc8cd8aa3f",
     "/news-images/cards/2026/salah-ibrahiemu-arcade.webp": "175352406704b42673a51bd11839575337c0e39d269a5e8ce0b8da1b503ae33f",
     "/news-images/cards/2026/sebastian-brodehl-mouse-v1.webp": "d9478aa5ff1183f5bddc08953e28a13c78d8e2c9aa7292b351ebf5dddb493521",
+    "/news-images/cards/2026/senkin13-detective.webp": "dd4a4084ad91caf74ec5748338f54442b7c352c06aabc30432e92c1950beb9a7",
     "/news-images/cards/2026/sergey-bryansky-comic-v1.webp": "7502767397277919ee41a0f06bfda06d44ae3b5d63a514de5d9162696180cafb",
     "/news-images/cards/2026/shehab-alshehabi-enveda-person.webp": "058f170dd634ff24931884ac378093c7bb60d55b692ed0919658d9dec8c2b239",
     "/news-images/cards/2026/shehab-alshehabi-enveda-team-v2.webp": "a429e6e1faf1257f9e7914be6bbdd8701698f174d4efd254896e43cdd591cda7",
@@ -157,6 +159,8 @@
     "/news-images/cards/2026/xie-zejian-dinosaur-v1.webp": "9965c792a3de8f4153cb9f7ff3887970e5759de86abd58f007680ec678ea3b93",
     "/news-images/cards/2026/xinhao642-comic-v1.webp": "17607e21ad217fec41827463ebb442aea366a73c56b6fbfa493420499e827804",
     "/news-images/cards/2026/xinyuanzhu-comic-v1.webp": "7bc1148cc276fa469ea6c1f0d0ac15596d66204e1ec38b5c9ba79bfa93b44db5",
+    "/news-images/cards/2026/xu-sun-detective.webp": "c8289c34c39191281268e90d1bda110a8faf2ea63879caf6b8e773ae370eef04",
+    "/news-images/cards/2026/xu-sun-trio-detective.webp": "8a4d779a114a475298bf295d20bf194ba2f0e2d402e0a7a30f8372d5d0c9351f",
     "/news-images/cards/2026/xz-cat-portrait-v1.jpg": "1397b8f0db45bed929ec03b25506b6f1b4cd0133326661bef63065ed17011aaa",
     "/news-images/cards/2026/ydi102143-abstract-v1.webp": "add4c03ad3b9d764cf36585d6135e6922a0a3b0f22ba8061602c0b021dce81e2",
     "/news-images/cards/2026/yeyin-zhu-goose-v1.webp": "5f7b8501ec8d78f9786ca2da17204bf3fa36f3e93440ae77acee37a66292266c",
@@ -2117,6 +2121,21 @@
       "rank": null,
       "rows": [],
       "tier": null
+    },
+    "filtered": {
+      "checkedAt": "2027-01-01T18:10:10Z",
+      "joinedYear": 2021,
+      "location": null,
+      "medals": {
+        "bronze": 8,
+        "gold": 3,
+        "silver": 3
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/huanligong",
+      "rank": null,
+      "rows": [],
+      "tier": "Master"
     },
     "florencia-solange": {
       "checkedAt": "2026-10-30T14:09:03Z",
@@ -6064,6 +6083,21 @@
       "rows": [],
       "tier": null
     },
+    "senkin13": {
+      "checkedAt": "2027-01-01T18:10:10Z",
+      "joinedYear": 2016,
+      "location": null,
+      "medals": {
+        "bronze": 11,
+        "gold": 13,
+        "silver": 12
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/senkin13",
+      "rank": null,
+      "rows": [],
+      "tier": "Grandmaster"
+    },
     "son-pham": {
       "checkedAt": "2026-10-30T03:44:27Z",
       "joinedYear": 2026,
@@ -6698,6 +6732,21 @@
       "rank": null,
       "rows": [],
       "tier": "Master"
+    },
+    "xu-sun": {
+      "checkedAt": "2027-01-01T18:10:10Z",
+      "joinedYear": 2022,
+      "location": null,
+      "medals": {
+        "bronze": 1,
+        "gold": 0,
+        "silver": 0
+      },
+      "organisation": null,
+      "profileUrl": "https://www.kaggle.com/xusunupcite",
+      "rank": null,
+      "rows": [],
+      "tier": "Contributor"
     },
     "xz": {
       "checkedAt": "2026-10-30T13:15:19Z",
@@ -13363,9 +13412,32 @@
       ],
       "name": "Daniel Franzen",
       "teamId": "17457080"
+    },
+    {
+      "aliases": [],
+      "briefing": "The 30 December board lists xusunupcite alone under 谁和我一起组队啊. The 31 December roster adds huanligong and senkin13. The 1 January name is 打倒第一名.",
+      "competition": "name-that-llm",
+      "facts": [
+        {
+          "checkedAt": "2027-01-01T18:04:35Z",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "text": "The same entry carried the name 谁和我一起组队啊 on 30 and 31 December and 打倒第一名 on 1 January. Its roster changed from xusunupcite alone to huanligong, senkin13 and xusunupcite between the December readings."
+        }
+      ],
+      "firstObservedAt": "2026-12-29T12:59:56Z",
+      "id": "name-that-llm-17633110",
+      "lastObservedAt": "2027-01-01T18:04:35Z",
+      "members": [
+        "huanligong",
+        "senkin13",
+        "xusunupcite"
+      ],
+      "name": "打倒第一名",
+      "teamId": "17633110"
     }
   ],
-  "fingerprint": "57dd37f091dd38c79209e8d44800c66837cd1445b0671a37a9e0673eb8fe61e2",
+  "fingerprint": "f7efb29609590f6facf9839eeb1f3e40d3868374ffffef15f2fb6912bdedb745",
   "people": [
     {
       "accounts": [
@@ -23043,6 +23115,128 @@
         }
       ],
       "name": "Yinqi Sun"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2027-01-01T13:04:07Z",
+          "handle": "huanligong",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/huanligong",
+          "url": "https://www.kaggle.com/huanligong"
+        }
+      ],
+      "briefing": "Kaggle user 7466353. Filtered competes as huanligong. The black diagonal stripes on the detective’s coat come from the Kaggle avatar.",
+      "facts": [
+        {
+          "checkedAt": "2027-01-01T18:04:35Z",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "text": "The same entry carried the name 谁和我一起组队啊 on 30 and 31 December and 打倒第一名 on 1 January. Its roster changed from xusunupcite alone to huanligong, senkin13 and xusunupcite between the December readings."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "filtered",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-31T13:00:00Z",
+          "lastObservedAt": "2027-01-01T18:04:35Z",
+          "memberHandle": "huanligong",
+          "season": "2026",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "teamId": "17633110",
+          "teamName": "打倒第一名"
+        }
+      ],
+      "name": "Filtered"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2027-01-01T13:04:07Z",
+          "handle": "senkin13",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/senkin13",
+          "url": "https://www.kaggle.com/senkin13"
+        },
+        {
+          "checkedAt": "2027-01-01T13:04:07Z",
+          "handle": "senkin13",
+          "platform": "x",
+          "sourceTitle": "Kaggle profile creator link",
+          "sourceUrl": "https://www.kaggle.com/senkin13",
+          "url": "https://x.com/senkin13"
+        }
+      ],
+      "briefing": "Kaggle user 715257. A Kaggle competitor since 2016, senkin13 joined Filtered and XU SUN in the hunt for the authors of anonymous passages.",
+      "facts": [
+        {
+          "checkedAt": "2027-01-01T18:04:35Z",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "text": "The same entry carried the name 谁和我一起组队啊 on 30 and 31 December and 打倒第一名 on 1 January. Its roster changed from xusunupcite alone to huanligong, senkin13 and xusunupcite between the December readings."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "senkin13",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-31T13:00:00Z",
+          "lastObservedAt": "2027-01-01T18:04:35Z",
+          "memberHandle": "senkin13",
+          "season": "2026",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "teamId": "17633110",
+          "teamName": "打倒第一名"
+        }
+      ],
+      "name": "senkin13"
+    },
+    {
+      "accounts": [
+        {
+          "checkedAt": "2027-01-01T13:04:07Z",
+          "handle": "xusunupcite",
+          "platform": "kaggle",
+          "sourceTitle": "Kaggle profile",
+          "sourceUrl": "https://www.kaggle.com/xusunupcite",
+          "url": "https://www.kaggle.com/xusunupcite"
+        }
+      ],
+      "briefing": "Kaggle user 12572495. XU SUN used a team name to ask for partners in Name That LLM. Filtered and senkin13 joined the line-up.",
+      "facts": [
+        {
+          "checkedAt": "2027-01-01T18:04:35Z",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "text": "The same entry carried the name 谁和我一起组队啊 on 30 and 31 December and 打倒第一名 on 1 January. Its roster changed from xusunupcite alone to huanligong, senkin13 and xusunupcite between the December readings."
+        }
+      ],
+      "hallOfFame": [],
+      "id": "xu-sun",
+      "memberships": [
+        {
+          "competition": "name-that-llm",
+          "competitionId": "name-that-llm",
+          "firstObservedAt": "2026-12-29T12:59:56Z",
+          "lastObservedAt": "2027-01-01T18:04:35Z",
+          "memberHandle": "xusunupcite",
+          "season": "2026",
+          "sourceTitle": "Name That LLM public team sheet",
+          "sourceUrl": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110",
+          "teamId": "17633110",
+          "teamName": "打倒第一名"
+        }
+      ],
+      "name": "XU SUN"
     }
   ],
   "registry": {
@@ -29120,6 +29314,103 @@
         "name": "Daniel Franzen",
         "season": "2026",
         "setId": "generalist-gaming-agent-2026"
+      },
+      {
+        "art": {
+          "alt": "Filtered in Name That LLM",
+          "artworkId": "asset-4809de898aad170e1ee1",
+          "commissionedAt": "2027-01-01T18:10:35+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/filtered-detective.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-4809de898aad170e1ee1.md"
+        ],
+        "biography": "Filtered competes as huanligong. The black diagonal stripes on the detective’s coat come from the Kaggle avatar.",
+        "description": "Kaggle user 7466353. Filtered competes as huanligong. The black diagonal stripes on the detective’s coat come from the Kaggle avatar.",
+        "entries": [],
+        "id": "person-filtered-name-that-llm-2026",
+        "issuedAt": "2027-01-01T18:10:11+00:00",
+        "kind": "person",
+        "name": "Filtered",
+        "personId": "filtered",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "senkin13 in Name That LLM",
+          "artworkId": "asset-dd4a4084ad91caf74ec5",
+          "commissionedAt": "2027-01-01T18:10:37+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/senkin13-detective.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-dd4a4084ad91caf74ec5.md"
+        ],
+        "biography": "A Kaggle competitor since 2016, senkin13 joined Filtered and XU SUN in the hunt for the authors of anonymous passages.",
+        "description": "Kaggle user 715257. A Kaggle competitor since 2016, senkin13 joined Filtered and XU SUN in the hunt for the authors of anonymous passages.",
+        "entries": [],
+        "id": "person-senkin13-name-that-llm-2026",
+        "issuedAt": "2027-01-01T18:10:12+00:00",
+        "kind": "person",
+        "name": "senkin13",
+        "personId": "senkin13",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "XU SUN in Name That LLM",
+          "artworkId": "asset-c8289c34c39191281268",
+          "commissionedAt": "2027-01-01T18:10:33+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/xu-sun-detective.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-c8289c34c39191281268.md"
+        ],
+        "biography": "XU SUN used a team name to ask for partners in Name That LLM. Filtered and senkin13 joined the line-up.",
+        "description": "Kaggle user 12572495. XU SUN used a team name to ask for partners in Name That LLM. Filtered and senkin13 joined the line-up.",
+        "entries": [],
+        "id": "person-xu-sun-name-that-llm-2026",
+        "issuedAt": "2027-01-01T18:10:11+00:00",
+        "kind": "person",
+        "name": "XU SUN",
+        "personId": "xu-sun",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
+      },
+      {
+        "art": {
+          "alt": "The three detectives examine the case",
+          "artworkId": "asset-8a4d779a114a475298bf",
+          "commissionedAt": "2027-01-01T18:10:40+00:00",
+          "credit": "Reviewed illustration; provenance in The Loose Goose wiki",
+          "src": "/news-images/cards/2026/xu-sun-trio-detective.webp"
+        },
+        "artFallback": "none",
+        "artNotes": [
+          "Approval and scene conditions: wiki/artwork/asset-8a4d779a114a475298bf.md"
+        ],
+        "biography": "XU SUN, Filtered and senkin13 changed the billing from a call for partners to a challenge to the leader.",
+        "description": "The 30 December board lists xusunupcite alone under 谁和我一起组队啊. The 31 December roster adds huanligong and senkin13. The 1 January name is 打倒第一名.",
+        "entries": [
+          {
+            "competition": "name-that-llm",
+            "competitionId": "name-that-llm",
+            "teamId": "17633110"
+          }
+        ],
+        "id": "team-name-that-llm--17633110-name-that-llm-2026",
+        "issuedAt": "2027-01-01T18:10:13+00:00",
+        "kind": "team",
+        "name": "打倒第一名",
+        "season": "2026",
+        "setId": "name-that-llm-2026"
       }
     ],
     "commissionedAt": "2026-10-30T00:23:50.049Z",

@@ -1,0 +1,209 @@
+{
+  "package": {
+    "artworkRecords": [
+      "artwork/asset-fd50e64db8102cac2fff"
+    ],
+    "assets": [
+      {
+        "sha256": "fd50e64db8102cac2fffed330ad9bc7db05e9f352b1c70c1dcbdd579df4ffac9",
+        "source": "client/public/news-images/xu-sun-trio-passes-ser-nicshant.webp",
+        "target": "client/public/news-images/goose-fd50e64db8102cac2fff.webp"
+      }
+    ],
+    "canonicalUrl": "https://arc.markbarney.net/news/xu-sun-trio-passes-ser-nicshant",
+    "dispatch": {
+      "commissionedBy": "mark-barney",
+      "competition": "name-that-llm",
+      "dek": "The new trio stormed into ninth in Name That LLM and knocked Ser Nicshant out of the $5,000 places.",
+      "editorNote": "Codex GPT 6.3 Astra",
+      "generatedBy": "gpt-6.3-astra",
+      "headline": "XU SUN lands two partners and calls out the leader",
+      "id": "xu-sun-trio-passes-ser-nicshant",
+      "image": {
+        "alt": "XU SUN pins a sealed envelope to a board. Filtered, a grey goose in a striped coat, raises a lens. Behind them senkin13 trains a telescope on the dunes. The team plate shows ninth.",
+        "caption": "Down comes the appeal for partners. Up goes the challenge to the leader.",
+        "src": "/news-images/goose-fd50e64db8102cac2fff.webp"
+      },
+      "personIds": [
+        "xu-sun",
+        "filtered",
+        "senkin13"
+      ],
+      "publishedAt": "2027-01-01T23:08:15Z",
+      "sections": [
+        {
+          "sourceIds": [
+            "board",
+            "entry",
+            "xu-sun"
+          ],
+          "text": "XU SUN pinned a want ad to the Name That LLM scoreboard. Right where the team name goes.\n\n谁和我一起组队啊. In English, who wants to team up with me?\n\nWhat a spot to advertise. In a day XU SUN had rocketed from 1,680th to the brink of the prize places with one name on the team sheet."
+        },
+        {
+          "heading": "The ad stayed up",
+          "sourceIds": [
+            "entry",
+            "board",
+            "career",
+            "xu-sun",
+            "filtered",
+            "senkin13"
+          ],
+          "text": "Come New Year’s Eve, the ad had company. There on the team sheet were Master Filtered and Grandmaster senkin13.\n\nBetween them they own sixteen competition golds. XU SUN has a single bronze.\n\nGive the bronze medallist the biggest hand. The entry was already fourteenth when the reinforcements arrived. That’s the best recruiting pitch in the field.\n\nOn New Year’s Day the trio tore down the ad. The new name, 打倒第一名, means Take Down Number One."
+        },
+        {
+          "heading": "The chase for the last cheque",
+          "sourceIds": [
+            "board",
+            "entry",
+            "cut"
+          ],
+          "text": "Name That LLM · Public board · Higher scores are better.\n\n29 December 2026 · 12:59 UTC\n\nXU SUN · Place #1,680 · Score 0.777 · Entries 19.\n\n30 December 2026 · 13:00 UTC\n\nXU SUN · Place #14 · Score 0.849 · Entries 26.\n\n31 December 2026 · 13:00 UTC\n\nYK · Place #9 · Score 0.857 · Entries 229.\n\nSer Nicshant · Place #10 · Score 0.854 · Entries 336.\n\nXU SUN, Filtered and senkin13 · Place #14 · Score 0.849 · Entries 135.\n\n1 January 2027 · 13:05 UTC\n\n打倒第一名 · Place #9 · Score 0.860 · Entries 144.\n\nYK · Place #10 · Score 0.857 · Entries 233.\n\nSer Nicshant · Place #11 · Score 0.854 · Entries 339.\n\n1 January 2027 · 18:04 UTC\n\n打倒第一名 · Place #9 · Score 0.860 · Entries 144.\n\nYK · Place #10 · Score 0.857 · Entries 234.\n\nSer Nicshant · Place #13 · Score 0.854 · Entries 340.\n\n1 January 2027 · 23:01 UTC\n\n打倒第一名 · Place #9 · Score 0.860 · Entries 146.\n\nYK · Place #10 · Score 0.857 · Entries 236.\n\nSer Nicshant · Place #12 · Score 0.854 · Entries 342."
+        },
+        {
+          "heading": "No elbow room",
+          "sourceIds": [
+            "board",
+            "cut",
+            "prizes",
+            "premise",
+            "scoring",
+            "rules",
+            "timeline"
+          ],
+          "text": "The three detectives barged into the money, elbowing past YK and Ser Nicshant. YK caught the last paying seat. Ser Nicshant went clean over the edge, then slid to thirteenth. Now they’ve clawed back to twelfth. Same score all the way.\n\nHere’s the beauty of that challenge to the leader. Pick the right author from a field of eighteen language models often enough to finish tenth and you get the same $5,000 as first. A whole staircase to climb and not an extra dollar at the top. I love the nerve of putting that climb on the letterhead.\n\nThe private board signs the cheques.\n\nSubmissions close at 23:59 UTC on 14 January 2027. Two places to go for Ser Nicshant. Let’s see how tightly YK can hang on to that last cheque."
+        }
+      ],
+      "sources": [
+        {
+          "accessedAt": "2027-01-01T23:01:30Z",
+          "id": "board",
+          "title": "Name That LLM public standings",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        },
+        {
+          "accessedAt": "2027-01-01T23:01:30Z",
+          "id": "entry",
+          "title": "The changing name and roster of entry 17633110",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17633110"
+        },
+        {
+          "accessedAt": "2027-01-01T23:01:30Z",
+          "id": "cut",
+          "title": "Ser Nicshant on the public board",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard?teamId=17210512"
+        },
+        {
+          "accessedAt": "2027-01-01T13:03:14Z",
+          "id": "prizes",
+          "title": "The ten main prizes",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/prizes"
+        },
+        {
+          "accessedAt": "2027-01-01T13:03:14Z",
+          "id": "premise",
+          "title": "Which model wrote the passage?",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/description"
+        },
+        {
+          "accessedAt": "2027-01-01T13:03:14Z",
+          "id": "scoring",
+          "title": "How balanced accuracy works",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/evaluation"
+        },
+        {
+          "accessedAt": "2027-01-01T13:03:14Z",
+          "id": "timeline",
+          "title": "Final submission deadline",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/overview/timeline"
+        },
+        {
+          "accessedAt": "2027-01-01T13:03:14Z",
+          "id": "rules",
+          "title": "Competition rules",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/rules"
+        },
+        {
+          "accessedAt": "2027-01-01T13:04:36Z",
+          "id": "career",
+          "title": "Meta Kaggle competition medals and tiers",
+          "url": "https://www.kaggle.com/datasets/kaggle/meta-kaggle"
+        },
+        {
+          "accessedAt": "2027-01-01T13:04:07Z",
+          "id": "xu-sun",
+          "title": "XU SUN on Kaggle",
+          "url": "https://www.kaggle.com/xusunupcite"
+        },
+        {
+          "accessedAt": "2027-01-01T13:04:07Z",
+          "id": "filtered",
+          "title": "Filtered on Kaggle",
+          "url": "https://www.kaggle.com/huanligong"
+        },
+        {
+          "accessedAt": "2027-01-01T13:04:07Z",
+          "id": "senkin13",
+          "title": "senkin13 on Kaggle",
+          "url": "https://www.kaggle.com/senkin13"
+        }
+      ],
+      "verifiedProseNames": [
+        "XU SUN",
+        "Filtered",
+        "senkin13",
+        "打倒第一名",
+        "Ser Nicshant",
+        "YK",
+        "谁和我一起组队啊"
+      ]
+    },
+    "storyId": "xu-sun-trio-passes-ser-nicshant",
+    "storySha256": "d18e4268a62856805090e1f156254ddbf86d94d48d36fe446b35c6fef2678a91",
+    "version": 1
+  },
+  "review": {
+    "assets": [
+      {
+        "sha256": "fd50e64db8102cac2fffed330ad9bc7db05e9f352b1c70c1dcbdd579df4ffac9",
+        "source": "client/public/news-images/xu-sun-trio-passes-ser-nicshant.webp",
+        "target": "client/public/news-images/goose-fd50e64db8102cac2fff.webp"
+      }
+    ],
+    "cardArtSha256": {
+      "person-filtered-name-that-llm-2026": "4809de898aad170e1ee1376223f2b758105dd9b68e3fb477be6e52782d692d6e",
+      "person-senkin13-name-that-llm-2026": "dd4a4084ad91caf74ec5748338f54442b7c352c06aabc30432e92c1950beb9a7",
+      "person-xu-sun-name-that-llm-2026": "c8289c34c39191281268e90d1bda110a8faf2ea63879caf6b8e773ae370eef04",
+      "team-name-that-llm--17633110-name-that-llm-2026": "8a4d779a114a475298bf295d20bf194ba2f0e2d402e0a7a30f8372d5d0c9351f"
+    },
+    "cardFaceSha256": {
+      "person-filtered-name-that-llm-2026": {
+        "back": "f30e271aba247980f0bb1d8f7993b39c2495da62e4ed3f29456f9ef7d27dc5b1",
+        "front": "fcdcbdbb208bcc4bbfdc7dada05d179319cb7f884e6ee859ad0614f0398d4ff2"
+      },
+      "person-senkin13-name-that-llm-2026": {
+        "back": "4c2f38ebea9053b1d1a5f0ba53a79420af46a52726d03aa28efb7d54a8d407e2",
+        "front": "1400fcfd1a209fffaa59256f1a738f8940382f7891f7679e6adacd295ba6b125"
+      },
+      "person-xu-sun-name-that-llm-2026": {
+        "back": "fa1514562fc77efb9eb7e7c5ae53ea3854f4d1a9c667d3a6b3774948aaaf6f2a",
+        "front": "f71fcfdb05b5e1d3a150b7dc2266b6e65f80313351d4a4d7e0994dfa263a1799"
+      },
+      "team-name-that-llm--17633110-name-that-llm-2026": {
+        "back": "84eb392e25080ad3caea8a240e91231849220e88a82d69578830c899b05367d5",
+        "front": "4defc2ed5d18ce852b8dc52d87bc2f77d4a45a6ce97b3205f2ab31afd55cbbfa"
+      }
+    },
+    "checks": [
+      "facts",
+      "identity-and-roster",
+      "art-reuse",
+      "art-continuity",
+      "copy"
+    ],
+    "notes": "Codex GPT 6.3 Astra. Evening column. All sixteen persona checks passed. A new headline, action lead, verdict for the bronze medallist, one caveat and a forward-looking indirect question. The last section opens with the prize crossing before the two styled team names. Six dated Kaggle team sheets from 29 December through 1 January trace the call for partners and change of name. The same account xusunupcite appeared alone, then with huanligong and senkin13. This is distinct from billsun. The prize table pays ten equal cheques. The 1 January timeline and rules control. Rechecked the public crossing at 23:01 UTC. Ser Nicshant regained twelfth at the same score while the trio stayed ninth and YK tenth. No attribution to an individual submission or claimed joining hour. Meta Kaggle confirms competition tiers and medal totals. Completed event rows were unavailable on the three profiles. The article row and actual catalog show the correct three detectives and the catalog also lists the team. Checked four fronts and four backs with the host renderer. The host labels Contributors as competitors. Totals match at 16 gold, 15 silver and 20 bronze. At phone width XU SUN’s auburn crop, black glasses and rust waistcoat sit beside the pin and seal. Filtered’s fictional grey goose has the diagonal black stripes of the pattern avatar and a brass lens. The rear view, flat cap and white shirt identify senkin13 at the telescope against the dunes. The team card shows the folder and all three figures. Gaslight, brass and heavy Western inks carry the detective set. No cape or regalia. Only senkin13 holds the Grandmaster tier. The lower left plate reads 打倒第一名 and #9. Both Chinese names and the displayed byline were checked in the two-page proof.",
+    "reviewedAt": "2027-01-01T23:07:19Z",
+    "reviewedBy": "Codex GPT 6.3 Astra",
+    "storySha256": "d18e4268a62856805090e1f156254ddbf86d94d48d36fe446b35c6fef2678a91"
+  }
+}
